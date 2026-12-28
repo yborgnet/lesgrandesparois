@@ -1,0 +1,23 @@
+---
+import Logo from './Logo.astro';
+import { menu } from '../data/site';
+interface Props { actif?: string }
+const { actif } = Astro.props;
+---
+<header class="entete">
+  <Logo />
+  <nav class="menu-ordi" aria-label="Menu principal">
+    {menu.map((m) => <a href={m.href} class:list={{ actif: m.id === actif }}>{m.nom}</a>)}
+  </nav>
+  <details class="menu-mobile">
+    <summary aria-label="Menu"><svg width="30" height="16" viewBox="0 0 30 16" aria-hidden="true"><path d="M8 0V16M20 5V16" stroke="currentColor" stroke-width="1.6"/></svg></summary>
+    <nav aria-label="Menu principal">
+      {menu.map((m) => <a href={m.href} class:list={{ actif: m.id === actif }}>{m.nom}</a>)}
+    </nav>
+  </details>
+</header>
+<script>
+  // Referme le menu mobile après un clic sur une ancre de la même page.
+  document.querySelectorAll<HTMLDetailsElement>('.menu-mobile').forEach((d) =>
+    d.querySelectorAll('a').forEach((a) => a.addEventListener('click', () => { d.open = false; })));
+</script>

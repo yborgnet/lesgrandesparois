@@ -1,0 +1,63 @@
+---
+import Page from '../layouts/Page.astro';
+import EnTete from '../components/EnTete.astro';
+import Dessin from '../components/Dessin.astro';
+import Contact from '../components/Contact.astro';
+import { lien, liens } from '../data/site';
+const destinations = ['Sardaigne', 'Jordanie', 'Mauritanie', 'Espagne', 'Maroc', 'Chamonix', 'Dolomites'];
+const niveau = [
+  ['Cotation', '6a minimum en second, et encore à l’aise à la dixième longueur. Certains voyages demandent plus, c’est précisé à chaque fois.'],
+  ['Ampleur', 'Une approche, une voie longue, une descente à ne jamais négliger. On rentre parfois à la frontale.'],
+  ['Terrain', 'Sur spits ou sur coinceurs, c’est écrit noir sur blanc pour chaque voyage.'],
+  ['Cordée', 'Deux grimpeurs maximum par guide.'],
+];
+---
+<Page titre="Les Grandes Parois, voyages en escalade avec Yann Borgnet" description="Voyages et grandes voies avec un guide de haute montagne : Dolomites, Chamonix, Maroc, Espagne, Jordanie, Sardaigne. 6a minimum en second, deux grimpeurs par guide.">
+  <div class="ouverture">
+    <Dessin nom="accueil/sass-maor" class="fond" />
+    <p class="legende-voie">Oltre l’invisibile</p>
+    <EnTete />
+    <div class="titre">
+      <p class="sur">ALPES · MÉDITERRANÉE · DÉSERTS</p>
+      <h1>LES GRANDES<br />PAROIS<span>EN ESCALADE</span></h1>
+      <p class="sous">Pour ceux qui aiment les voyages verticaux</p>
+    </div>
+  </div>
+  <main>
+    <section class="parois nuit" id="voyages">
+      <Dessin nom="accueil/parois" class="fond" />
+      <div class="parois-titre"><h2>Où l’on part grimper</h2><p>Et d’autres parois à venir</p></div>
+      <ul>{destinations.map((d) => <li>{d}</li>)}<li class="venir">À venir</li></ul>
+    </section>
+    <section class="bloc">
+      <h2>Traversées</h2>
+      <p class="chapeau">Relier des parois à pied ou à vélo, souvent sur les traces de celui qui les a ouvertes.</p>
+      <a class="frise" href={lien('traversees/aste/')}><Dessin nom="accueil/aste" /></a>
+      <div class="frise-pied">
+        <p><b>Aste, 2017.</b> <span>Et aussi Bonatti, Glacier Noir, Tour des Fiz, Vercors, Alpine Line, Cassin, High Sierra, Livanos.</span></p>
+        <a class="fleche" href={lien('traversees/')}>Toutes les traversées →</a>
+      </div>
+    </section>
+    <section class="bloc suite deux" id="niveau">
+      <div><h2>Faut-il être fort ?</h2><p class="chapeau orange">Il faut surtout aimer quand c’est long.</p></div>
+      <dl>{niveau.map(([t, p]) => <div><dt>{t}</dt><dd>{p}</dd></div>)}</dl>
+    </section>
+    <section class="bloc nuit voies" id="voies-ouvertes">
+      <div class="voies-intro"><h2>Ce qui était évident, c’est que rien n’était évident.</h2><p>Deux voies ouvertes dans la face Est du Sass Maor, un kilomètre de dalles où les photos ne montrent aucune fissure, aucun dièdre.</p></div>
+      <Dessin nom="accueil/oltre-nuit" class="face" />
+      <div class="voies-liste">
+        <a href={lien('voies-ouvertes/oltre-l-invisibile/')}><h3>Oltre l’invisibile</h3><p class="fiche">Septembre 2023, avec Antoine Bouqueret<br />1 000 m, 23 longueurs, VIII max, VII obligatoire</p><p>Trois ans à inspecter des photos. Puis trois jours sur place, du brouillard, des tritons à l’approche, une chute sur une vire et pas un seul spit.</p><span class="fleche">Lire le récit →</span></a>
+        <a href={liens.sogno}><h3>Sogno d’eternità</h3><p class="fiche">Août 2024, avec Marco Gianola<br />1 100 m, VII+/VIII- max, soutenu dans le VI+/VII</p><p>Deux jours, vingt-quatre longueurs, presque tout en dalle. Le rocher est excellent, sauf dans les quatre premières longueurs.</p><span class="fleche">Voir le topo ↗</span></a>
+      </div>
+    </section>
+    <section class="bloc table">
+      <p class="grand">Et après, linguine et risotto aux champignons à la Ritonda.</p>
+      <p class="note">L’auberge des grimpeurs, au pied du Sass Maor, avec la photo de la face accrochée au mur.</p>
+    </section>
+    <section class="bloc suite deux guide" id="guide">
+      <h2>Yann Borgnet</h2>
+      <div><p class="lettre">Guide de haute montagne UIAGM et docteur en géographie. En 2015, j’ai traversé les Alpes en 161 jours, sans moteur. J’en ai gardé une obsession, le Sass Maor. L’hiver, je guide des raids à ski. Le reste du temps, je grimpe.</p><a class="fleche" href={liens.raids}>Voir Les Grands Raids à Ski ↗</a></div>
+    </section>
+  </main>
+  <Contact />
+</Page>

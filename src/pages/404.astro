@@ -1,0 +1,9 @@
+---
+import Page from '../layouts/Page.astro';
+import EnTete from '../components/EnTete.astro';
+import { lien } from '../data/site';
+---
+<Page titre="Page introuvable, Les Grandes Parois" description="Cette page n’existe pas.">
+  <EnTete />
+  <main class="bloc"><h1 class="h">Pas de voie ici.</h1><p class="chapeau">Cette page n’existe pas, ou plus.</p><a class="fleche" href={lien()}>Revenir à l’accueil →</a></main>
+</Page>

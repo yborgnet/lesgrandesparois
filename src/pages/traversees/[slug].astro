@@ -1,0 +1,54 @@
+---
+import Page from '../../layouts/Page.astro';
+import EnTete from '../../components/EnTete.astro';
+import Dessin from '../../components/Dessin.astro';
+import { lien } from '../../data/site';
+import traversees from '../../data/traversees.json';
+
+type Liaison = { trait: string; rond: boolean; mode?: string; texte?: string };
+type Etape = { nom: string; dessin: string; voie?: string; detail?: string; texte: string; liaison?: Liaison };
+
+export function getStaticPaths() {
+  return traversees.map((t, i) => ({ params: { slug: t.slug }, props: { t, suivante: traversees[(i + 1) % traversees.length] } }));
+}
+const { t, suivante } = Astro.props;
+const etapes = t.etapes as Etape[];
+---
+<Page titre={`Traversée ${t.nom}, Les Grandes Parois`} description={`${t.chapeau} ${t.duree}, ${t.date}. ${t.avec}.`}>
+  <div class="nuit">
+    <EnTete actif="traversees" />
+    <div class="trav-titre">
+      <div><p class="sur">TRAVERSÉE</p><h1>{t.nom}</h1></div>
+      <div><p class="chapeau">{t.chapeau}</p><p class="fiche"><b>{t.duree}</b>, {t.date}<br />{t.avec}</p></div>
+      <Dessin nom={`traversees/${t.slug}`} />
+    </div>
+  </div>
+  <main>
+    <section class="trav-intro">
+      <p>{t.intro}</p>
+      <aside><h2>{t.encart.titre}</h2><p>{t.encart.texte}</p></aside>
+    </section>
+    <section class="etapes">
+      {etapes.map((e) => (
+        <>
+          <article class="etape">
+            <Dessin nom={`etapes/${e.dessin}`} />
+            <div class:list={['relais', { fin: !e.liaison }]} aria-hidden="true" />
+            <div class="etape-texte"><h2>{e.nom}</h2>{e.voie && <p class="voie">{e.voie}</p>}{e.detail && <p class="fiche">{e.detail}</p>}<p>{e.texte}</p></div>
+          </article>
+          {e.liaison && (
+            <div class="liaison">
+              <svg width="22" height="100%" aria-hidden="true"><line x1="11" y1="0" x2="11" y2="100%" stroke="#b93a0e" stroke-width={e.liaison.rond ? 3.4 : 2.4} stroke-linecap={e.liaison.rond ? 'round' : 'butt'} stroke-dasharray={e.liaison.trait || undefined} /></svg>
+              <div>{e.liaison.mode && <p class="mode">{e.liaison.mode}</p>}{e.liaison.texte && <p>{e.liaison.texte}</p>}</div>
+            </div>
+          )}
+        </>
+      ))}
+    </section>
+  </main>
+  <footer class="trav-fin nuit">
+    <div><p class="citation">{t.citation}</p><p class="note">{t.citationNote}</p></div>
+    <nav aria-label="Autres traversées"><a class="suivante" href={lien(`traversees/${suivante.slug}/`)}>{suivante.nom} <i>→</i><span>Traversée suivante</span></a><a href={lien('traversees/')}>Toutes les traversées</a><a href={lien('#contact')}>Me contacter</a></nav>
+    <p class="mention">Silhouettes stylisées et tracés schématiques. Ils ne remplacent pas un topo.</p>
+  </footer>
+</Page>

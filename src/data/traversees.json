@@ -1,0 +1,663 @@
+[
+  {
+    "slug": "bonatti",
+    "nom": "Bonatti",
+    "resume": "Sommet du mont Blanc, puis parapente jusqu’à Chamonix.",
+    "parois": "Grandes Jorasses · Grand Capucin · Pilier Rouge du Brouillard",
+    "dateCourte": "octobre 2010",
+    "chapeau": "Un enchaînement logique, des Grandes Jorasses jusqu’au sommet du mont Blanc.",
+    "duree": "6 jours",
+    "date": "octobre 2010",
+    "avec": "Avec Christophe Dumarest",
+    "intro": "Partir une semaine en montagne, c’était une première pour moi. J’avais 19 ans. Tout s’organisait au jour le jour, les ascensions comme la logistique, au gré des envies et de la fatigue. J’ai ressenti un sentiment de totale liberté.",
+    "encart": {
+      "titre": "La difficulté",
+      "texte": "Trouver un créneau de beau assez long pour que la voie des Jorasses soit en condition en même temps que les voies rocheuses du Grand Capucin et du Pilier Rouge."
+    },
+    "etapes": [
+      {
+        "nom": "Grandes Jorasses",
+        "dessin": "bonatti-1",
+        "voie": "Bonatti-Vaucher",
+        "detail": "Face nord",
+        "texte": "Le bivouac spartiate, la nuit qui n’est pas loin, une traversée des Jorasses en conditions hivernales. J’avais vraiment envie de rentrer chez moi. Arriver à Canzio a été un énorme soulagement, même s’il fallait remettre le couvert le lendemain.",
+        "liaison": {
+          "trait": "1.5 8",
+          "rond": true,
+          "mode": "à pied",
+          "texte": "L’arête de Rochefort. Je la prenais pour une journée de repos : neuf heures à tracer sur une arête plâtrée."
+        }
+      },
+      {
+        "nom": "Grand Capucin",
+        "dessin": "bonatti-2",
+        "voie": "Bonatti-Ghigo",
+        "detail": "Face est",
+        "texte": "J’avais déjà grimpé cette voie à 16 ans. En grosses, après avoir oublié mes chaussons.",
+        "liaison": {
+          "trait": "9 7",
+          "rond": false,
+          "mode": "à vélo",
+          "texte": "Du val Ferret au val Veny, de nuit, sur un coup de tête. Puis la montée à Eccles, seuls, dans une nappe de brouillard qui rasait la pente."
+        }
+      },
+      {
+        "nom": "Pilier Rouge du Brouillard",
+        "dessin": "bonatti-3",
+        "voie": "Bonatti-Oggioni",
+        "detail": "Versant sud du mont Blanc",
+        "texte": "Les premières dalles recouvertes d’une petite couche de neige fraîche, les cheminées verglacées, en chaussons. Puis l’arête, et le sommet du mont Blanc."
+      }
+    ],
+    "citation": "Six jours au-dessus d’une mer de nuages, tantôt sur la crête des vagues, tantôt dans les creux.",
+    "citationNote": "Une cordée croisée, une autre aperçue de loin."
+  },
+  {
+    "slug": "glacier-noir",
+    "nom": "Glacier Noir",
+    "resume": "Trois faces nord en trois jours, par les directissimes de Cambon et Francou.",
+    "parois": "Pelvoux · Pic Sans Nom · Ailefroide",
+    "dateCourte": "juillet 2011",
+    "chapeau": "Trois faces nord des Écrins par leurs directissimes Cambon-Francou.",
+    "duree": "3 jours",
+    "date": "juillet 2011",
+    "avec": "Avec Robin Revest",
+    "intro": "Il y a un lien très fort entre ces trois voies. L’austérité et l’isolement du Glacier Noir en font un lieu mystérieux, à la fois proche et loin de tout, à deux heures seulement de la voiture.",
+    "encart": {
+      "titre": "Trois matins",
+      "texte": "Réveil à 3 h pour le Pelvoux, à 4 h pour le Pic Sans Nom, à 5 h pour l’Ailefroide."
+    },
+    "etapes": [
+      {
+        "nom": "Pelvoux",
+        "dessin": "glacier-noir-1",
+        "voie": "Directissime Cambon-Francou",
+        "detail": "Face nord",
+        "texte": "Robin m’avait résumé la face par une expression, « éboulis vertical ». Un gros surplomb complètement verglacé nous arrête après trois longueurs. Nous avons failli renoncer.",
+        "liaison": {
+          "trait": "1.5 8",
+          "rond": true,
+          "mode": "à pied",
+          "texte": "Descente par le couloir nord du Pelvoux, bivouac au bord du Glacier Noir."
+        }
+      },
+      {
+        "nom": "Pic Sans Nom",
+        "dessin": "glacier-noir-2",
+        "voie": "Directissime Cambon-Francou",
+        "detail": "Face nord",
+        "texte": "Du bas, les dièdres ont l’air trempés. Les coulées noires sont en fait sèches, les apparences sont trompeuses. Ma motivation regrimpe en flèche.",
+        "liaison": {
+          "trait": "1.5 8",
+          "rond": true,
+          "mode": "à pied",
+          "texte": "Descente par le couloir nord-ouest, puis un labyrinthe de crevasses."
+        }
+      },
+      {
+        "nom": "Ailefroide",
+        "dessin": "glacier-noir-3",
+        "voie": "Pilier des Séracs",
+        "detail": "Face nord",
+        "texte": "Des dalles quasiment improtégeables, puis une interminable traversée en glace vive jusqu’à l’arête de Coste Rouge. Au sommet, une petite sieste au soleil."
+      }
+    ],
+    "citation": "La liberté de renoncement, la plus grande des qualités de l’alpiniste.",
+    "citationNote": "À 23 h, nous traversions le camping d’Ailefroide. Le lendemain, cinq pains au chocolat chacun."
+  },
+  {
+    "slug": "tour-des-fiz",
+    "nom": "Tour des Fiz",
+    "resume": "Sept grandes voies et 6,5 km d’arêtes, d’un bout à l’autre de la chaîne.",
+    "parois": "Pointe de Sales · Anterne · Ayères · Marteau · Platé · Chapeau Gaspard · Croix de Fer",
+    "dateCourte": "juillet 2012",
+    "chapeau": "Voyage vertical au cœur des Fiz, d’est en ouest.",
+    "duree": "8 jours",
+    "date": "16 au 23 juillet 2012",
+    "avec": "Avec Christophe Dumarest et Rémi Duhoux",
+    "intro": "Du Lignon, au-dessus de Salvagny, au hameau de La Colonnaz, non loin des Carroz. Des voies d’escalade extrêmes et des sentes de chamois aériennes, pour rendre hommage aux ouvreurs modernes comme aux anciens.",
+    "encart": {
+      "titre": "En chiffres",
+      "texte": "8 jours, 2 000 m d’escalade, 6,5 km d’arêtes, 750 m de socle en schiste. Un seul jour de pluie."
+    },
+    "etapes": [
+      {
+        "nom": "Pointe de Sales",
+        "dessin": "tour-des-fiz-1",
+        "voie": "Arête nord",
+        "detail": "Ligne historique d’Alfred Wills. Jour 1",
+        "texte": "Le tour commence par une arête, sur les traces des anciens.",
+        "liaison": {
+          "trait": "1.5 8",
+          "rond": true,
+          "mode": "à pied",
+          "texte": "Le lendemain du départ, au pied d’Anterne."
+        }
+      },
+      {
+        "nom": "Pointe d’Anterne",
+        "dessin": "tour-des-fiz-2",
+        "voie": "Biografiz",
+        "detail": "Bouvard et Mussatto. 300 m. Jour 2",
+        "texte": "Cent cinquante mètres de socle en schiste, puis trois cents mètres d’escalade.",
+        "liaison": {
+          "trait": "1.5 8",
+          "rond": true,
+          "mode": "à pied",
+          "texte": "Jour 3. Traversée des arêtes, de la pointe de Sales à la pointe d’Anterne, et descente par la Ratelière."
+        }
+      },
+      {
+        "nom": "Pointe nord d’Ayères",
+        "dessin": "tour-des-fiz-3",
+        "voie": "Entre les gouttes",
+        "detail": "Pallandre. 300 m. Jour 4",
+        "texte": "Trois cents mètres de socle, et autant d’escalade au-dessus.",
+        "liaison": {
+          "trait": "1.5 8",
+          "rond": true,
+          "mode": "à pied",
+          "texte": "Vers le Marteau."
+        }
+      },
+      {
+        "nom": "Marteau",
+        "dessin": "tour-des-fiz-4",
+        "voie": "Lenoir-Gurekian",
+        "detail": "300 m. Jour 5",
+        "texte": "Une voie des anciens, la première de la journée.",
+        "liaison": {
+          "trait": "1.5 8",
+          "rond": true,
+          "mode": "à pied",
+          "texte": "Du Marteau au pilier de Platé, dans la même journée."
+        }
+      },
+      {
+        "nom": "Pilier de Platé",
+        "dessin": "tour-des-fiz-5",
+        "voie": "Lenoir-Wolschlag",
+        "detail": "600 m. Jour 5",
+        "texte": "La plus longue du tour, enchaînée le même jour que le Marteau.",
+        "liaison": {
+          "trait": "1.5 8",
+          "rond": true,
+          "mode": "à pied",
+          "texte": "Jour 6, mauvais temps. Le lendemain, la pointe Grise et la pointe Rouge de Varan."
+        }
+      },
+      {
+        "nom": "Chapeau Gaspard",
+        "dessin": "tour-des-fiz-6",
+        "voie": "Jérôme Orange",
+        "detail": "Baillarge et Périllat. 200 m. Jour 7",
+        "texte": "Après les arêtes de Varan, deux cents mètres d’escalade.",
+        "liaison": {
+          "trait": "1.5 8",
+          "rond": true,
+          "mode": "à pied",
+          "texte": "Dernière étape, vers la Croix de Fer."
+        }
+      },
+      {
+        "nom": "Croix de Fer",
+        "dessin": "tour-des-fiz-7",
+        "voie": "L’Albatros",
+        "detail": "Mussatto et Périllat. 300 m. Jour 8",
+        "texte": "La dernière voie, puis les arêtes jusqu’à la pointe nord des Frêtes et l’arrivée à La Colonnaz."
+      }
+    ],
+    "citation": "Les citadelles imprenables du désert de Platé.",
+    "citationNote": "Le titre du récit, juillet 2012"
+  },
+  {
+    "slug": "vercors",
+    "nom": "Vercors",
+    "resume": "Départ à 5h45 au pied de Glandasse, sortie au Mont Aiguille le soir même.",
+    "parois": "Glandasse · Archiane · Mont Aiguille",
+    "dateCourte": "août 2012",
+    "chapeau": "Glandasse, Archiane et le Mont Aiguille du matin au soir.",
+    "duree": "1 journée",
+    "date": "août 2012",
+    "avec": "Avec Christophe Dumarest",
+    "intro": "« Allô Yann, ça va ? Un petit trip dans le Vercors, ça te motive ? Un petit périple de Glandasse jusqu’au Mont Aiguille en passant par Archiane. Une idée bien débile, comme d’habitude ! »",
+    "encart": {
+      "titre": "Le film",
+      "texte": "« Le Vercors sur un plateau », huit minutes, tourné pendant la journée."
+    },
+    "etapes": [
+      {
+        "nom": "Glandasse",
+        "dessin": "vercors-1",
+        "voie": "Leprince-Ringuet",
+        "detail": "Départ à 5 h 45",
+        "texte": "On vient de se faire attaquer par des insectes volants et piquants. Ils annoncent du mauvais rocher sur cinq longueurs, il y a quasiment tout qui tient. Deux heures plus tard, belle voie.",
+        "liaison": {
+          "trait": "1.5 8",
+          "rond": true,
+          "mode": "à pied",
+          "texte": "Au loin, le Mont Aiguille. Entre-temps, il y a une petite voie de 400 m à faire."
+        }
+      },
+      {
+        "nom": "Archiane",
+        "dessin": "vercors-2",
+        "voie": "Voie du Levant",
+        "detail": "400 m",
+        "texte": "Changement de costume, short et tee-shirt. Plein sud, plein est, plein cagnard. Au milieu du mois d’août, on va prendre cher.",
+        "liaison": {
+          "trait": "1.5 8",
+          "rond": true,
+          "mode": "à pied",
+          "texte": "La petite borgnette du parcours, il en fallait une : l’oubli de la carte. Le GR 93, enfin."
+        }
+      },
+      {
+        "nom": "Mont Aiguille",
+        "dessin": "vercors-3",
+        "voie": "Pilier Sud",
+        "detail": "Sortie le soir",
+        "texte": "On y est, dans notre Mont Aiguille. On l’aura mérité. Vivement en bas, la bière, la pizza."
+      }
+    ],
+    "citation": "Du Vercors, encore et encore, servi sur un beau plateau.",
+    "citationNote": "En haut du Mont Aiguille, le soir même."
+  },
+  {
+    "slug": "alpine-line",
+    "nom": "Alpine Line",
+    "resume": "De la Corse à la Slovénie sans moteur : voile, ski, vélo, kayak, parapente.",
+    "parois": "Monte Cinto · Écrins · Mont-Blanc · Bernina · Dolomites · Triglav",
+    "dateCourte": "février à juillet 2015",
+    "chapeau": "Du point culminant de la Corse à celui de la Slovénie, sans moteur.",
+    "duree": "161 jours",
+    "date": "13 février au 23 juillet 2015",
+    "avec": "Avec Yoann Joly",
+    "intro": "À la sortie du film de Patrick Berhault, j’avais formulé un projet complètement inaccessible à cette époque : traverser les Alpes. Sur l’eau, nous étions marins et kayakistes. En l’air, parapentistes. Sur terre, marcheurs, skieurs, cyclistes.",
+    "encart": {
+      "titre": "L’idée",
+      "texte": "Expérimenter la complémentarité des pratiques, des enchaînements dans l’enchaînement. Des fois, ça n’a pas marché."
+    },
+    "etapes": [
+      {
+        "nom": "Monte Cinto",
+        "dessin": "alpine-line-1",
+        "voie": "Point culminant de la Corse",
+        "detail": "18 février",
+        "texte": "Notre point de départ symbolique.",
+        "liaison": {
+          "trait": "16 6 2 6",
+          "rond": false,
+          "mode": "en voilier",
+          "texte": "La Méditerranée à la voile, puis le Mercantour à ski."
+        }
+      },
+      {
+        "nom": "Brec de Chambeyron",
+        "dessin": "alpine-line-2",
+        "voie": "Trilogie ubayenne",
+        "detail": "10 mars",
+        "texte": "Un couloir de neige, un décollage du sommet, une traversée d’arêtes, une descente à ski, une grande voie à l’aiguille Pierre André, puis un dernier vol jusqu’à Maljasset. Le tout dans la journée.",
+        "liaison": {
+          "trait": "16 6 2 6",
+          "rond": false,
+          "mode": "à ski",
+          "texte": "D’Ubaye en Écrins."
+        }
+      },
+      {
+        "nom": "Pic Sans Nom",
+        "dessin": "alpine-line-3",
+        "voie": "La Raie des Fesses",
+        "detail": "2 avril, Écrins",
+        "texte": "La veille, nous étions au Pelvoux, dans la goulotte Berhault. Une voie signée Boivin, un autre inspirateur de l’Alpine Line.",
+        "liaison": {
+          "trait": "16 6 2 6",
+          "rond": false,
+          "mode": "ski, kayak, parapente",
+          "texte": "Le Vercors en ski nordique, Belledonne à ski, le lac d’Annecy en kayak, les Aravis en grimpe et en vol."
+        }
+      },
+      {
+        "nom": "Mont Blanc",
+        "dessin": "alpine-line-4",
+        "voie": "Miage, Bionnassay, mont Blanc",
+        "detail": "16 au 18 mai",
+        "texte": "Le toit des Alpes par la voie royale.",
+        "liaison": {
+          "trait": "16 6 2 6",
+          "rond": false,
+          "mode": "ski, parapente, vélo",
+          "texte": "Le Cervin par sa face sud, puis l’Oberland de sommet en sommet."
+        }
+      },
+      {
+        "nom": "Piz Badile",
+        "dessin": "alpine-line-5",
+        "voie": "Via dei Fiori",
+        "detail": "10 juin",
+        "texte": "Une énorme avalanche avait balayé les pentes d’approche. Il fallait penser à autre chose, alors nous avons parlé de vélo. La traversée Cassin est née là.",
+        "liaison": {
+          "trait": "16 6 2 6",
+          "rond": false,
+          "mode": "par les arêtes",
+          "texte": "Roseg, Scerscen, Bernina, d’un seul fil. Puis le Crozzon di Brenta, par Supermaria."
+        }
+      },
+      {
+        "nom": "Sass Maor",
+        "dessin": "alpine-line-6",
+        "voie": "Scalet-Biasin, puis Supermatita",
+        "detail": "30 juin et 7 juillet, Dolomites",
+        "texte": "Supermatita, vingt-cinq heures de voiture à voiture avec Nicolas Magnin, et un bel orage à deux longueurs du sommet.",
+        "liaison": {
+          "trait": "16 6 2 6",
+          "rond": false,
+          "mode": "parapente, VTT, à pied",
+          "texte": "Philipp-Flamm à la Civetta, via dell’Ideale à la Marmolada, puis les Alpes juliennes."
+        }
+      },
+      {
+        "nom": "Triglav",
+        "dessin": "alpine-line-7",
+        "voie": "Point culminant de la Slovénie",
+        "detail": "23 juillet",
+        "texte": "Même le Triglav nous résiste. Un orage à cent mètres du sommet nous contraint à patienter dans un abri de fortune."
+      }
+    ],
+    "citation": "Nous ne sommes pas partis loin, et pourtant nous avons trouvé l’aventure.",
+    "citationNote": "J’appelle ça la proximité heureuse."
+  },
+  {
+    "slug": "cassin",
+    "nom": "Cassin",
+    "resume": "Près de 1 000 km à vélo depuis Cortina. À Chamonix, la Walker était une piste de ski.",
+    "parois": "Cima Ovest · Piccolissima · Torre Trieste · Piz Badile · Pizzo d’Eghen · Walker",
+    "dateCourte": "août 2015",
+    "chapeau": "Rouler et grimper sur les traces de Riccardo Cassin.",
+    "duree": "3 semaines",
+    "date": "août 2015",
+    "avec": "Avec Anaïs Aquioupou",
+    "intro": "Un petit millier de kilomètres à vélo entre Cortina d’Ampezzo et la maison, et cinq voies mythiques. Mais on doit surtout évoquer ces innombrables rencontres, qui ont donné sens au voyage.",
+    "encart": {
+      "titre": "Riccardo Cassin",
+      "texte": "La plupart des voies qu’il a ouvertes dans les années 1930 sont devenues de grandes classiques, encore réputées pour leur engagement."
+    },
+    "etapes": [
+      {
+        "nom": "Cima Ovest",
+        "dessin": "cassin-1",
+        "voie": "Cassin-Ratti, 1935",
+        "detail": "600 m, ED-, 7a+ max",
+        "texte": "Le 7a plein gaz sur petites réglettes et vieux pitons, puis la mythique traversée de 90 m. Difficile de trouver une voie où l’impression de vide est plus marquée.",
+        "liaison": {
+          "trait": "",
+          "rond": false,
+          "texte": "Le lendemain, dans le même massif."
+        }
+      },
+      {
+        "nom": "Piccolissima",
+        "dessin": "cassin-2",
+        "voie": "Cassin-Vitali-Pozzi, 1934",
+        "detail": "250 m, TD+, 6b+ max",
+        "texte": "Elle nous a déçus. Une voie courte, au rocher qui commence à se patiner. Rien à voir avec le chef-d’œuvre grimpé la veille.",
+        "liaison": {
+          "trait": "9 7",
+          "rond": false,
+          "mode": "à vélo",
+          "texte": "De Cortina à Alleghe, puis une nuit au refuge Tissi, au pied de la Civetta."
+        }
+      },
+      {
+        "nom": "Torre Trieste",
+        "dessin": "cassin-3",
+        "voie": "Cassin-Ratti, 1935",
+        "detail": "700 m, ED-, 6c max",
+        "texte": "Après le ressaut jaune, un rocher gris et sculpté. On a l’impression de grimper au Verdon. À 1 h du matin, Mauro, rencontré au pied de la voie, nous cuisine des pâtes et nous laisse son lit.",
+        "liaison": {
+          "trait": "9 7",
+          "rond": false,
+          "mode": "à vélo",
+          "texte": "Un soleil de plomb, un trou entre deux cartes, et un col qui n’était pas au programme : le Fuorn."
+        }
+      },
+      {
+        "nom": "Piz Badile",
+        "dessin": "cassin-4",
+        "voie": "Face nord-est, 1937",
+        "detail": "800 m, TD, 6a+ max",
+        "texte": "Dix litres d’eau, un bivouac sur une pseudo-vire, puis l’orage : pluie, grêle et tonnerre dans les deux dernières longueurs. Et un beau soleil au sommet.",
+        "liaison": {
+          "trait": "9 7",
+          "rond": false,
+          "mode": "à vélo",
+          "texte": "De Bondo à Lecco, avec les conducteurs milanais."
+        }
+      },
+      {
+        "nom": "Pizzo d’Eghen",
+        "dessin": "cassin-5",
+        "voie": "Cassin-Comi, 1932",
+        "detail": "400 m, ED-, 7a max",
+        "texte": "Une impressionnante cheminée au-dessus de Lecco, avec Marco Gianola. Sa leçon de scuola Cassin tient en deux mots : tira, recupera.",
+        "liaison": {
+          "trait": "9 7",
+          "rond": false,
+          "mode": "à vélo",
+          "texte": "De Lecco à Chamonix, sous des rideaux de pluie."
+        }
+      },
+      {
+        "nom": "Walker",
+        "dessin": "cassin-6",
+        "voie": "Voie abandonnée, trop de neige",
+        "detail": "Grandes Jorasses",
+        "texte": "Nous voulions achever le périple par le chef-d’œuvre de Riccardo. À Chamonix, la face nord était une vraie piste de ski. Cela ne retire rien à la joie du voyage."
+      }
+    ],
+    "citation": "Jamais je n’aurais imaginé ressentir un tel plaisir en arrivant à un col à vélo.",
+    "citationNote": "Très comparable à celui du sommet, après un long voyage en paroi."
+  },
+  {
+    "slug": "high-sierra",
+    "nom": "High Sierra",
+    "resume": "Hors sentier, en autonomie, avec le matériel de grimpe sur le dos.",
+    "parois": "Incredible Hulk · Mount Conness · Tuolumne Meadows",
+    "dateCourte": "juillet 2016",
+    "chapeau": "D’Incredible Hulk à Tuolumne Meadows, hors sentier.",
+    "duree": "9 jours",
+    "date": "juillet 2016",
+    "avec": "Avec Anaïs Aquioupou",
+    "intro": "Le poids des sacs, les immenses forêts de pins, un « off-piste » quasi tout le long, les bains froids, les bivouacs au bord de lacs sauvages, la pêche et les truites au barbecue.",
+    "encart": {
+      "titre": "Sur le granite",
+      "texte": "Six grandes voies en trad, loin des techniques de nos Préalpes calcaires. Neuf jours en autonomie."
+    },
+    "etapes": [
+      {
+        "nom": "Incredible Hulk",
+        "dessin": "high-sierra-1",
+        "detail": "Première étape",
+        "texte": "Une paroi réputée pour la beauté de ses lignes.",
+        "liaison": {
+          "trait": "1.5 8",
+          "rond": true,
+          "mode": "à pied",
+          "texte": "Hors sentier, de lac en lac."
+        }
+      },
+      {
+        "nom": "Mount Conness",
+        "dessin": "high-sierra-2",
+        "detail": "À mi-chemin",
+        "texte": "Un des joyaux de la traversée, sur le granite de l’épine dorsale de la Californie.",
+        "liaison": {
+          "trait": "1.5 8",
+          "rond": true,
+          "mode": "à pied",
+          "texte": "Les sacs sont lourds, les permis difficiles à obtenir. Nous nous arrêterons à Tuolumne."
+        }
+      },
+      {
+        "nom": "Tuolumne Meadows",
+        "dessin": "high-sierra-3",
+        "detail": "L’arrivée, dans le parc du Yosemite",
+        "texte": "Les voitures, la foule, les touristes. Le contraste est frappant."
+      }
+    ],
+    "citation": "Les joies d’une grimpe à l’américaine.",
+    "citationNote": "Et une parenthèse d’une petite semaine dans les Needles, tout au sud de la Sierra."
+  },
+  {
+    "slug": "aste",
+    "nom": "Aste",
+    "resume": "À vélo de la Brenta à l’Agner, pour six voies d’un ouvreur méconnu en France.",
+    "parois": "Cima d’Ambiez · Campanile Basso · Crozzon · Civetta · Marmolada · Agner",
+    "dateCourte": "août 2017",
+    "chapeau": "De la Brenta à l’Agner, sur les lignes d’Armando Aste.",
+    "duree": "15 jours",
+    "date": "août 2017",
+    "avec": "Avec Anaïs Aquioupou",
+    "intro": "Pour se plonger dans l’œuvre d’un alpiniste, il n’y a pas mieux qu’une pérégrination prolongée à la découverte de ses voies, traces intemporelles offertes en héritage.",
+    "encart": {
+      "titre": "Armando Aste",
+      "texte": "Né en 1926 à Rovereto, ouvrier dans une fabrique de tabac. Vingt et une voies nouvelles seulement. Peu, mais belles. Toutes méritent répétition."
+    },
+    "etapes": [
+      {
+        "nom": "Cima d’Ambiez",
+        "dessin": "aste-1",
+        "voie": "Voie de la Concorde",
+        "detail": "Face sud-est, 1955",
+        "texte": "Deux cordées rivales se retrouvent au refuge Agostini avec la même ambition. Le lendemain, tous les quatre attaquent le dièdre ensemble. Ainsi naquit la bien nommée voie de la Concorde.",
+        "liaison": {
+          "trait": "1.5 8",
+          "rond": true,
+          "mode": "à pied",
+          "texte": "Liaison vers le refuge Brentei, en contournant à moitié le Crozzon."
+        }
+      },
+      {
+        "nom": "Campanile Basso",
+        "dessin": "aste-2",
+        "voie": "Voie Rovereto",
+        "detail": "1961",
+        "texte": "Je suis surpris par l’audace de la ligne, qui passe dans la zone déversante tout en proposant une belle escalade libre. Vu l’heure, nous nous contenterons de l’épaule, sans fouler la cime.",
+        "liaison": {
+          "trait": "1.5 8",
+          "rond": true,
+          "mode": "à pied",
+          "texte": "Un emballement opportuniste, lié aux prévisions favorables de la météo."
+        }
+      },
+      {
+        "nom": "Crozzon di Brenta",
+        "dessin": "aste-3",
+        "voie": "Dièdre Aste-Navasa",
+        "detail": "Face nord-est, 900 m, 1959",
+        "texte": "Rarement j’ai ressenti une ambiance où le vide était aussi pesant. Dans le haut du dièdre, les brumes nous ont enveloppés, nous laissant songeurs quant à l’audace de cette première.",
+        "liaison": {
+          "trait": "9 7",
+          "rond": false,
+          "mode": "à vélo",
+          "texte": "Une nuit au bivouac du sommet, douze rappels, un déluge d’eau et de pierres. Puis le val Cembra et ses vignes, le val di Fassa, le col de San Pellegrino."
+        }
+      },
+      {
+        "nom": "Civetta",
+        "dessin": "aste-4",
+        "voie": "Aste-Susatti",
+        "detail": "Face nord-ouest, 1954",
+        "texte": "La paroi des parois. Un grand dièdre-fissure, au rocher et à l’ambiance exceptionnels, tel est le sentiment objectif d’un modeste répétiteur.",
+        "liaison": {
+          "trait": "9 7",
+          "rond": false,
+          "mode": "à vélo",
+          "texte": "Vers le refuge Falier, celui des galline felice, les poules heureuses."
+        }
+      },
+      {
+        "nom": "Marmolada",
+        "dessin": "aste-5",
+        "voie": "Canna d’Organo",
+        "detail": "Face sud, Aste et Solina, 1965",
+        "texte": "Dans le livre du refuge Falier, aucune ascension répertoriée depuis une décennie. C’est de loin la voie la plus engagée de notre périple. La nuit nous rattrape sur le glacier, en petites baskets.",
+        "liaison": {
+          "trait": "9 7",
+          "rond": false,
+          "mode": "à vélo",
+          "texte": "Vers l’Agner, plus sauvage et confidentiel."
+        }
+      },
+      {
+        "nom": "Agner",
+        "dessin": "aste-6",
+        "voie": "Andrea Oggioni",
+        "detail": "Spiz nord, 800 m",
+        "texte": "Luciano Piccolotto nous rejoint pour la dernière. Sommet de nuit, bivouac à la belle étoile. La qualité du rocher est inverse à sa fréquentation."
+      }
+    ],
+    "citation": "Décidé à lui écrire à notre retour, j’ai appris sa mort, survenue quatre jours après notre ascension de l’Agner.",
+    "citationNote": "Armando Aste, 1926-2017"
+  },
+  {
+    "slug": "livanos",
+    "nom": "Livanos",
+    "resume": "Dans la Moiazza et la Civetta, sur les traces du Grec.",
+    "parois": "Cima dei Tre · Castello della Busazza · Cima delle Mede · Cima Terranova",
+    "dateCourte": "septembre 2018",
+    "chapeau": "Quatre voies du Grec dans la Moiazza et la Civetta.",
+    "duree": "5 jours",
+    "date": "septembre 2018",
+    "avec": "Avec Christelle Bakhache",
+    "intro": "Je venais de lire un livre aux sonorités marseillaises, comme si cette illustre verve surgissait des mots. Il s’appelle Livanos, dit « le Grec ». Il a beaucoup grimpé avec sa femme aussi, chose rare à l’époque.",
+    "encart": {
+      "titre": "Georges Livanos",
+      "texte": "Né en 1923. Plus de cinq cents itinéraires ouverts, dont environ quatre-vingts dans les Dolomites. Ses voies recherchent autant la raideur que la rectitude."
+    },
+    "etapes": [
+      {
+        "nom": "Cima dei Tre",
+        "dessin": "livanos-1",
+        "voie": "Spigolo Ovest",
+        "detail": "Moiazza",
+        "texte": "Le début du tournage de notre film sur les traces du Grec.",
+        "liaison": {
+          "trait": "",
+          "rond": false
+        }
+      },
+      {
+        "nom": "Castello della Busazza",
+        "dessin": "livanos-2",
+        "voie": "Livanos-Lepage",
+        "detail": "Face sud-ouest, 20 août 1959",
+        "texte": "Une longue journée, et un retour de nuit au refuge Vazzoler.",
+        "liaison": {
+          "trait": "",
+          "rond": false
+        }
+      },
+      {
+        "nom": "Cima delle Mede",
+        "dessin": "livanos-3",
+        "detail": "Troisième voie",
+        "texte": "Avant de se rapprocher du cœur de la paroi des parois.",
+        "liaison": {
+          "trait": "",
+          "rond": false
+        }
+      },
+      {
+        "nom": "Cima della Terranova",
+        "dessin": "livanos-4",
+        "voie": "Livanos-Gabriel-Da Roit",
+        "detail": "Civetta, 700 m",
+        "texte": "Sept cents mètres de rocher pourri, et une ligne qui nous laissera des souvenirs impérissables. La descente, complexe et jamais fréquentée, sous la pluie, de nuit, dans un épais brouillard."
+      }
+    ],
+    "citation": "On était tout de même mieux qu’au bureau.",
+    "citationNote": "Au quatrième jour, sous la Terranova"
+  }
+]

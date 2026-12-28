@@ -1,0 +1,14 @@
+---
+// Affiche la version ordinateur et la version mobile d'un même dessin
+// (src/svg/<nom>-ordi.svg et -mobile.svg) ; le CSS n'en montre qu'une.
+interface Props { nom: string; class?: string }
+const { nom, class: classe } = Astro.props;
+const fichiers = import.meta.glob<string>('../svg/**/*.svg', { query: '?raw', import: 'default', eager: true });
+const ordi = fichiers[`../svg/${nom}-ordi.svg`];
+const mobile = fichiers[`../svg/${nom}-mobile.svg`];
+if (!ordi || !mobile) throw new Error(`Dessin introuvable : ${nom}`);
+---
+<div class:list={['dessin', classe]}>
+  <div class="ordi" set:html={ordi} />
+  <div class="mobile" set:html={mobile} />
+</div>

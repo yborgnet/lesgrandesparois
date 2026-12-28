@@ -1,0 +1,27 @@
+---
+import '../styles/site.css';
+import { enLigne, lien } from '../data/site';
+interface Props { titre: string; description: string }
+const { titre, description } = Astro.props;
+const canonique = new URL(Astro.url.pathname, Astro.site);
+---
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{titre}</title>
+    <meta name="description" content={description} />
+    {!enLigne && <meta name="robots" content="noindex" />}
+    <link rel="canonical" href={canonique} />
+    <link rel="icon" type="image/svg+xml" href={lien('favicon.svg')} />
+    <meta name="theme-color" content="#f3f1ec" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="fr_FR" />
+    <meta property="og:site_name" content="Les Grandes Parois" />
+    <meta property="og:title" content={titre} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonique} />
+  </head>
+  <body><slot /></body>
+</html>

@@ -1,0 +1,29 @@
+---
+import Page from '../../layouts/Page.astro';
+import EnTete from '../../components/EnTete.astro';
+import Dessin from '../../components/Dessin.astro';
+import { lien, liens } from '../../data/site';
+---
+<Page titre="Oltre l’invisibile, Sass Maor, Les Grandes Parois" description="Récit de l’ouverture d’Oltre l’invisibile, face Est du Sass Maor, septembre 2023. 1 000 m, 23 longueurs, VIII max, sans un spit.">
+  <EnTete actif="voies" />
+  <main>
+    <div class="oltre-titre">
+      <h1>Oltre<br />l’invisibile</h1>
+      <p><b>Sass Maor, face Est</b><br />Septembre 2023, avec Antoine Bouqueret<br /><span>1 000 m, 23 longueurs, VIII max, VII obligatoire<br />Ouverte sans un spit</span></p>
+    </div>
+    <div class="oltre">
+      <div><Dessin nom="accueil/oltre-page" /><p class="note">Tracé et relais relevés sur la photo de la face.</p></div>
+      <div class="oltre-recit">
+        <p class="lettre">Tout commence par une envie, sorte de mélodie lancinante qui revient ponctuellement et devient obsessionnelle. Pendant trois ans, j’ai inspecté les photos. Ce qui était évident, c’est que rien n’était évident. Aucune fissure, aucun dièdre. La ligne était invisible.</p>
+        <article><p class="jour">Jour 1</p><h2>Résoudre l’énigme Koller</h2><p>Pourquoi Igor Koller, grand ouvreur, s’était-il arrêté dans la partie basse sans sortir au sommet ? Nous commençons par le haut. L’ambiance est humide, les tritons sont de sortie. Deux longueurs au-dessus de la rampe Solleder, et les gouttes commencent à tomber. À la Ritonda, on nous sert un bon cappuccino devant l’imposante photo de la face.</p></article>
+        <article><p class="jour">Jour 2</p><h2>Six ressauts dans le brouillard</h2><p>Réveil à 3 h 30. Une ouverture nous offre la Voie lactée, puis le brouillard se réapproprie la paroi. Au cinquième ressaut, en une fraction de seconde, je me retrouve la tête la première. Quatre ou cinq mètres de chute, sur une vire. Je repars. Dans le dernier mur, Antoine force le passage. On ne se voit plus, et par-delà l’invisible, les voix percent. Nous sortons au sommet. Sommet paradoxal, il nous reste encore la moitié de la voie à ouvrir.</p></article>
+        <article><p class="jour">Jour 3</p><h2>Les dalles d’argent</h2><p>Pour la première fois, nous voyons la face, éclairée par les lumières matinales. À chaque relais, je sors la photo de la paroi et place un point qui l’indique. Quand l’escalade se tend entre deux protections, on ne pense plus à rien. Le topo s’écrit presque tout seul : tout droit, VI+, 50 m.</p></article>
+        <article><p class="jour">Le soir</p><h2>Une vire, en pleine paroi</h2><p>Le brouillard s’est retiré. Le coucher de soleil éclaire une magnifique mer de nuages. Nous nous posons au milieu de la face, les derniers vivres y passent. Nous fêtons une ascension sans être sur un sommet. Ça me plaît.</p></article>
+      </div>
+    </div>
+  </main>
+  <footer class="trav-fin nuit">
+    <p class="citation">Je n’en reviens toujours pas qu’il n’existe pas déjà une voie ici.</p>
+    <nav aria-label="Autre voie"><a class="suivante" href={liens.sogno}>Sogno d’eternità <i>↗</i><span>L’autre voie ouverte au Sass Maor</span></a><a href={lien('#contact')}>Me contacter</a></nav>
+  </footer>
+</Page>

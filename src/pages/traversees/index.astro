@@ -1,0 +1,37 @@
+---
+import Page from '../../layouts/Page.astro';
+import EnTete from '../../components/EnTete.astro';
+import Dessin from '../../components/Dessin.astro';
+import Contact from '../../components/Contact.astro';
+import { lien } from '../../data/site';
+import traversees from '../../data/traversees.json';
+---
+<Page titre="Traversées, Les Grandes Parois" description="Relier des parois à pied ou à vélo, sur les traces de Bonatti, Cassin, Aste ou Livanos. Neuf traversées en grandes voies, et la prochaine dans les Dolomites.">
+  <EnTete actif="traversees" />
+  <main>
+    <section class="cartes">
+      <h1>Traversées</h1>
+      <p class="chapeau">Itinérer pour itérer. Relier des parois à pied ou à vélo, souvent sur les traces de celui qui les a ouvertes.</p>
+      {traversees.map((t) => (
+        <a class="carte" href={lien(`traversees/${t.slug}/`)}>
+          <div class="carte-texte"><h2>{t.nom}</h2><p class="fiche"><b>{t.duree}</b><span>, {t.dateCourte}<br />{t.avec}</span></p><p class="resume">{t.resume}</p></div>
+          <Dessin nom={`traversees/${t.slug}-carte`} />
+          <p class="noms">{t.parois}</p>
+        </a>
+      ))}
+    </section>
+    <section class="avenir nuit">
+      <article>
+        <div><p class="sur">PROCHAINE TRAVERSÉE</p><h2>Civetta<br />Marmolada<br />Sass Maor</h2><p class="chapeau">Les trois plus belles parois des Dolomites, en un seul voyage.</p><p class="fiche">Dates à venir.</p></div>
+        <Dessin nom="traversees/prochaine" />
+        <p class="noms">Civetta <i>Philipp-Flamm</i><br />Marmolada <i>Tempi Moderni</i><br />Sass Maor <i>Change is Life puis Scherzi d’estate</i></p>
+      </article>
+      <article class="petite">
+        <div><p class="sur">À SUIVRE</p><h2>Detassis</h2><p class="chapeau">La Brenta de refuge en refuge, par les voies de celui qui en fut le roi.</p><p class="fiche">Dolomites de Brenta.</p></div>
+        <Dessin nom="traversees/detassis" />
+        <p class="noms">Crozzon di Brenta · Brenta Alta · Croz dell’Altissimo</p>
+      </article>
+    </section>
+  </main>
+  <Contact />
+</Page>

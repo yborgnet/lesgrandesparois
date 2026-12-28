@@ -1,0 +1,15 @@
+---
+import Logo from './Logo.astro';
+import { liens } from '../data/site';
+---
+<section class="contact nuit" id="contact">
+  <h2>Dites-moi ce que vous grimpez, je vous dirai où partir.</h2>
+  <div class="boutons">
+    <a class="bouton plein" href={liens.whatsapp}>Écrire sur WhatsApp</a>
+    <a class="bouton" href={liens.lettre}>Recevoir la lettre</a>
+  </div>
+  <footer>
+    <Logo />
+    <p><span>Yann Borgnet, guide de haute montagne UIAGM</span><span class="point"> · </span><a href={liens.cgv}>Conditions générales de vente</a></p>
+  </footer>
+</section>
