@@ -6,7 +6,7 @@ Site d'escalade de Yann Borgnet, construit avec Astro à partir des maquettes «
 
 - `npm install`, puis `npm run dev` pour voir le site en local
 - `npm run build` construit le site dans `dist/`
-- chaque envoi sur `main` publie l'aperçu GitHub Pages
+- chaque envoi sur `main` publie le site
 
 ## Où modifier quoi
 
@@ -17,9 +17,6 @@ Site d'escalade de Yann Borgnet, construit avec Astro à partir des maquettes «
 - Couleurs, tailles, mise en page : `src/styles/site.css` (ordinateur à partir de 900 px)
 - Dessins : `src/svg/`, une version `-ordi` et une version `-mobile` par dessin
 
-## Passer sur lesgrandesparois.com
+## Domaine
 
-1. Mettre `BASE_PATH: /` dans `.github/workflows/deploy.yml`.
-2. Déclarer le domaine dans Settings > Pages, puis régler les DNS chez OVH.
-
-Tant que `BASE_PATH` n'est pas `/`, toutes les pages sont en `noindex`.
+Le site est servi sur https://lesgrandesparois.com/ (Settings > Pages, DNS chez OVH). `BASE_PATH: /` dans `.github/workflows/deploy.yml` active aussi le référencement et le plan du site ; toute autre valeur remet les pages en `noindex`.
