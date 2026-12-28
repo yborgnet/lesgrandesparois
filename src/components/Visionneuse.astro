@@ -1,0 +1,27 @@
+<dialog class="visionneuse nuit" aria-label="Photo en grand">
+  <button type="button" data-fermer aria-label="Fermer">✕</button>
+  <button type="button" data-pas="-1" aria-label="Photo précédente">‹</button>
+  <figure><img alt="" /><figcaption></figcaption></figure>
+  <button type="button" data-pas="1" aria-label="Photo suivante">›</button>
+</dialog>
+<script>
+  const boite = document.querySelector<HTMLDialogElement>('.visionneuse')!;
+  const image = boite.querySelector('img')!;
+  const legende = boite.querySelector('figcaption')!;
+  // Une même photo peut figurer dans le récit et dans la galerie : on ne la montre qu'une fois.
+  const imgs = [...document.querySelectorAll<HTMLImageElement>('[data-photo] img')];
+  const photos = [...new Map(imgs.map((i) => [i.src, i.alt])).entries()];
+  let n = 0;
+  const montre = (i: number) => {
+    n = (i + photos.length) % photos.length;
+    [image.src, image.alt] = photos[n];
+    legende.textContent = `${photos[n][1]}  ·  ${n + 1} / ${photos.length}`;
+  };
+  imgs.forEach((i) => i.closest('button')!.addEventListener('click', () => { montre(photos.findIndex((p) => p[0] === i.src)); boite.showModal(); }));
+  boite.addEventListener('click', (e) => {
+    const b = (e.target as HTMLElement).closest('button');
+    if (b?.dataset.pas) montre(n + Number(b.dataset.pas));
+    else if (e.target !== image) boite.close();
+  });
+  boite.addEventListener('keydown', (e) => { if (e.key === 'ArrowLeft') montre(n - 1); if (e.key === 'ArrowRight') montre(n + 1); });
+</script>

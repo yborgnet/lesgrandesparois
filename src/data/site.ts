@@ -11,7 +11,6 @@ export const liens = {
   lettre: 'https://lesgrandsraidsaski.com/newsletter/',
   cgv: 'https://lesgrandsraidsaski.com/cgv/',
   raids: 'https://lesgrandsraidsaski.com/',
-  sogno: 'https://lesgrandsraidsaski.com/topos/sogno-d-eternita-sass-maor/',
 };
 
 export const menu = [

@@ -1,0 +1,129 @@
+---
+// Repris de la page « Sardaigne, grandes voies 2026 » de l'ancien site, reprogrammé à l'automne 2027.
+import Page from '../../layouts/Page.astro';
+import EnTete from '../../components/EnTete.astro';
+import Dessin from '../../components/Dessin.astro';
+import Photo from '../../components/Photo.astro';
+import Visionneuse from '../../components/Visionneuse.astro';
+import { lien, liens } from '../../data/site';
+
+const D = '/photos/sardaigne/';
+const ph = (nom: string, alt: string, h = 1068) => ({ src: `${D}${nom}-1600.jpg`, petit: { src: `${D}${nom}-800.jpg`, width: 800 }, alt, w: 1600, h });
+const photos = {
+  hero: ph('pedra-longa-paroi-calcaire-et-mer', 'Pedra Longa, la paroi calcaire et la mer'),
+  longa: ph('pedra-longa-escalade-au-bord-de-la-mer', 'Pedra Longa, escalade au bord de la mer', 900),
+  longa2: ph('pedra-longa-grande-voie-au-dessus-de-la-mer', 'Pedra Longa, grimpeuse vue d’en haut, la mer bleue et les vagues au pied de la paroi'),
+  giradili: ph('punta-giradili-grimpeur-sur-dalle-calcaire', 'Punta Giradili, grimpeur sur une dalle calcaire', 900),
+  giradili2: ph('punta-giradili-dalle-calcaire-en-grande-voie', 'Punta Giradili, dalle calcaire en grande voie', 900),
+  giradili3: ph('punta-giradili-grande-voie-et-montagne-calcaire', 'Punta Giradili, grande voie au-dessus du maquis', 900),
+  sommet: ph('punta-giradili-pause-au-sommet-face-a-la-mer', 'Pause au sommet de Punta Giradili, face à la mer', 900),
+  cote: ph('punta-giradili-vue-sur-la-cote-mediterraneenne', 'Depuis Punta Giradili, vue sur la côte', 900),
+  goloritze: ph('cala-goloritze-falaises-calcaires-et-mer', 'Cala Goloritzè, tours calcaires au-dessus de la mer', 900),
+  ginnircu: ph('monte-ginnircu-grande-voie-en-sardaigne-01', 'Monte Ginnircu, grimpeur dans un mur sculpté'),
+  ginnircu2: ph('monte-ginnircu-grande-voie-en-sardaigne-02', 'Monte Ginnircu, longueur en dièdre'),
+  ginnircu3: ph('monte-ginnircu-panorama-sur-pedra-longa', 'Panorama sur Pedra Longa depuis le Monte Ginnircu', 1069),
+  cusidore: ph('punta-cusidore-grimpeuse-sur-paroi-verticale', 'Punta Cusidore, grimpeuse sur une paroi verticale', 1069),
+  cusidore2: ph('punta-cusidore-grimpeuse-en-grande-voie', 'Punta Cusidore, grimpeuse souriante en grande voie', 1069),
+  cusidore3: ph('punta-cusidore-grimpeur-sur-paroi-raide', 'Punta Cusidore, grimpeur dans un dévers', 1069),
+  gonone: ph('cala-gonone-escalade-au-dessus-de-la-mer-turquoise', 'Cala Gonone, escalade au-dessus de la mer turquoise', 900),
+  ornisai: ph('ornisai-grimpeur-sous-un-toit-calcaire', 'Ornisai, grimpeur sous un grand toit'),
+};
+const infos = [
+  ['Destination', 'Côte est de la Sardaigne et Supramonte'],
+  ['Quand', 'Automne 2027, semaine à fixer avec les participants'],
+  ['Durée', '8 jours, 7 nuits'],
+  ['Format', 'Trois camps de base : Baunei, plateau du Golgo, Oliena'],
+  ['Groupe', '2 participants maximum, avec le guide'],
+  ['Niveau', 'À l’aise dans le 6b, expérience de la grande voie et bonne condition pour enchaîner plusieurs journées'],
+  ['Style', 'Voies équipées, longues voies calcaires et possibilités en terrain d’aventure'],
+  ['Hébergements', 'B&B simples et typiques, refuge sur le plateau'],
+  ['Accès', 'Aéroport d’Olbia'],
+];
+const camps = [
+  { n: '2 nuits', nom: 'Baunei', dessin: 'baunei', lieux: 'Mer, Pedra Longa, Punta Giradili', photo: photos.longa,
+    texte: 'Petit B&B dans le village. Depuis Baunei, les accès à Pedra Longa et aux grandes faces de Giradili sont rapides.',
+    voies: [['Giai Amus a Obiare', 'Pedra Longa', '155 m', '6b'], ['Marinaio di Foresta', 'Pedra Longa', '190 m', '6a+'], ['Parthenia', 'Punta Giradili', '220 m', '6b+'], ['Mediterraneo', 'Punta Giradili, option plus soutenue', '240 m', '7a+ max'], ['Atlantide', 'Grosse journée en longueur', 'env. 400 m', '6a+']] },
+  { n: '2 nuits', nom: 'Plateau du Golgo', dessin: 'golgo', lieux: 'Supramonte, refuge, Goloritzè', photo: photos.goloritze,
+    texte: 'À seulement quelques kilomètres de Baunei, mais dans une tout autre ambiance : refuge, cuisine sarde et départ direct vers le cœur du Supramonte.',
+    voies: [['Sole Incantatore', 'Aguglia di Goloritzè', '140 m', '6c, 6b oblig.'], ['Sweet Helen', 'Aguglia di Goloritzè', '120 m', '6c, 6a+ oblig.'], ['Sintomi Primordiali', 'Monte Ginnircu, trad', '350 m', '6c, 6b oblig.']],
+    note: 'Le programme peut aussi rester plus « plaisir » et consacrer deux journées aux lignes de Goloritzè, selon le niveau et l’envie de la cordée.' },
+  { n: '3 nuits', nom: 'Oliena', dessin: 'oliena', lieux: 'Village sarde, Cusidore, terrain d’aventure', photo: photos.cusidore,
+    texte: 'Fin de semaine dans le village d’Oliena, avec restaurants et bars accessibles à pied et le Supramonte juste derrière.',
+    voies: [['Fattoria McKenzie', 'Punta Cusidore, équipée', '290 m', '6b+'], ['Diamanti e Ruggine', 'Punta Cusidore', '290 m', '6c, 6a+ oblig.'], ['L’Ombra della mia Mano', 'Punta Cusidore, rééquipée en 2025', '300 m', '6b+'], ['Il Drago Immortale', 'Punta Cusidore, trad', '320 m', '6c, 6b+ oblig.'], ['Via dell’Amicizia', 'Punta Cusidore, vraie grosse journée trad', '690 m', '6b']] },
+];
+const vols = [
+  { sur: 'Jour d’arrivée, Cala Gonone', titre: 'Une première grande voie au-dessus de la mer',
+    voies: [['Mine Vaganti', 'La Poltrona', '170 m', '6c'], ['Oceano Mare', 'Biddiriscottai', '180 m', '6b+'], ['Deutsch Wall', 'La Poltrona', '170 m', '6c'], ['L’Alchimista', 'Grotta dei Colombi, si tout roule parfaitement', '210 m', '6c+']],
+    note: 'Olbia, Cala Gonone : environ 1 h 30. Cala Gonone, Baunei : environ 50 min.' },
+  { sur: 'Jour du retour, Surtana ou Cala Gonone', titre: 'Une dernière voie avant Olbia',
+    voies: [['Trans Surtana Express', 'Équipée', '125 m', '6c'], ['Orizzonte Perduto', 'Mixte', '145 m', '6b+']],
+    note: 'Ou retour vers Cala Gonone si une des lignes du premier jour reste à faire. Oliena, aéroport d’Olbia : environ 1 h 30. Le programme du dernier jour sera choisi avec une marge confortable sur le vol.' },
+];
+const galerie = [photos.giradili, photos.ginnircu, photos.longa2, photos.cusidore2, photos.ornisai, photos.giradili3, photos.cusidore3, photos.ginnircu2, photos.sommet, photos.giradili2, photos.ginnircu3, photos.cote];
+---
+<Page titre="Sardaigne, grandes voies entre mer et Supramonte, automne 2027, Les Grandes Parois" description="Voyage d’escalade en Sardaigne à l’automne 2027 : 8 jours de grandes voies à Baunei, Goloritzè et Oliena, 2 participants maximum, avec Yann Borgnet, guide UIAGM." image={photos.hero.src}>
+  <div class="hero nuit">
+    <Photo {...photos.hero} zoom={false} class="hero-photo" />
+    <EnTete actif="voyages" />
+    <div class="hero-texte">
+      <p class="sur">VOYAGE, AUTOMNE 2027</p>
+      <h1>Sardaigne</h1>
+      <p class="chapeau">Grandes voies entre mer et Supramonte</p>
+      <ul class="cles"><li><b>8 jours</b>, 7 nuits</li><li><b>3</b> camps de base</li><li>voies autour de <b>6b, 6c</b></li><li><b>2</b> participants maximum</li></ul>
+      <p class="hero-liens"><a class="bouton plein" href={liens.whatsapp}>En parler sur WhatsApp</a><a class="bouton" href="#camps">Voir le programme</a></p>
+    </div>
+  </div>
+  <main>
+    <section class="trav-intro">
+      <div class="intro-textes"><p>Une semaine de grandes voies sur la côte est de la Sardaigne, avec trois camps de base et un programme volontairement souple.</p><p>Le fil conducteur : grimper du calcaire maritime de Baunei aux grandes parois du Supramonte, puis terminer autour d’Oliena sur des itinéraires plus montagne et, si la cordée en a envie, en terrain d’aventure.</p></div>
+      <aside><h2>Les voies se choisissent sur place</h2><p>Météo, vent, état du rocher, rythme de la cordée et envie de plus ou moins d’engagement guideront le programme.</p></aside>
+    </section>
+    <section class="bloc suite deux"><h2>En bref</h2><dl>{infos.map(([a, b]) => <div><dt>{a}</dt><dd>{b}</dd></div>)}</dl></section>
+    <section class="camps" id="camps">
+      <div class="bloc"><h2>Trois camps de base</h2><p class="chapeau">Changer de décor sans passer la semaine en voiture.</p></div>
+      {camps.map((c) => (
+        <article class="camp">
+          <div class="camp-images"><Dessin nom={`voyages/${c.dessin}`} /><Photo {...c.photo} sizes="(min-width:900px) 45vw, 100vw" /></div>
+          <div class="camp-texte">
+            <p class="jour">{c.n}</p><h3>{c.nom}</h3><p class="fiche">{c.lieux}</p><p>{c.texte}</p>
+            <ul class="lignes">{c.voies.map(([a, b, m, g]) => <li><p><b>{a}</b><span>{b}</span></p><p><b>{g}</b><span>{m}</span></p></li>)}</ul>
+            {c.note && <p class="note">{c.note}</p>}
+          </div>
+        </article>
+      ))}
+    </section>
+    <section class="bloc nuit">
+      <h2>Grimper aussi les jours de vol</h2>
+      <p class="chapeau">Avec une arrivée matinale ou la veille au soir et un vol retour tardif, Cala Gonone et Surtana ajoutent deux secteurs au voyage.</p>
+      <div class="vols">
+        <Photo {...photos.gonone} sizes="(min-width:900px) 40vw, 100vw" />
+        {vols.map((v) => <div><p class="jour">{v.sur}</p><h3>{v.titre}</h3><ul class="lignes">{v.voies.map(([a, b, m, g]) => <li><p><b>{a}</b><span>{b}</span></p><p><b>{g}</b><span>{m}</span></p></li>)}</ul><p class="note">{v.note}</p></div>)}
+      </div>
+    </section>
+    <section class="bloc deux" id="budget">
+      <div><h2>Dates et budget</h2><p class="chapeau">Une semaine à construire avec les participants.</p></div>
+      <div>
+        <dl>
+          <div><dt>Dates</dt><dd>Automne 2027. La semaine sera choisie avec les participants, pour accorder au mieux les vols vers Olbia depuis Genève ou un autre aéroport.</dd></div>
+          <div><dt>Encadrement</dt><dd><b>600 € par jour pour le groupe</b>, sans variation liée à la difficulté ou à l’engagement de la voie. Sur 8 jours à 2 participants : 2 400 € par personne.</dd></div>
+          <div><dt>Budget global indicatif</dt><dd><b>Environ 3 400 à 4 000 € par personne</b>, à 2 participants : encadrement, vols et bagages, part de voiture et de carburant, B&B et refuge, repas courants et partage des frais du guide. La fourchette dépend surtout des billets d’avion et du confort des hébergements.</dd></div>
+        </dl>
+        <p>Ce n’est pas un voyage tout compris : je facture uniquement l’encadrement en montagne. Les participants réservent et règlent directement les vols, la voiture, les hébergements et les repas. C’est ce qui permet de garder des dates ouvertes, de choisir le niveau de confort et d’adapter le budget, sans marge ajoutée sur les prestations de voyage.</p>
+        <p>Les frais communs (voiture, carburant, voyage et hébergement du guide) sont partagés entre les participants.</p>
+        <p class="note">Les montants du budget global sont des estimations et peuvent évoluer au moment des réservations.</p>
+      </div>
+    </section>
+    <section class="bloc suite">
+      <h2>Un premier tour de l’île en 2017</h2>
+      <p class="chapeau">Du calcaire, du vide et la Méditerranée.</p>
+      <p class="recit-2017">En 2017, j’ai réalisé à titre amateur un voyage d’escalade en Sardaigne, avec l’idée d’explorer plusieurs sites et plusieurs styles de grimpe. Cala Gonone, Punta Cusidore, Cala Goloritzè, Punta Giradili, Pedra Longa, Monte Ginnircu. J’y ai découvert les accès, les ambiances, le rocher et la complémentarité de ces secteurs. Cette sélection de voies en vient en partie, et les photos de cette page aussi.</p>
+      <div class="galerie">{galerie.map((x) => <Photo {...x} sizes="(min-width:900px) 33vw, 50vw" />)}</div>
+    </section>
+  </main>
+  <footer class="trav-fin nuit">
+    <div><h2>Envie d’en parler ?</h2><p class="chapeau">On cale la semaine, les vols et le niveau de confort ensemble, avant de réserver.</p><p class="boutons"><a class="bouton plein" href={liens.whatsapp}>Écrire sur WhatsApp</a><a class="bouton" href={liens.lettre}>Recevoir la lettre</a></p></div>
+    <nav aria-label="Suite"><a class="suivante" href={lien('#voyages')}>Où l’on part grimper <i>→</i><span>Toutes les destinations</span></a><a href={lien('traversees/')}>Traversées</a><a href={lien('mentions-legales/')}>Mentions légales</a></nav>
+    <p class="mention">Silhouettes stylisées et tracés schématiques. Ils ne remplacent pas un topo.</p>
+  </footer>
+  <Visionneuse />
+</Page>

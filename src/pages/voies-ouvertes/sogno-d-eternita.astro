@@ -1,0 +1,9 @@
+---
+import Voie from '../../components/Voie.astro';
+import { sogno } from '../../data/voies/sogno-d-eternita-sass-maor';
+import { lien } from '../../data/site';
+const r = sogno.recit!;
+---
+<Voie topo={sogno} dessin="voies/sogno" noteDessin="Tracé et relais relevés sur le topo des ouvreurs. En pointillés, la descente de la Banca Orba et l’arête finale."
+  recit={r.blocks.map((b) => ({ textes: b.paragraphs, photos: b.photos }))} titreRecit={r.title} noteRecit={r.note!.fr} signature={r.signature}
+  suivante={{ nom: 'Oltre l’invisibile', href: lien('voies-ouvertes/oltre-l-invisibile/'), note: 'La première voie ouverte au Sass Maor' }} />

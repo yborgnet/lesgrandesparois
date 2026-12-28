@@ -1,0 +1,101 @@
+---
+/** Page d'une voie ouverte, reprise du gabarit « Topo » de lesgrandsraidsaski.com (TopoVoie.astro). */
+import Page from '../layouts/Page.astro';
+import EnTete from './EnTete.astro';
+import Dessin from './Dessin.astro';
+import Photo from './Photo.astro';
+import Visionneuse from './Visionneuse.astro';
+import { lien, liens } from '../data/site';
+import type { TopoPhoto, VoieTopo } from '../data/voies/types';
+
+export type Bloc = { sur?: string; titre?: string; textes: string[]; photos?: TopoPhoto[] };
+interface Props { topo: VoieTopo; dessin: string; noteDessin: string; recit: Bloc[]; titreRecit?: string; noteRecit?: string; signature?: string; suivante: { nom: string; href: string; note: string } }
+const { topo, dessin, noteDessin, recit, titreRecit, noteRecit, signature, suivante } = Astro.props;
+const t = (s: string) => s.replace(/'/g, '’').replace(/ ([;:?!»])/g, '\u00a0$1');
+const nf = new Intl.NumberFormat('fr-FR', { useGrouping: 'always' });
+const hero = topo.photoHero!;
+const vedettes = topo.galleryFeatured ?? topo.gallery!.length;
+const p = (x: TopoPhoto) => ({ src: x.src, petit: x.small ?? { src: x.src.replace(/\.jpg$/, '-800.jpg'), width: x.height > x.width ? 800 : 800 }, alt: t(x.alt.fr), w: x.width, h: x.height });
+const maj = new Intl.DateTimeFormat('fr-FR', { dateStyle: 'long' }).format(new Date(topo.updated));
+const article = topo.recit?.article;
+---
+<Page titre={`${t(topo.name.fr)}, topo et récit, Sass Maor, Les Grandes Parois`} description={t(topo.seo.description.fr)} image={hero.src}>
+  <div class="hero nuit">
+    <Photo {...p(hero)} zoom={false} class="hero-photo" />
+    <EnTete actif="voies" />
+    <div class="hero-texte">
+      <p class="sur">OUVERTURE {topo.openedYear}</p>
+      <h1 class="italique">{t(topo.name.fr)}</h1>
+      <p class="chapeau">{t(topo.subtitle.fr)}</p>
+      <ul class="cles">
+        <li><b>{nf.format(topo.lengthM)} m</b> de voie</li><li><b>{topo.pitches.length}</b> longueurs</li><li><b>{topo.maxGrade}</b></li><li>{topo.summit.name} <b>{nf.format(topo.summit.ele)} m</b></li>
+      </ul>
+      <p class="hero-liens"><a class="bouton plein" href="#recit">Lire le récit</a><a class="bouton" href="#longueurs">Voir les longueurs</a></p>
+    </div>
+  </div>
+  <main>
+    {topo.dedication && <p class="dedicace">{t(topo.dedication.fr)}</p>}
+    <section class="bloc fiche-voie" id="fiche">
+      <div class="fiche-dessin"><Dessin nom={dessin} /><p class="note">{noteDessin}</p></div>
+      <div>
+        <h2>Fiche technique</h2>
+        <dl>{topo.facts.filter((f) => f.value).map((f) => <div><dt>{f.label.fr}</dt><dd>{t(f.value!.fr)}</dd></div>)}</dl>
+        <p class="note">{t(topo.method.fr)}</p>
+      </div>
+    </section>
+    {topo.schema && (
+      <section class="bloc suite" id="topo">
+        <h2>Le topo</h2>
+        <div class="topos">
+          {[topo.schema, topo.sketch?.photo].map((x, i) => x && (
+            <div>
+              <Photo src={x.src} alt={t(x.alt.fr)} w={x.width} h={x.height} />
+              <a class="fleche" href={lien(x.src)} download={i ? topo.sketch!.filename : topo.download!.filename}>{i ? 'Télécharger le schéma' : 'Télécharger le topo'} ↓</a>
+            </div>
+          ))}
+        </div>
+      </section>
+    )}
+    <section class="bloc suite recit" id="recit">
+      <h2>Le récit</h2>
+      {titreRecit && <p class="chapeau">{t(titreRecit)}</p>}
+      {noteRecit && <p class="note">{noteRecit}</p>}
+      {recit.map((b) => (
+        <article>
+          <div class="recit-texte">{b.sur && <p class="jour">{b.sur}</p>}{b.titre && <h3>{b.titre}</h3>}{b.textes.map((x) => <p>{t(x)}</p>)}</div>
+          {b.photos?.length ? <div class="recit-photos">{b.photos.map((x) => <Photo {...p(x)} sizes="(min-width:900px) 45vw, 100vw" />)}</div> : null}
+        </article>
+      ))}
+      {signature && <p class="signature">{signature}</p>}
+      {article && <p><a class="fleche" href={article.href}>{article.label.fr} ↗</a></p>}
+    </section>
+    <section class="bloc suite" id="longueurs">
+      <h2>Longueurs</h2>
+      <ol class="longueurs">
+        {topo.pitches.map((l) => (
+          <>
+            {l.before && <li class="entre"><p>{t(l.before.fr)}</p></li>}
+            <li><p class="l-tete"><span>L{l.n}</span><b>{l.grade}</b><i>{l.lengthM} m</i></p><p>{l.text && t(l.text.fr)}</p></li>
+          </>
+        ))}
+      </ol>
+    </section>
+    {(topo.descent.length > 0 || topo.sources.length > 0) && (
+      <section class="bloc suite deux">
+        <h2>Descente et sources</h2>
+        <div class="sources">{topo.descent.map((d) => <p>{t(d.fr)}</p>)}{topo.sources.map((s) => <p><a class="fleche" href={s.href}>{t(s.label.fr)} ↗</a></p>)}</div>
+      </section>
+    )}
+    <section class="bloc suite" id="galerie">
+      <h2>Photos</h2>
+      <div class="galerie">{topo.gallery!.slice(0, vedettes).map((x) => <Photo {...p(x)} sizes="(min-width:900px) 33vw, 50vw" class={x.height > x.width ? 'haute' : ''} />)}</div>
+      {topo.gallery!.length > vedettes && <details class="plus"><summary>Voir toutes les photos ({topo.gallery!.length})</summary><div class="galerie">{topo.gallery!.slice(vedettes).map((x) => <Photo {...p(x)} sizes="(min-width:900px) 33vw, 50vw" class={x.height > x.width ? 'haute' : ''} />)}</div></details>}
+    </section>
+  </main>
+  <footer class="trav-fin nuit">
+    <div><h2>Grimper cette voie avec un guide</h2><p class="boutons"><a class="bouton plein" href={liens.whatsapp}>Écrire sur WhatsApp</a></p></div>
+    <nav aria-label="Autre voie"><a class="suivante" href={suivante.href}>{suivante.nom} <i>→</i><span>{suivante.note}</span></a><a href={lien('#voies-ouvertes')}>Voies ouvertes</a><a href={lien('#contact')}>Me contacter</a></nav>
+    <p class="mention">Informations indicatives. Conditions de rocher à vérifier avant de partir. Mise à jour le {maj}.</p>
+  </footer>
+  <Visionneuse />
+</Page>

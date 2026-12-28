@@ -20,3 +20,10 @@ Site d'escalade de Yann Borgnet, construit avec Astro à partir des maquettes «
 ## Domaine
 
 Le site est servi sur https://lesgrandesparois.com/ (Settings > Pages, DNS chez OVH). `BASE_PATH: /` dans `.github/workflows/deploy.yml` active aussi le référencement et le plan du site ; toute autre valeur remet les pages en `noindex`.
+
+## Voies ouvertes et voyages
+
+- `src/data/voies/` : données des voies, copiées telles quelles de `lgrs-site/src/data/topos` (mêmes types), affichées par `src/components/Voie.astro`.
+- `src/pages/voyages/sardaigne.astro` : voyage repris de l'ancien site, programmé à l'automne 2027.
+- `outils/dessins.py` : régénère les dessins de Sogno d'eternità et des camps sardes.
+- Photos dans `public/photos/`, en deux tailles.

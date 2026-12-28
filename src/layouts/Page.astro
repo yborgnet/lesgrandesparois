@@ -1,8 +1,8 @@
 ---
 import '../styles/site.css';
 import { enLigne, lien } from '../data/site';
-interface Props { titre: string; description: string }
-const { titre, description } = Astro.props;
+interface Props { titre: string; description: string; image?: string }
+const { titre, description, image } = Astro.props;
 const canonique = new URL(Astro.url.pathname, Astro.site);
 ---
 <!doctype html>
@@ -21,6 +21,7 @@ const canonique = new URL(Astro.url.pathname, Astro.site);
     <meta property="og:site_name" content="Les Grandes Parois" />
     <meta property="og:title" content={titre} />
     <meta property="og:description" content={description} />
+    {image && <meta property="og:image" content={new URL(lien(image), Astro.site)} />}
     <meta property="og:url" content={canonique} />
   </head>
   <body><slot /></body>

@@ -3,6 +3,7 @@ import Page from '../layouts/Page.astro';
 import EnTete from '../components/EnTete.astro';
 import Dessin from '../components/Dessin.astro';
 import Contact from '../components/Contact.astro';
+import Photo from '../components/Photo.astro';
 import { lien, liens } from '../data/site';
 const destinations = ['Sardaigne', 'Jordanie', 'Mauritanie', 'Espagne', 'Maroc', 'Chamonix', 'Dolomites'];
 const niveau = [
@@ -27,9 +28,14 @@ const niveau = [
     <section class="parois nuit" id="voyages">
       <Dessin nom="accueil/parois" class="fond" />
       <div class="parois-titre"><h2>Où l’on part grimper</h2><p>Et d’autres parois à venir</p></div>
-      <ul>{destinations.map((d) => <li>{d}</li>)}<li class="venir">À venir</li></ul>
+      <ul>{destinations.map((d) => <li>{d === 'Sardaigne' ? <a href={lien('voyages/sardaigne/')}>{d} →</a> : d}</li>)}<li class="venir">À venir</li></ul>
+      <a class="zone" href={lien('voyages/sardaigne/')} aria-label="Voyage en Sardaigne" tabindex="-1"></a>
     </section>
-    <section class="bloc">
+    <section class="bloc prochain" id="prochain-voyage">
+      <a class="photo" href={lien('voyages/sardaigne/')} aria-label="Voyage en Sardaigne, automne 2027"><Photo src="/photos/sardaigne/pedra-longa-escalade-au-bord-de-la-mer-1600.jpg" petit={{ src: '/photos/sardaigne/pedra-longa-escalade-au-bord-de-la-mer-800.jpg', width: 800 }} alt="Grimpeuse à Pedra Longa, la mer juste en dessous" w={1600} h={900} zoom={false} sizes="(min-width:900px) 55vw, 100vw" /></a>
+      <div><p class="sur">PROCHAIN VOYAGE, AUTOMNE 2027</p><h2>Sardaigne</h2><p class="chapeau">Grandes voies entre mer et Supramonte.</p><p class="fiche">8 jours, trois camps de base, deux grimpeurs maximum.<br />Voies autour de 6b, 6c.</p><a class="fleche" href={lien('voyages/sardaigne/')}>Voir le voyage →</a></div>
+    </section>
+    <section class="bloc suite">
       <h2>Traversées</h2>
       <p class="chapeau">Relier des parois à pied ou à vélo, souvent sur les traces de celui qui les a ouvertes.</p>
       <a class="frise" href={lien('traversees/aste/')}><Dessin nom="accueil/aste" /></a>
@@ -46,8 +52,8 @@ const niveau = [
       <div class="voies-intro"><h2>Ce qui était évident, c’est que rien n’était évident.</h2><p>Deux voies ouvertes dans la face Est du Sass Maor, un kilomètre de dalles où les photos ne montrent aucune fissure, aucun dièdre.</p></div>
       <Dessin nom="accueil/oltre-nuit" class="face" />
       <div class="voies-liste">
-        <a href={lien('voies-ouvertes/oltre-l-invisibile/')}><h3>Oltre l’invisibile</h3><p class="fiche">Septembre 2023, avec Antoine Bouqueret<br />1 000 m, 23 longueurs, VIII max, VII obligatoire</p><p>Trois ans à inspecter des photos. Puis trois jours sur place, du brouillard, des tritons à l’approche, une chute sur une vire et pas un seul spit.</p><span class="fleche">Lire le récit →</span></a>
-        <a href={liens.sogno}><h3>Sogno d’eternità</h3><p class="fiche">Août 2024, avec Marco Gianola<br />1 100 m, VII+/VIII- max, soutenu dans le VI+/VII</p><p>Deux jours, vingt-quatre longueurs, presque tout en dalle. Le rocher est excellent, sauf dans les quatre premières longueurs.</p><span class="fleche">Voir le topo ↗</span></a>
+        <a href={lien('voies-ouvertes/oltre-l-invisibile/')}><Photo src="/photos/oltre-l-invisibile/sass-maor-oltre-l-invisibile-dsc02034-800.jpg" alt="Grimpeur au bord des dalles du Sass Maor, la vallée mille mètres plus bas" w={800} h={535} zoom={false} /><h3>Oltre l’invisibile</h3><p class="fiche">Septembre 2023, avec Antoine Bouqueret<br />1 000 m, 23 longueurs, VIII max, VII obligatoire</p><p>Trois ans à inspecter des photos. Puis trois jours sur place, du brouillard, des tritons à l’approche, une chute sur une vire et pas un seul spit.</p><span class="fleche">Récit, topo et photos →</span></a>
+        <a href={lien('voies-ouvertes/sogno-d-eternita/')}><Photo src="/photos/sogno-d-eternita/sass-maor-dalle-vue-sur-la-vallee-sogno-eternita-800.jpg" alt="Marco Gianola dans les dalles de Sogno d’eternità" w={800} h={535} zoom={false} /><h3>Sogno d’eternità</h3><p class="fiche">Août 2024, avec Marco Gianola<br />1 100 m, VII+/VIII- max, soutenu dans le VI+/VII</p><p>Deux jours, vingt-quatre longueurs, presque tout en dalle. Le rocher est excellent, sauf dans les quatre premières longueurs.</p><span class="fleche">Récit, topo et photos →</span></a>
       </div>
     </section>
     <section class="bloc table">
