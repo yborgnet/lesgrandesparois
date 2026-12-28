@@ -284,3 +284,8 @@ dt{font-size:20px}
 /* Les faces entières sont coupées net à leur base, comme sur la maquette. */
 .face svg,.oltre .dessin svg{overflow:hidden}
 html{overflow-x:clip}
+
+.legal{max-width:calc(720px + 2*var(--marge));padding-bottom:96px}
+.legal h2{font:600 18px/1.4 Manrope,sans-serif;margin:44px 0 10px}
+.legal p{font-size:16px;line-height:1.65;margin:0 0 12px}
+.legal a{text-decoration:underline;text-underline-offset:3px}

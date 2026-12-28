@@ -1,6 +1,6 @@
 ---
 import Logo from './Logo.astro';
-import { liens } from '../data/site';
+import { lien, liens } from '../data/site';
 ---
 <section class="contact nuit" id="contact">
   <h2>Dites-moi ce que vous grimpez, je vous dirai où partir.</h2>
@@ -10,6 +10,6 @@ import { liens } from '../data/site';
   </div>
   <footer>
     <Logo />
-    <p><span>Yann Borgnet, guide de haute montagne UIAGM</span><span class="point"> · </span><a href={liens.cgv}>Conditions générales de vente</a></p>
+    <p><span>Yann Borgnet, guide de haute montagne UIAGM</span><span class="point"> · </span><a href={liens.cgv}>Conditions générales de vente</a><span class="point"> · </span><a href={lien('mentions-legales/')}>Mentions légales</a></p>
   </footer>
 </section>

@@ -1,0 +1,33 @@
+---
+import Page from '../layouts/Page.astro';
+import EnTete from '../components/EnTete.astro';
+import { liens } from '../data/site';
+---
+<Page titre="Mentions légales, Les Grandes Parois" description="Éditeur, hébergeur, assurance, médiation et données personnelles du site Les Grandes Parois.">
+  <EnTete />
+  <main class="bloc legal">
+    <h1 class="h">Mentions légales</h1>
+
+    <h2>Éditeur du site</h2>
+    <p>Yann Borgnet, entrepreneur individuel (EI), guide de haute montagne UIAGM<br />38 chemin de la Colanche, Thorens-Glières, 74570 Fillière<br />SIRET 753 629 237 00037<br />TVA non applicable, article 293 B du Code général des impôts</p>
+    <p>E-mail <a href="mailto:y.borgnet@gmail.com">y.borgnet@gmail.com</a><br />Téléphone <a href="tel:+33689295826">+33 6 89 29 58 26</a></p>
+    <p>Directeur de la publication : Yann Borgnet.</p>
+
+    <h2>Hébergeur</h2>
+    <p>GitHub, Inc. (GitHub Pages)<br />88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis<br />Téléphone +1 877 448 4820, <a href="https://support.github.com">support.github.com</a></p>
+
+    <h2>Assurance professionnelle</h2>
+    <p>Responsabilité civile professionnelle Allianz, contrat n° 62423633, souscrite dans le cadre du contrat de groupe du Syndicat national des guides de montagne. Elle est valable en France et dans le monde entier.</p>
+
+    <h2>Conditions de vente et médiation</h2>
+    <p>Les prestations vendues directement par Yann Borgnet relèvent de ses <a href={liens.cgv}>conditions générales de vente</a>.</p>
+    <p>En cas de litige resté sans solution amiable, le client peut saisir gratuitement le médiateur de la consommation : MCP Médiation, <a href="https://www.mcpmediation.org">www.mcpmediation.org</a>, 12 square Desnouettes, 75015 Paris.</p>
+
+    <h2>Données personnelles</h2>
+    <p>Ce site ne dépose pas de cookie, ne mesure pas l’audience et ne contient pas de formulaire. GitHub, qui l’héberge, peut enregistrer l’adresse IP des visiteurs pour des raisons de sécurité.</p>
+    <p>Si vous m’écrivez, vos coordonnées servent uniquement à vous répondre et à organiser votre voyage. Vous pouvez demander à les consulter, les corriger ou les effacer en m’écrivant, et adresser une réclamation à la <a href="https://www.cnil.fr">CNIL</a>.</p>
+
+    <h2>Propriété intellectuelle</h2>
+    <p>Les textes, les dessins et l’identité visuelle de ce site appartiennent à Yann Borgnet, sauf mention contraire. Toute reproduction demande son accord écrit.</p>
+  </main>
+</Page>
