@@ -1,0 +1,9 @@
+---
+import Voie from '../../components/Voie.astro';
+import { ultimoValzer as v } from '../../data/voies/ultimo-valzer-crozzon-di-brenta';
+import { lien } from '../../data/site';
+const jours = ['2015 – 2017', 'Été 2020', 'Premier jour', 'Deuxième jour', 'Troisième jour'];
+---
+<Voie topo={v} dessin="voies/ultimo-valzer" noteDessin="Tracé relevé sur la photo des ouvreurs. À gauche, en retrait, la Cima Tosa."
+  recit={v.recit!.blocks.map((b, i) => ({ sur: jours[i], textes: b.paragraphs, photos: b.photos }))} signature={v.recit!.signature}
+  suivante={{ nom: 'Oltre l’invisibile', href: lien('voies-ouvertes/oltre-l-invisibile/'), note: 'Trois ans plus tard, au Sass Maor' }} />

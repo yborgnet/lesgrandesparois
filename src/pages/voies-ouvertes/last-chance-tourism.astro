@@ -1,0 +1,8 @@
+---
+import Voie from '../../components/Voie.astro';
+import { lastChance as v } from '../../data/voies/last-chance-tourism-pointe-de-la-noire';
+import { lien } from '../../data/site';
+---
+<Voie topo={v} dessin="voies/last-chance" noteDessin="Tracé et relais relevés sur le topo des ouvreurs. Le blanc sous la paroi, c’est la neige."
+  recit={v.recit!.blocks.map((b) => ({ textes: b.paragraphs, photos: b.photos }))} titreRecit={v.recit!.title} signature={v.recit!.signature}
+  suivante={{ nom: 'Sogno d’eternità', href: lien('voies-ouvertes/sogno-d-eternita/'), note: 'Six mois plus tard, au Sass Maor' }} />

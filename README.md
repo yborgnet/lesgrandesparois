@@ -12,7 +12,7 @@ Site d'escalade de Yann Borgnet, construit avec Astro à partir des maquettes «
 
 - Accueil : `src/pages/index.astro`
 - Traversées, textes et ordre : `src/data/traversees.json`
-- Oltre l'invisibile : `src/pages/voies-ouvertes/oltre-l-invisibile.astro`
+- Voies ouvertes : `src/pages/voies-ouvertes/` (une page par voie) et la section `#voies-ouvertes` de l’accueil
 - Menu, WhatsApp, liens externes : `src/data/site.ts`
 - Couleurs, tailles, mise en page : `src/styles/site.css` (ordinateur à partir de 900 px)
 - Dessins : `src/svg/`, une version `-ordi` et une version `-mobile` par dessin
@@ -25,5 +25,5 @@ Le site est servi sur https://lesgrandesparois.com/ (Settings > Pages, DNS chez 
 
 - `src/data/voies/` : données des voies, copiées telles quelles de `lgrs-site/src/data/topos` (mêmes types), affichées par `src/components/Voie.astro`.
 - `src/pages/voyages/sardaigne.astro` : voyage repris de l'ancien site, programmé à l'automne 2027.
-- `outils/dessins.py` : régénère les dessins de Sogno d'eternità et des camps sardes.
+- `outils/dessins.py` : régénère les dessins de Sogno d’eternità, d’Ultimo Valzer, de Last chance tourism et des camps sardes.
 - Photos dans `public/photos/`, en deux tailles.

@@ -19,7 +19,7 @@ const p = (x: TopoPhoto) => ({ src: x.src, petit: x.small ?? { src: x.src.replac
 const maj = new Intl.DateTimeFormat('fr-FR', { dateStyle: 'long' }).format(new Date(topo.updated));
 const article = topo.recit?.article;
 ---
-<Page titre={`${t(topo.name.fr)}, topo et récit, Sass Maor, Les Grandes Parois`} description={t(topo.seo.description.fr)} image={hero.src}>
+<Page titre={`${t(topo.name.fr)}, topo et récit, ${topo.summit.name}, Les Grandes Parois`} description={t(topo.seo.description.fr)} image={hero.src}>
   <div class="hero nuit">
     <Photo {...p(hero)} zoom={false} class="hero-photo" />
     <EnTete actif="voies" />
@@ -46,11 +46,11 @@ const article = topo.recit?.article;
     {topo.schema && (
       <section class="bloc suite" id="topo">
         <h2>Le topo</h2>
-        <div class="topos">
+        <div class={topo.schema.width > topo.schema.height ? 'topos larges' : 'topos'}>
           {[topo.schema, topo.sketch?.photo].map((x, i) => x && (
             <div>
               <Photo src={x.src} alt={t(x.alt.fr)} w={x.width} h={x.height} />
-              <a class="fleche" href={lien(x.src)} download={i ? topo.sketch!.filename : topo.download!.filename}>{i ? 'Télécharger le schéma' : 'Télécharger le topo'} ↓</a>
+              <a class="fleche" href={lien(x.src)} download={i ? topo.sketch!.filename : topo.download!.filename}>{i ? (topo.sketch!.photo.width > topo.sketch!.photo.height ? 'Télécharger la partie haute' : 'Télécharger le schéma') : 'Télécharger le topo'} ↓</a>
             </div>
           ))}
         </div>
@@ -95,7 +95,7 @@ const article = topo.recit?.article;
   <footer class="trav-fin nuit">
     <div><h2>Grimper cette voie avec un guide</h2><p class="boutons"><a class="bouton plein" href={liens.whatsapp}>Écrire sur WhatsApp</a></p></div>
     <nav aria-label="Autre voie"><a class="suivante" href={suivante.href}>{suivante.nom} <i>→</i><span>{suivante.note}</span></a><a href={lien('#voies-ouvertes')}>Voies ouvertes</a><a href={lien('#contact')}>Me contacter</a></nav>
-    <p class="mention">Informations indicatives. Conditions de rocher à vérifier avant de partir. Mise à jour le {maj}.</p>
+    <p class="mention">Informations indicatives. Conditions à vérifier avant de partir. Mise à jour le {maj}.</p>
   </footer>
   <Visionneuse />
 </Page>
