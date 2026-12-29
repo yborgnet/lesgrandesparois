@@ -26,7 +26,7 @@ const niveau = [
   <main>
     <section class="parois nuit" id="voyages">
       <Dessin nom="accueil/parois" class="fond" />
-      <div class="parois-titre"><h2>Où l’on part grimper</h2><p>Et d’autres parois à venir</p></div>
+      <div class="parois-titre"><h2>Voyages</h2><p>Où l’on part grimper</p></div>
       <ul>{destinations.map((d) => <li>{d === 'Sardaigne' ? <a href={lien('voyages/sardaigne/')}>{d} →</a> : d}</li>)}<li class="venir">À venir</li></ul>
       <a class="zone" href={lien('voyages/sardaigne/')} aria-label="Voyage en Sardaigne" tabindex="-1"></a>
     </section>
@@ -34,7 +34,11 @@ const niveau = [
       <a class="photo" href={lien('voyages/sardaigne/')} aria-label="Voyage en Sardaigne, automne 2027"><Photo src="/photos/sardaigne/pedra-longa-escalade-au-bord-de-la-mer-1600.jpg" petit={{ src: '/photos/sardaigne/pedra-longa-escalade-au-bord-de-la-mer-800.jpg', width: 800 }} alt="Grimpeuse à Pedra Longa, la mer juste en dessous" w={1600} h={900} zoom={false} sizes="(min-width:900px) 55vw, 100vw" /></a>
       <div><p class="sur">PROCHAIN VOYAGE, AUTOMNE 2027</p><h2>Sardaigne</h2><p class="chapeau">Grandes voies entre mer et Supramonte.</p><p class="fiche">8 jours, trois camps de base, deux grimpeurs maximum.<br />Voies autour de 6b, 6c.</p><a class="fleche" href={lien('voyages/sardaigne/')}>Voir le voyage →</a></div>
     </section>
-    <section class="bloc suite">
+    <section class="bloc suite deux" id="niveau">
+      <div><h2>Faut-il être fort ?</h2><p class="chapeau orange">Il faut surtout aimer quand c’est long.</p></div>
+      <dl>{niveau.map(([t, p]) => <div><dt>{t}</dt><dd>{p}</dd></div>)}</dl>
+    </section>
+    <section class="bloc suite" id="traversees">
       <h2>Traversées</h2>
       <p class="chapeau">Relier des parois à pied ou à vélo, souvent sur les traces de celui qui les a ouvertes.</p>
       <a class="frise" href={lien('traversees/aste/')}><Dessin nom="accueil/aste" /></a>
@@ -47,13 +51,8 @@ const niveau = [
         <span><b>X-Sierra</b> Une dizaine de jours de marche et de grimpe en Californie, été 2016 <i>Lire le récit →</i></span>
       </a>
     </section>
-    <section class="bloc suite deux" id="niveau">
-      <div><h2>Faut-il être fort ?</h2><p class="chapeau orange">Il faut surtout aimer quand c’est long.</p></div>
-      <dl>{niveau.map(([t, p]) => <div><dt>{t}</dt><dd>{p}</dd></div>)}</dl>
-    </section>
-    <section class="bloc nuit voies" id="voies-ouvertes">
-      <div class="voies-intro"><h2>Ce qui était évident, c’est que rien n’était évident.</h2><p>Trois voies ouvertes sans spit dans les Dolomites, au Crozzon di Brenta et au Sass Maor, et une goulotte dans le massif du Mont-Blanc.</p></div>
-      <Dessin nom="accueil/oltre-nuit" class="face" />
+    <section class="bloc nuit voies sans-dessin" id="voies-ouvertes">
+      <div class="voies-intro"><h2>Ouvertures</h2><p>Trois voies ouvertes sans spit dans les Dolomites, au Crozzon di Brenta et au Sass Maor, et une goulotte dans le massif du Mont-Blanc.</p></div>
       <div class="voies-liste">
         <a href={lien('voies-ouvertes/ultimo-valzer/')}><Photo src="/photos/ultimo-valzer/mur-orange-au-dessus-de-la-vallee-800.jpg" alt="Grimpeur dans un mur orange du Crozzon di Brenta, la vallée loin en dessous" w={800} h={534} zoom={false} /><h3>Ultimo Valzer</h3><p class="fiche">Août 2020, avec Edoardo Saccaro<br />800 m, 19 longueurs, VIII</p><p>Une ligne droite en face Nord-Est du Crozzon di Brenta. Deux mètres de biscuits, quinze litres d’eau et un bivouac sur la grande vire.</p><span class="fleche">Récit, topo et photos →</span></a>
         <a href={lien('voies-ouvertes/oltre-l-invisibile/')}><Photo src="/photos/oltre-l-invisibile/sass-maor-oltre-l-invisibile-dsc02034-800.jpg" alt="Grimpeur au bord des dalles du Sass Maor, la vallée mille mètres plus bas" w={800} h={535} zoom={false} /><h3>Oltre l’invisibile</h3><p class="fiche">Septembre 2023, avec Antoine Bouqueret<br />1 000 m, 23 longueurs, VIII max, VII obligatoire</p><p>Trois ans à inspecter des photos. Puis trois jours sur place, du brouillard, des tritons à l’approche, une chute sur une vire et pas un seul spit.</p><span class="fleche">Récit, topo et photos →</span></a>

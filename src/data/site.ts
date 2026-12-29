@@ -16,7 +16,7 @@ export const liens = {
 export const menu = [
   { id: 'voyages', nom: 'Voyages', href: lien('#voyages') },
   { id: 'traversees', nom: 'Traversées', href: lien('traversees/') },
-  { id: 'voies', nom: 'Voies ouvertes', href: lien('#voies-ouvertes') },
+  { id: 'voies', nom: 'Ouvertures', href: lien('#voies-ouvertes') },
   { id: 'guide', nom: 'Le guide', href: lien('#guide') },
   { id: 'contact', nom: 'Contact', href: lien('#contact') },
 ];

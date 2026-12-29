@@ -15,7 +15,7 @@ Site d'escalade de Yann Borgnet, construit avec Astro à partir des maquettes «
 - Voies ouvertes : `src/pages/voies-ouvertes/` (une page par voie) et la section `#voies-ouvertes` de l’accueil
 - Menu, WhatsApp, liens externes : `src/data/site.ts`
 - Couleurs, tailles, mise en page : `src/styles/site.css` (ordinateur à partir de 900 px)
-- Dessins : `src/svg/`, une version `-ordi` et une version `-mobile` par dessin
+- Dessins : `src/svg/`, une version `-ordi` et une version `-mobile` par dessin. Dessins retirés du site : `archives/`
 
 ## Domaine
 
