@@ -3,7 +3,7 @@
 .xs-hero .xs-cles{font-size:15px;color:var(--papier);opacity:.85}
 .xs-carte{margin-inline:calc(50% - 50vw);padding:44px 20px 48px}
 .xs-deux-points{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
-.xs figure{margin:0}.xs .photo,.xs .photo img{display:block;width:100%;height:auto;aspect-ratio:auto}
+.xs figure{margin:0}.xs .photo,.xs .photo img{display:block;width:100%;height:auto;aspect-ratio:auto}.xs figure .photo img{aspect-ratio:var(--ar,auto)}
 .xs figcaption{font-size:14px;line-height:1.45;margin-top:10px;opacity:.72}
 .xs{display:grid;gap:56px;padding:56px 24px 72px}
 .xs>*{min-width:0}
@@ -48,3 +48,19 @@
 @media (min-width:900px){.xa-hero .hero-photo{object-position:100% 30%}}
 @media (min-width:900px){.xc-hero .hero-photo{object-position:50% 45%}}
 .xs-paire{align-items:start}
+/* Récits montés par composants/Recit.astro */
+.xr-fiche{font-size:16px;color:var(--gris,#6b675f);margin:0}
+.xs h2+.xr-fiche{margin-top:-10px}
+.xr-dialogue{gap:.7em}
+.xr-titre{padding:72px 24px 56px}.xr-titre h1{margin:14px 0 22px;font-size:clamp(56px,11vw,150px);line-height:.95}
+.xr-colle{padding-top:0}
+.xs-parois.xr-liste{grid-template-columns:none;gap:12px}
+@media (min-width:900px){
+.xr-titre{padding:120px clamp(40px,5vw,72px) 72px;max-width:1440px;margin:0 auto}
+.xs h2+.xr-fiche{margin-top:-20px}
+.xs-parois.xr-liste:not(.mobile-seul){display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:22px 28px;margin-top:0}
+.dessin+.xs-parois.xr-liste:not(.mobile-seul){margin-top:36px}
+.xs-parois.xr-liste>li,.xs-parois.xr-liste>li:first-child,.xs-parois.xr-liste>li:last-child{display:block;padding:0;text-align:left}
+.xr-liste small{display:block;margin:4px 0 0!important}
+}
+.xs-hero.xr-alpine-line .hero-photo{object-position:50% 0}

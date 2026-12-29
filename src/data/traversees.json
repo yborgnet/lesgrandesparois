@@ -1,6 +1,7 @@
 [
   {
     "slug": "bonatti",
+    "recit": "traversees/bonatti-mont-blanc-2010/",
     "nom": "Bonatti",
     "resume": "Sommet du mont Blanc, puis parapente jusqu’à Chamonix.",
     "parois": "Grandes Jorasses · Grand Capucin · Pilier Rouge du Brouillard",
@@ -54,6 +55,7 @@
   },
   {
     "slug": "glacier-noir",
+    "recit": "traversees/glacier-noir-2011/",
     "nom": "Glacier Noir",
     "resume": "Trois faces nord en trois jours, par les directissimes de Cambon et Francou.",
     "parois": "Pelvoux · Pic Sans Nom · Ailefroide",
@@ -107,6 +109,7 @@
   },
   {
     "slug": "tour-des-fiz",
+    "recit": "traversees/tour-des-fiz-2012/",
     "nom": "Tour des Fiz",
     "resume": "Sept grandes voies et 6,5 km d’arêtes, d’un bout à l’autre de la chaîne.",
     "parois": "Pointe de Sales · Anterne · Ayères · Marteau · Platé · Chapeau Gaspard · Croix de Fer",
@@ -265,6 +268,7 @@
   },
   {
     "slug": "alpine-line",
+    "recit": "traversees/alpine-line-corse-2015/",
     "nom": "Alpine Line",
     "resume": "De la Corse à la Slovénie sans moteur : voile, ski, vélo, kayak, parapente.",
     "parois": "Monte Cinto · Écrins · Mont-Blanc · Bernina · Dolomites · Triglav",
@@ -608,6 +612,7 @@
   },
   {
     "slug": "livanos",
+    "recit": "traversees/livanos-dolomites-2018/",
     "nom": "Livanos",
     "resume": "Dans la Moiazza et la Civetta, sur les traces du Grec.",
     "parois": "Cima dei Tre · Castello della Busazza · Cima delle Mede · Cima Terranova",
@@ -647,6 +652,7 @@
       {
         "nom": "Cima delle Mede",
         "dessin": "livanos-3",
+        "voie": "Pilier Livanos",
         "detail": "Troisième voie",
         "texte": "Avant de se rapprocher du cœur de la paroi des parois.",
         "liaison": {

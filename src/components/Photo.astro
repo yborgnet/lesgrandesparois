@@ -7,5 +7,5 @@ const u = (s: string) => encodeURI(lien(s));
 const srcset = petit ? `${u(petit.src)} ${petit.width}w, ${u(src)} ${w}w` : undefined;
 ---
 {zoom
-  ? <button type="button" class:list={['photo', classe]} data-photo aria-label={`Agrandir : ${alt}`}><img src={u(src)} srcset={srcset} sizes={sizes} alt={alt} width={w} height={h} loading="lazy" decoding="async" /></button>
-  : <img class={classe} src={u(src)} srcset={srcset} sizes={sizes} alt={alt} width={w} height={h} loading="lazy" decoding="async" />}
+  ? <button type="button" class:list={['photo', classe]} data-photo aria-label={`Agrandir : ${alt}`}><img src={u(src)} srcset={srcset} sizes={sizes} alt={alt} style={`--ar:${w}/${h}`} width={w} height={h} loading="lazy" decoding="async" /></button>
+  : <img class={classe} src={u(src)} srcset={srcset} sizes={sizes} alt={alt} style={`--ar:${w}/${h}`} width={w} height={h} loading="lazy" decoding="async" />}
