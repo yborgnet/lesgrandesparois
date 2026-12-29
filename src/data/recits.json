@@ -1129,15 +1129,15 @@
      "Ce jour-là, nous nous sommes rendu compte que la frontière franco-italienne était « naturellement » bien gardée ! Aucun point de passage évident, une météo incertaine, et pourtant une nécessité d’avancer, et de quitter la France ! Après une goulotte de 300 m, nous nous engageons dans la descente de la très raide et surchauffée face sud du col des Hirondelles. Un 50° bien tapé en ski d’approche et ski de rando carbone. Après 2 h de randonnée pour rejoindre le haut du Val Ferret, nous enfourchons les vélos pour 80 km au cœur du val d’Aoste ! Assurément une bonne grosse journée, finalement assez commune lors de ce voyage !"
     ],
     "photo": {
-     "src": "/photos/alpine-line-2015/alpine-line-2015-arete-de-neige-g.webp",
+     "src": "/photos/alpine-line-2015/alpine-line-2015-goulotte-sous-le-col-des-hirondelles-g.webp",
      "petit": {
-      "src": "/photos/alpine-line-2015/alpine-line-2015-arete-de-neige-p.webp",
+      "src": "/photos/alpine-line-2015/alpine-line-2015-goulotte-sous-le-col-des-hirondelles-p.webp",
       "width": 800
      },
-     "w": 1447,
-     "h": 1087,
-     "alt": "Alpiniste encordé sur une arête de neige, au-dessus des nuages.",
-     "legende": "Un autre jour d’Alpine Line."
+     "w": 2048,
+     "h": 1538,
+     "alt": "Deux alpinistes, skis sur le sac, dans une goulotte mixte sous le col des Hirondelles, massif du Mont-Blanc",
+     "legende": "Dans la goulotte du col des Hirondelles, skis sur le sac."
     },
     "inverse": false
    },
@@ -1181,15 +1181,15 @@
     "legende": "Supermatita, au Sass Maor, lumière du soir."
    },
    {
-    "src": "/photos/alpine-line-2015/alpine-line-2015-alpiniste-sur-le-fil-traversee-bernina-g.webp",
+    "src": "/photos/alpine-line-2015/alpine-line-2015-aretes-du-mont-blanc-skis-sur-le-sac-g.webp",
     "petit": {
-     "src": "/photos/alpine-line-2015/alpine-line-2015-alpiniste-sur-le-fil-traversee-bernina-p.webp",
+     "src": "/photos/alpine-line-2015/alpine-line-2015-aretes-du-mont-blanc-skis-sur-le-sac-p.webp",
      "width": 800
     },
     "w": 2048,
-    "h": 1536,
-    "alt": "Alpiniste en veste jaune debout sur le fil d’une arête, traversée Roseg, Scerscen, Bernina",
-    "legende": "Sur le fil, entre le Roseg et la Bernina."
+    "h": 1538,
+    "alt": "Trois alpinistes, skis sur le sac, sur une arête de neige dans la traversée du Mont-Blanc",
+    "legende": "Du refuge Durier vers le Mont-Blanc."
    },
    {
     "src": "/photos/alpine-line-2015/alpine-line-2015-escalade-paglia-orba-voie-finch-g.webp",
@@ -1225,6 +1225,28 @@
     "legende": "Tout ce vide sous Supermatita."
    },
    {
+    "src": "/photos/alpine-line-2015/alpine-line-2015-alpiniste-sur-le-fil-traversee-bernina-g.webp",
+    "petit": {
+     "src": "/photos/alpine-line-2015/alpine-line-2015-alpiniste-sur-le-fil-traversee-bernina-p.webp",
+     "width": 800
+    },
+    "w": 2048,
+    "h": 1536,
+    "alt": "Alpiniste en veste jaune debout sur le fil d’une arête, traversée Roseg, Scerscen, Bernina",
+    "legende": "Sur le fil, entre le Roseg et la Bernina."
+   },
+   {
+    "src": "/photos/alpine-line-2015/alpine-line-2015-bivouac-au-sommet-du-crozzon-di-brenta-g.webp",
+    "petit": {
+     "src": "/photos/alpine-line-2015/alpine-line-2015-bivouac-au-sommet-du-crozzon-di-brenta-p.webp",
+     "width": 800
+    },
+    "w": 2048,
+    "h": 1538,
+    "alt": "Deux grimpeurs mangent devant l’abri métallique du Crozzon di Brenta, au-dessus de la mer de nuages",
+    "legende": "Le bivouac du Crozzon, au-dessus des nuages."
+   },
+   {
     "src": "/photos/alpine-line-2015/alpine-line-2015-corno-stella-grand-ecart-g.webp",
     "petit": {
      "src": "/photos/alpine-line-2015/alpine-line-2015-corno-stella-grand-ecart-p.webp",
@@ -1236,26 +1258,15 @@
     "legende": "Grand écart au Corno Stella."
    },
    {
-    "src": "/photos/alpine-line-2015/alpine-line-2015-sommets-corses-et-mer-depuis-le-monte-cinto-g.webp",
+    "src": "/photos/alpine-line-2015/alpine-line-2015-aletschhorn-arete-finale-g.webp",
     "petit": {
-     "src": "/photos/alpine-line-2015/alpine-line-2015-sommets-corses-et-mer-depuis-le-monte-cinto-p.webp",
+     "src": "/photos/alpine-line-2015/alpine-line-2015-aletschhorn-arete-finale-p.webp",
      "width": 800
     },
     "w": 2048,
-    "h": 1261,
-    "alt": "Sommets enneigés de Corse et la Méditerranée derrière, vus du Monte Cinto",
-    "legende": ""
-   },
-   {
-    "src": "/photos/alpine-line-2015/alpine-line-2015-sommet-neigeux-traversee-roseg-bernina-g.webp",
-    "petit": {
-     "src": "/photos/alpine-line-2015/alpine-line-2015-sommet-neigeux-traversee-roseg-bernina-p.webp",
-     "width": 800
-    },
-    "w": 2048,
-    "h": 1536,
-    "alt": "Silhouette au sommet d’une calotte de neige, traversée Roseg, Scerscen, Bernina",
-    "legende": ""
+    "h": 1538,
+    "alt": "Alpiniste en rouge à la sortie d’une pente de l’Aletschhorn, glaciers de l’Oberland en contrebas",
+    "legende": "L’Aletschhorn."
    },
    {
     "src": "/photos/alpine-line-2015/alpine-line-2015-philipp-flamm-civetta-au-dessus-des-vallees-g.webp",
@@ -1269,6 +1280,17 @@
     "legende": ""
    },
    {
+    "src": "/photos/alpine-line-2015/alpine-line-2015-cervin-padre-pio-dalles-g.webp",
+    "petit": {
+     "src": "/photos/alpine-line-2015/alpine-line-2015-cervin-padre-pio-dalles-p.webp",
+     "width": 800
+    },
+    "w": 2048,
+    "h": 1538,
+    "alt": "Grimpeur au gros sac orange dans les dalles de la voie Padre Pio, au Cervin",
+    "legende": "Padre Pio, au Cervin."
+   },
+   {
     "src": "/photos/alpine-line-2015/alpine-line-2015-supermatita-sass-maor-mur-dans-les-nuages-g.webp",
     "petit": {
      "src": "/photos/alpine-line-2015/alpine-line-2015-supermatita-sass-maor-mur-dans-les-nuages-p.webp",
@@ -1280,6 +1302,17 @@
     "legende": "Le mur dans les nuages."
    },
    {
+    "src": "/photos/alpine-line-2015/alpine-line-2015-sommets-corses-et-mer-depuis-le-monte-cinto-g.webp",
+    "petit": {
+     "src": "/photos/alpine-line-2015/alpine-line-2015-sommets-corses-et-mer-depuis-le-monte-cinto-p.webp",
+     "width": 800
+    },
+    "w": 2048,
+    "h": 1261,
+    "alt": "Sommets enneigés de Corse et la Méditerranée derrière, vus du Monte Cinto",
+    "legende": ""
+   },
+   {
     "src": "/photos/alpine-line-2015/alpine-line-2015-arete-du-monte-cinto-et-mediterranee-g.webp",
     "petit": {
      "src": "/photos/alpine-line-2015/alpine-line-2015-arete-du-monte-cinto-et-mediterranee-p.webp",
@@ -1289,17 +1322,6 @@
     "h": 1385,
     "alt": "Arête neigeuse et parois du Monte Cinto, la mer à l’horizon",
     "legende": "La montagne, puis la mer."
-   },
-   {
-    "src": "/photos/alpine-line-2015/alpine-line-2015-traversee-roseg-scerscen-bernina-arete-g.webp",
-    "petit": {
-     "src": "/photos/alpine-line-2015/alpine-line-2015-traversee-roseg-scerscen-bernina-arete-p.webp",
-     "width": 800
-    },
-    "w": 2048,
-    "h": 1536,
-    "alt": "Alpiniste sur une arête de neige et de rocher, les Alpes grisonnes à perte de vue",
-    "legende": ""
    },
    {
     "src": "/photos/alpine-line-2015/alpine-line-2015-yann-borgnet-paglia-orba-dans-la-brume-g.webp",
@@ -1379,6 +1401,127 @@
     "legende": ""
    },
    {
+    "src": "/photos/alpine-line-2015/alpine-line-2015-enchainement-des-pestels-arrivee-au-relais-g.webp",
+    "petit": {
+     "src": "/photos/alpine-line-2015/alpine-line-2015-enchainement-des-pestels-arrivee-au-relais-p.webp",
+     "width": 800
+    },
+    "w": 2048,
+    "h": 1536,
+    "alt": "Grimpeur en jaune au sommet d’une arête calcaire, forêt en contrebas, pendant l’enchaînement des Pestels",
+    "legende": "L’enchaînement des Pestels."
+   },
+   {
+    "src": "/photos/alpine-line-2015/alpine-line-2015-enchainement-des-pestels-ambiance-raide-g.webp",
+    "petit": {
+     "src": "/photos/alpine-line-2015/alpine-line-2015-enchainement-des-pestels-ambiance-raide-p.webp",
+     "width": 800
+    },
+    "w": 2048,
+    "h": 1536,
+    "alt": "Paroi calcaire raide et cordes au premier plan, pendant l’enchaînement des Pestels",
+    "legende": ""
+   },
+   {
+    "src": "/photos/alpine-line-2015/alpine-line-2015-grande-casse-montee-au-soleil-g.webp",
+    "petit": {
+     "src": "/photos/alpine-line-2015/alpine-line-2015-grande-casse-montee-au-soleil-p.webp",
+     "width": 800
+    },
+    "w": 2048,
+    "h": 1538,
+    "alt": "Skieur qui monte à pied dans une pente de neige brillante, plein soleil, à la Grande Casse, Vanoise",
+    "legende": "La Grande Casse, en Vanoise."
+   },
+   {
+    "src": "/photos/alpine-line-2015/alpine-line-2015-aube-sur-les-domes-de-miage-g.webp",
+    "petit": {
+     "src": "/photos/alpine-line-2015/alpine-line-2015-aube-sur-les-domes-de-miage-p.webp",
+     "width": 800
+    },
+    "w": 2048,
+    "h": 1538,
+    "alt": "Alpiniste à l’aube au-dessus des arêtes enneigées du massif du Mont-Blanc",
+    "legende": "L’aube, au-dessus de Durier."
+   },
+   {
+    "src": "/photos/alpine-line-2015/alpine-line-2015-arete-de-neige-g.webp",
+    "petit": {
+     "src": "/photos/alpine-line-2015/alpine-line-2015-arete-de-neige-p.webp",
+     "width": 800
+    },
+    "w": 1447,
+    "h": 1087,
+    "alt": "Alpiniste encordé sur une arête de neige, au-dessus des nuages.",
+    "legende": ""
+   },
+   {
+    "src": "/photos/alpine-line-2015/alpine-line-2015-lever-de-soleil-bassin-de-leschaux-g.webp",
+    "petit": {
+     "src": "/photos/alpine-line-2015/alpine-line-2015-lever-de-soleil-bassin-de-leschaux-p.webp",
+     "width": 800
+    },
+    "w": 2048,
+    "h": 1538,
+    "alt": "Le premier soleil éclaire de rouge les parois du bassin de Leschaux, massif du Mont-Blanc",
+    "legende": "Le bassin de Leschaux, au petit matin."
+   },
+   {
+    "src": "/photos/alpine-line-2015/alpine-line-2015-montee-au-col-des-hirondelles-g.webp",
+    "petit": {
+     "src": "/photos/alpine-line-2015/alpine-line-2015-montee-au-col-des-hirondelles-p.webp",
+     "width": 800
+    },
+    "w": 2048,
+    "h": 1538,
+    "alt": "Deux alpinistes au relais dans une pente de neige, sous le col des Hirondelles",
+    "legende": ""
+   },
+   {
+    "src": "/photos/alpine-line-2015/alpine-line-2015-passage-mixte-col-des-hirondelles-g.webp",
+    "petit": {
+     "src": "/photos/alpine-line-2015/alpine-line-2015-passage-mixte-col-des-hirondelles-p.webp",
+     "width": 800
+    },
+    "w": 2048,
+    "h": 1538,
+    "alt": "Deux alpinistes minuscules dans l’ombre d’une paroi mixte, au col des Hirondelles",
+    "legende": ""
+   },
+   {
+    "src": "/photos/alpine-line-2015/alpine-line-2015-arete-du-cervin-et-mont-rose-g.webp",
+    "petit": {
+     "src": "/photos/alpine-line-2015/alpine-line-2015-arete-du-cervin-et-mont-rose-p.webp",
+     "width": 800
+    },
+    "w": 2048,
+    "h": 1538,
+    "alt": "Le mont Rose et les glaciers vus du Cervin, un alpiniste sur l’arête",
+    "legende": "Du Cervin, le mont Rose."
+   },
+   {
+    "src": "/photos/alpine-line-2015/alpine-line-2015-soir-sur-les-alpes-depuis-le-cervin-g.webp",
+    "petit": {
+     "src": "/photos/alpine-line-2015/alpine-line-2015-soir-sur-les-alpes-depuis-le-cervin-p.webp",
+     "width": 800
+    },
+    "w": 2048,
+    "h": 1538,
+    "alt": "Dernière lumière sur les sommets enneigés, depuis les pentes du Cervin",
+    "legende": ""
+   },
+   {
+    "src": "/photos/alpine-line-2015/alpine-line-2015-aretes-de-l-oberland-depuis-l-aletschhorn-g.webp",
+    "petit": {
+     "src": "/photos/alpine-line-2015/alpine-line-2015-aretes-de-l-oberland-depuis-l-aletschhorn-p.webp",
+     "width": 800
+    },
+    "w": 2048,
+    "h": 1538,
+    "alt": "Alpiniste, skis sur le sac, sur une arête de l’Aletschhorn, tout l’Oberland derrière",
+    "legende": ""
+   },
+   {
     "src": "/photos/alpine-line-2015/alpine-line-2015-decollage-parapente-g.webp",
     "petit": {
      "src": "/photos/alpine-line-2015/alpine-line-2015-decollage-parapente-p.webp",
@@ -1388,6 +1531,28 @@
     "h": 1056,
     "alt": "Décollage en parapente orange, face aux montagnes.",
     "legende": "Décollage au-dessus des vallées."
+   },
+   {
+    "src": "/photos/alpine-line-2015/alpine-line-2015-sommet-neigeux-traversee-roseg-bernina-g.webp",
+    "petit": {
+     "src": "/photos/alpine-line-2015/alpine-line-2015-sommet-neigeux-traversee-roseg-bernina-p.webp",
+     "width": 800
+    },
+    "w": 2048,
+    "h": 1536,
+    "alt": "Silhouette au sommet d’une calotte de neige, traversée Roseg, Scerscen, Bernina",
+    "legende": ""
+   },
+   {
+    "src": "/photos/alpine-line-2015/alpine-line-2015-traversee-roseg-scerscen-bernina-arete-g.webp",
+    "petit": {
+     "src": "/photos/alpine-line-2015/alpine-line-2015-traversee-roseg-scerscen-bernina-arete-p.webp",
+     "width": 800
+    },
+    "w": 2048,
+    "h": 1536,
+    "alt": "Alpiniste sur une arête de neige et de rocher, les Alpes grisonnes à perte de vue",
+    "legende": ""
    },
    {
     "src": "/photos/alpine-line-2015/alpine-line-2015-traversee-roseg-scerscen-bernina-pente-de-neige-g.webp",
@@ -1431,6 +1596,28 @@
     "w": 2048,
     "h": 1536,
     "alt": "Grand glacier crevassé et rochers sombres du massif de la Bernina",
+    "legende": ""
+   },
+   {
+    "src": "/photos/alpine-line-2015/alpine-line-2015-supermaria-crozzon-di-brenta-g.webp",
+    "petit": {
+     "src": "/photos/alpine-line-2015/alpine-line-2015-supermaria-crozzon-di-brenta-p.webp",
+     "width": 800
+    },
+    "w": 2048,
+    "h": 1538,
+    "alt": "Deux grimpeurs de part et d’autre d’une cheminée dans Supermaria, au Crozzon di Brenta",
+    "legende": "Supermaria, au Crozzon di Brenta."
+   },
+   {
+    "src": "/photos/alpine-line-2015/alpine-line-2015-tours-de-la-brenta-g.webp",
+    "petit": {
+     "src": "/photos/alpine-line-2015/alpine-line-2015-tours-de-la-brenta-p.webp",
+     "width": 800
+    },
+    "w": 2048,
+    "h": 1538,
+    "alt": "Les tours des Dolomites de Brenta sous les nuages, vues du Crozzon",
     "legende": ""
    },
    {
@@ -1608,6 +1795,17 @@
     "h": 1536,
     "alt": "Silhouette qui marche au bord d’un lac à la tombée de la nuit, au retour de la Civetta",
     "legende": "Retour à la nuit."
+   },
+   {
+    "src": "/photos/alpine-line-2015/alpine-line-2015-en-file-vers-le-sommet-du-triglav-g.webp",
+    "petit": {
+     "src": "/photos/alpine-line-2015/alpine-line-2015-en-file-vers-le-sommet-du-triglav-p.webp",
+     "width": 800
+    },
+    "w": 2048,
+    "h": 1538,
+    "alt": "Sept marcheurs en file sur l’arête rocheuse du Triglav, Slovénie",
+    "legende": "23 juillet, tous ensemble vers le Triglav, dernier sommet."
    }
   ],
   "credit": "Textes : Yann Borgnet, 2015 et 2016, le récit de Corse ayant été publié par l’ENS Rennes. Photos : Yann Borgnet, Yoann Joly et Anne Delègue."
