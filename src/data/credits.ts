@@ -2,6 +2,8 @@
  *  Le © s'affiche en plein écran pour toutes les photos, et sous la photo quand elle est de quelqu'un d'autre. */
 const YANN = 'Yann Borgnet';
 const regles: [RegExp, string][] = [
+  // Mathis Dumas : son logo reste sur l'image, pas de retouche ni de recadrage.
+  [/-mathis-dumas-/, 'Mathis Dumas'],
   [/alpine-line-2015-(approche-paglia-orba|sommet-du-monte-cinto|pentes-enneigees|ski-de-randonnee-corse|bivouac-au-sommet-du-crozzon|yann-borgnet-paglia|descente-a-skis-dans-la-foret|supermaria|tours-de-la-brenta)/, 'Yoann Joly'],
   [/alpine-line-2015-(vallon-du-refuge|vers-le-refuge|depart-pour-corte)/, 'Anne Delègue'],
   [/bornes-2010-.*-p1030\d+/, 'Alain Borgnet'],

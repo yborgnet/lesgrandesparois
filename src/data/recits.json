@@ -1192,6 +1192,17 @@
     "legende": "Du refuge Durier vers le Mont-Blanc."
    },
    {
+    "src": "/photos/alpine-line-2015/alpine-line-2015-mathis-dumas-brenta-dernier-soleil-g.webp",
+    "petit": {
+     "src": "/photos/alpine-line-2015/alpine-line-2015-mathis-dumas-brenta-dernier-soleil-p.webp",
+     "width": 800
+    },
+    "w": 1500,
+    "h": 785,
+    "alt": "Les tours de la Brenta embrasées par le dernier soleil, au-dessus d’un alpage",
+    "legende": "Le dernier soleil sur la Brenta."
+   },
+   {
     "src": "/photos/alpine-line-2015/alpine-line-2015-escalade-paglia-orba-voie-finch-g.webp",
     "petit": {
      "src": "/photos/alpine-line-2015/alpine-line-2015-escalade-paglia-orba-voie-finch-p.webp",
@@ -1236,6 +1247,17 @@
     "legende": "Sur le fil, entre le Roseg et la Bernina."
    },
    {
+    "src": "/photos/alpine-line-2015/alpine-line-2015-mathis-dumas-sommet-dans-la-brume-brenta-g.webp",
+    "petit": {
+     "src": "/photos/alpine-line-2015/alpine-line-2015-mathis-dumas-sommet-dans-la-brume-brenta-p.webp",
+     "width": 800
+    },
+    "w": 1500,
+    "h": 1001,
+    "alt": "Grimpeur sur un petit sommet rocheux dans la brume, Dolomites de Brenta",
+    "legende": "Sommet dans la brume."
+   },
+   {
     "src": "/photos/alpine-line-2015/alpine-line-2015-bivouac-au-sommet-du-crozzon-di-brenta-g.webp",
     "petit": {
      "src": "/photos/alpine-line-2015/alpine-line-2015-bivouac-au-sommet-du-crozzon-di-brenta-p.webp",
@@ -1267,6 +1289,17 @@
     "h": 1538,
     "alt": "Alpiniste en rouge à la sortie d’une pente de l’Aletschhorn, glaciers de l’Oberland en contrebas",
     "legende": "L’Aletschhorn."
+   },
+   {
+    "src": "/photos/alpine-line-2015/alpine-line-2015-mathis-dumas-lac-glaciaire-massif-du-mont-blanc-g.webp",
+    "petit": {
+     "src": "/photos/alpine-line-2015/alpine-line-2015-mathis-dumas-lac-glaciaire-massif-du-mont-blanc-p.webp",
+     "width": 800
+    },
+    "w": 1500,
+    "h": 844,
+    "alt": "Deux alpinistes minuscules près d’un petit lac glaciaire, massif du Mont-Blanc",
+    "legende": ""
    },
    {
     "src": "/photos/alpine-line-2015/alpine-line-2015-philipp-flamm-civetta-au-dessus-des-vallees-g.webp",
@@ -1478,6 +1511,83 @@
     "legende": ""
    },
    {
+    "src": "/photos/alpine-line-2015/alpine-line-2015-mathis-dumas-glacier-de-leschaux-torrent-g.webp",
+    "petit": {
+     "src": "/photos/alpine-line-2015/alpine-line-2015-mathis-dumas-glacier-de-leschaux-torrent-p.webp",
+     "width": 800
+    },
+    "w": 1500,
+    "h": 1001,
+    "alt": "Deux alpinistes, skis sur le sac, sur la glace vive d’un glacier du massif du Mont-Blanc, au bord d’un torrent bleu",
+    "legende": "Vers Leschaux, skis sur le sac."
+   },
+   {
+    "src": "/photos/alpine-line-2015/alpine-line-2015-mathis-dumas-approche-a-la-frontale-bassin-de-leschaux-g.webp",
+    "petit": {
+     "src": "/photos/alpine-line-2015/alpine-line-2015-mathis-dumas-approche-a-la-frontale-bassin-de-leschaux-p.webp",
+     "width": 800
+    },
+    "w": 1500,
+    "h": 1001,
+    "alt": "Skieur à la frontale avant l’aube, devant une grande paroi du bassin de Leschaux",
+    "legende": "Avant l’aube."
+   },
+   {
+    "src": "/photos/alpine-line-2015/alpine-line-2015-mathis-dumas-relais-dans-la-goulotte-des-hirondelles-g.webp",
+    "petit": {
+     "src": "/photos/alpine-line-2015/alpine-line-2015-mathis-dumas-relais-dans-la-goulotte-des-hirondelles-p.webp",
+     "width": 800
+    },
+    "w": 1500,
+    "h": 1001,
+    "alt": "Au relais dans une goulotte de neige et de glace, sous le col des Hirondelles",
+    "legende": ""
+   },
+   {
+    "src": "/photos/alpine-line-2015/alpine-line-2015-mathis-dumas-grimpeur-skis-sur-le-sac-col-des-hirondelles-g.webp",
+    "petit": {
+     "src": "/photos/alpine-line-2015/alpine-line-2015-mathis-dumas-grimpeur-skis-sur-le-sac-col-des-hirondelles-p.webp",
+     "width": 800
+    },
+    "w": 1500,
+    "h": 844,
+    "alt": "Alpiniste, skis sur le sac, au-dessus d’un glacier tourmenté, vers le col des Hirondelles",
+    "legende": ""
+   },
+   {
+    "src": "/photos/alpine-line-2015/alpine-line-2015-mathis-dumas-deux-skieurs-au-dessus-des-nuages-g.webp",
+    "petit": {
+     "src": "/photos/alpine-line-2015/alpine-line-2015-mathis-dumas-deux-skieurs-au-dessus-des-nuages-p.webp",
+     "width": 800
+    },
+    "w": 1500,
+    "h": 1001,
+    "alt": "Deux skieurs sur une calotte de neige, les nuages derrière eux",
+    "legende": "Au-dessus des nuages."
+   },
+   {
+    "src": "/photos/alpine-line-2015/alpine-line-2015-mathis-dumas-descente-vers-le-val-ferret-g.webp",
+    "petit": {
+     "src": "/photos/alpine-line-2015/alpine-line-2015-mathis-dumas-descente-vers-le-val-ferret-p.webp",
+     "width": 800
+    },
+    "w": 1500,
+    "h": 844,
+    "alt": "Alpiniste minuscule entre moraine, herbe jaune et séracs, à la descente vers le val Ferret",
+    "legende": ""
+   },
+   {
+    "src": "/photos/alpine-line-2015/alpine-line-2015-mathis-dumas-pause-dans-l-herbe-apres-le-col-des-hirondelles-g.webp",
+    "petit": {
+     "src": "/photos/alpine-line-2015/alpine-line-2015-mathis-dumas-pause-dans-l-herbe-apres-le-col-des-hirondelles-p.webp",
+     "width": 800
+    },
+    "w": 1500,
+    "h": 1001,
+    "alt": "Alpiniste assis dans l’herbe avec corde, sac et skis, à la descente du col des Hirondelles",
+    "legende": "Retour à l’herbe, côté italien."
+   },
+   {
     "src": "/photos/alpine-line-2015/alpine-line-2015-arete-du-cervin-et-mont-rose-g.webp",
     "petit": {
      "src": "/photos/alpine-line-2015/alpine-line-2015-arete-du-cervin-et-mont-rose-p.webp",
@@ -1498,6 +1608,39 @@
     "h": 1538,
     "alt": "Dernière lumière sur les sommets enneigés, depuis les pentes du Cervin",
     "legende": ""
+   },
+   {
+    "src": "/photos/alpine-line-2015/alpine-line-2015-mathis-dumas-glace-au-pied-du-cervin-g.webp",
+    "petit": {
+     "src": "/photos/alpine-line-2015/alpine-line-2015-mathis-dumas-glace-au-pied-du-cervin-p.webp",
+     "width": 800
+    },
+    "w": 1500,
+    "h": 1001,
+    "alt": "Alpiniste qui mange une glace au chocolat à Breuil-Cervinia",
+    "legende": "Une glace à Cervinia."
+   },
+   {
+    "src": "/photos/alpine-line-2015/alpine-line-2015-mathis-dumas-skis-aux-pieds-devant-le-cervin-g.webp",
+    "petit": {
+     "src": "/photos/alpine-line-2015/alpine-line-2015-mathis-dumas-skis-aux-pieds-devant-le-cervin-p.webp",
+     "width": 800
+    },
+    "w": 1500,
+    "h": 844,
+    "alt": "Deux skieurs chargés sur les derniers névés, le Cervin derrière eux",
+    "legende": ""
+   },
+   {
+    "src": "/photos/alpine-line-2015/alpine-line-2015-mathis-dumas-vallon-enneige-sous-le-cervin-g.webp",
+    "petit": {
+     "src": "/photos/alpine-line-2015/alpine-line-2015-mathis-dumas-vallon-enneige-sous-le-cervin-p.webp",
+     "width": 800
+    },
+    "w": 1500,
+    "h": 844,
+    "alt": "Deux silhouettes à skis dans un grand vallon enneigé, sous les parois du Cervin",
+    "legende": "Sous le Cervin."
    },
    {
     "src": "/photos/alpine-line-2015/alpine-line-2015-aretes-de-l-oberland-depuis-l-aletschhorn-g.webp",
@@ -1597,6 +1740,127 @@
     "h": 1538,
     "alt": "Les tours des Dolomites de Brenta sous les nuages, vues du Crozzon",
     "legende": ""
+   },
+   {
+    "src": "/photos/alpine-line-2015/alpine-line-2015-mathis-dumas-dolomites-de-brenta-en-chemin-g.webp",
+    "petit": {
+     "src": "/photos/alpine-line-2015/alpine-line-2015-mathis-dumas-dolomites-de-brenta-en-chemin-p.webp",
+     "width": 800
+    },
+    "w": 1500,
+    "h": 844,
+    "alt": "Marcheurs chargés sous une longue crête de tours calcaires, Dolomites de Brenta",
+    "legende": ""
+   },
+   {
+    "src": "/photos/alpine-line-2015/alpine-line-2015-mathis-dumas-lumiere-du-matin-dolomites-de-brenta-g.webp",
+    "petit": {
+     "src": "/photos/alpine-line-2015/alpine-line-2015-mathis-dumas-lumiere-du-matin-dolomites-de-brenta-p.webp",
+     "width": 800
+    },
+    "w": 1500,
+    "h": 1001,
+    "alt": "Deux marcheurs sur un bloc, lumière rasante du matin dans les Dolomites de Brenta",
+    "legende": "Lumière du matin dans la Brenta."
+   },
+   {
+    "src": "/photos/alpine-line-2015/alpine-line-2015-mathis-dumas-neve-sous-les-tours-de-brenta-g.webp",
+    "petit": {
+     "src": "/photos/alpine-line-2015/alpine-line-2015-mathis-dumas-neve-sous-les-tours-de-brenta-p.webp",
+     "width": 800
+    },
+    "w": 1500,
+    "h": 844,
+    "alt": "Deux marcheurs sur un névé au pied d’une grande paroi cannelée, Dolomites de Brenta",
+    "legende": ""
+   },
+   {
+    "src": "/photos/alpine-line-2015/alpine-line-2015-mathis-dumas-tour-dans-les-nuages-brenta-g.webp",
+    "petit": {
+     "src": "/photos/alpine-line-2015/alpine-line-2015-mathis-dumas-tour-dans-les-nuages-brenta-p.webp",
+     "width": 800
+    },
+    "w": 1500,
+    "h": 1001,
+    "alt": "Grande tour sombre qui sort des nuages, Dolomites de Brenta",
+    "legende": ""
+   },
+   {
+    "src": "/photos/alpine-line-2015/alpine-line-2015-mathis-dumas-vires-des-bocchette-brenta-g.webp",
+    "petit": {
+     "src": "/photos/alpine-line-2015/alpine-line-2015-mathis-dumas-vires-des-bocchette-brenta-p.webp",
+     "width": 800
+    },
+    "w": 1500,
+    "h": 1001,
+    "alt": "Silhouettes sur une vire horizontale au milieu des parois de la Brenta",
+    "legende": ""
+   },
+   {
+    "src": "/photos/alpine-line-2015/alpine-line-2015-mathis-dumas-grimpeuse-dans-un-grand-mur-brenta-g.webp",
+    "petit": {
+     "src": "/photos/alpine-line-2015/alpine-line-2015-mathis-dumas-grimpeuse-dans-un-grand-mur-brenta-p.webp",
+     "width": 534
+    },
+    "w": 1335,
+    "h": 2000,
+    "alt": "Grimpeuse en bleu dans un grand mur jaune et gris, Dolomites de Brenta",
+    "legende": ""
+   },
+   {
+    "src": "/photos/alpine-line-2015/alpine-line-2015-mathis-dumas-crozzon-di-brenta-au-dessus-du-vide-g.webp",
+    "petit": {
+     "src": "/photos/alpine-line-2015/alpine-line-2015-mathis-dumas-crozzon-di-brenta-au-dessus-du-vide-p.webp",
+     "width": 800
+    },
+    "w": 1500,
+    "h": 844,
+    "alt": "Grimpeuse au casque clair au-dessus du vide, au Crozzon di Brenta",
+    "legende": ""
+   },
+   {
+    "src": "/photos/alpine-line-2015/alpine-line-2015-mathis-dumas-relais-au-crozzon-di-brenta-g.webp",
+    "petit": {
+     "src": "/photos/alpine-line-2015/alpine-line-2015-mathis-dumas-relais-au-crozzon-di-brenta-p.webp",
+     "width": 800
+    },
+    "w": 1500,
+    "h": 1001,
+    "alt": "Deux grimpeurs sur l’arête du Crozzon di Brenta, les tours de la Brenta derrière",
+    "legende": ""
+   },
+   {
+    "src": "/photos/alpine-line-2015/alpine-line-2015-mathis-dumas-abri-du-crozzon-di-brenta-g.webp",
+    "petit": {
+     "src": "/photos/alpine-line-2015/alpine-line-2015-mathis-dumas-abri-du-crozzon-di-brenta-p.webp",
+     "width": 800
+    },
+    "w": 1500,
+    "h": 1001,
+    "alt": "La cordée perchée sur le toit de l’abri métallique du Crozzon di Brenta",
+    "legende": "L’abri du Crozzon."
+   },
+   {
+    "src": "/photos/alpine-line-2015/alpine-line-2015-mathis-dumas-mer-de-nuages-au-crozzon-di-brenta-g.webp",
+    "petit": {
+     "src": "/photos/alpine-line-2015/alpine-line-2015-mathis-dumas-mer-de-nuages-au-crozzon-di-brenta-p.webp",
+     "width": 800
+    },
+    "w": 1500,
+    "h": 610,
+    "alt": "Le soleil se couche sur une mer de nuages, vu du Crozzon di Brenta",
+    "legende": ""
+   },
+   {
+    "src": "/photos/alpine-line-2015/alpine-line-2015-mathis-dumas-ensemble-au-crozzon-di-brenta-g.webp",
+    "petit": {
+     "src": "/photos/alpine-line-2015/alpine-line-2015-mathis-dumas-ensemble-au-crozzon-di-brenta-p.webp",
+     "width": 800
+    },
+    "w": 1500,
+    "h": 844,
+    "alt": "Cinq grimpeurs bras dessus bras dessous au Crozzon di Brenta, au-dessus de la mer de nuages",
+    "legende": "Tous au Crozzon."
    },
    {
     "src": "/photos/alpine-line-2015/alpine-line-2015-vire-et-couloirs-sous-le-sass-maor-g.webp",
@@ -1786,7 +2050,7 @@
     "legende": "23 juillet, tous ensemble vers le Triglav, dernier sommet."
    }
   ],
-  "credit": "Textes : Yann Borgnet, 2015 et 2016, le récit de Corse ayant été publié par l’ENS Rennes. Photos : © Yann Borgnet, Yoann Joly et Anne Delègue."
+  "credit": "Textes : Yann Borgnet, 2015 et 2016, le récit de Corse ayant été publié par l’ENS Rennes. Photos : © Yann Borgnet, Yoann Joly, Anne Delègue et Mathis Dumas."
  },
  "tour-des-fiz-2012": {
   "traversee": "tour-des-fiz",
@@ -3129,7 +3393,7 @@
     "legende": ""
    }
   ],
-  "credit": "Texte : Yann Borgnet, 2016. Photos : collection Yann Borgnet.",
+  "credit": "Texte : Yann Borgnet, 2016. Photos : © Yann Borgnet.",
   "citation": "Bien plus qu’un simple trip de grimpe, nous avons vécu un vrai voyage.",
   "suite": {
    "href": "voyages/tchad-ennedi-2017/",
@@ -3356,7 +3620,7 @@
    }
   ],
   "galerie": [],
-  "credit": "Texte : Yann Borgnet, écrit pour le magazine Wider, 2018. Photos : collection Yann Borgnet. Étienne Mouret a tiré de ce voyage un film, « Les Voleurs d’écho ».",
+  "credit": "Texte : Yann Borgnet, écrit pour le magazine Wider, 2018. Photos : © Yann Borgnet. Étienne Mouret a tiré de ce voyage un film, « Les Voleurs d’écho ».",
   "citation": "Il n’est pas lointain, il est là.",
   "suite": {
    "href": "voyages/jordanie-wadi-rum-2016/",
