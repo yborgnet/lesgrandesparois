@@ -1,5 +1,5 @@
 ---
-/** Récit X-Aste (août 2017). Texte de Yann dans src/data/x-aste.json, à ne pas réécrire ici.
+/** Récit X-Aste (août 2017). Texte intégral de Yann (2021) dans src/data/x-aste.json, à ne pas réécrire.
  *  Photos : src/data/x-aste.photos.json, clé = numéro du fichier d'origine. La photo de groupe avec enfants n'est pas publiée. */
 import Page from '../../layouts/Page.astro';
 import EnTete from '../../components/EnTete.astro';
@@ -13,8 +13,8 @@ import fichiers from '../../data/x-aste.photos.json';
 
 type F = { src: string; petit: { src: string; width: number }; w: number; h: number; alt: string };
 const ph = (n: string) => (fichiers as Record<string, F>)[n];
-const t = (s: string) => s.replace(/ ([;:?!»])/g, '\u00a0$1');
-const [intro, brenta, civetta, agner] = recit.parties.map((x) => ({ titre: x.intertitre, p: x.paragraphes.map(t) }));
+const t = (s: string) => s.replace(/ ([;:?!»])/g, '\u00a0$1').replace(/« /g, '«\u00a0');
+const [intro, brenta, civetta, marmolada, agner] = recit.parties.map((x) => ({ titre: x.intertitre, p: x.paragraphes.map(t) }));
 const [nom, sousTitre] = recit.titre.split(' : ');
 const parois = [
   { nom: 'Cima d’Ambiez', voie: 'Voie de la Concorde' },
@@ -26,6 +26,8 @@ const parois = [
 ];
 const L: Record<string, string> = {
   P1330569: 'Bivouac dans la Brenta.',
+  P1330727: 'Le vide et les brumes, dans la Brenta.',
+  P1330675: 'Yann et Anaïs, dans la Brenta.',
   P1330635: 'À pied, d’une paroi à l’autre.',
   P1330604: 'Anaïs dans la via della Concordia, à la Cima d’Ambiez.',
   P1330682: 'La face nord-est du Crozzon di Brenta, et la Cima Tosa à gauche.',
@@ -60,37 +62,47 @@ const large = '(min-width:1300px) 1200px, 100vw', demi = '(min-width:900px) 55vw
     </div>
   </div>
   <main class="xs">
-    <div class="xs-texte"><p class="xs-entree">{intro.p[0]}</p><p>{intro.p[1]}</p><p>{intro.p[2]}</p></div>
+    <div class="xs-texte"><p class="xs-entree">{intro.p[0]}</p>{intro.p.slice(1, 5).map((x) => <p>{x}</p>)}</div>
     <section class="xs-carte nuit" aria-label="La traversée, paroi par paroi">
       <div>
         <Dessin nom="traversees/aste" />
         <ol class="xs-parois mobile-seul">{parois.map((x, i) => <li><ul><li><i>{i + 1}</i><span><b class="xs-nom">{x.nom}</b>{x.voie}{x.detail && <small>{x.detail}</small>}</span></li></ul></li>)}</ol>
       </div>
     </section>
+    <div class="xs-duo inverse"><div>{intro.p.slice(5, 6).map((x) => <p>{x}</p>)}</div><figure><Photo {...ph('P1330635')} sizes={demi} /><figcaption>{L.P1330635}</figcaption></figure></div>
+    <div class="xs-texte">{intro.p.slice(6, 8).map((x) => <p>{x}</p>)}</div>
 
     <h2>{brenta.titre}</h2>
-    <div class="xs-duo"><p>{brenta.p[0]}</p><figure><Photo {...ph('P1330604')} sizes={demi} /><figcaption>{L.P1330604}</figcaption></figure></div>
-    <div class="xs-paire">{['P1330569', 'P1330635'].map((k) => <figure style={`--r:${ph(k).w / ph(k).h}`}><Photo {...ph(k)} sizes={demi} /><figcaption>{L[k]}</figcaption></figure>)}</div>
+    <div class="xs-duo"><div>{brenta.p.slice(0, 2).map((x) => <p>{x}</p>)}</div><figure><Photo {...ph('P1330604')} sizes={demi} /><figcaption>{L.P1330604}</figcaption></figure></div>
+    <div class="xs-paire">{['P1330569', 'P1330675'].map((k) => <figure style={`--r:${ph(k).w / ph(k).h}`}><Photo {...ph(k)} sizes={demi} /><figcaption>{L[k]}</figcaption></figure>)}</div>
+    <div class="xs-texte">{brenta.p.slice(2, 4).map((x) => <p>{x}</p>)}</div>
     <figure class="xs-large"><Photo {...ph('P1330682')} sizes={large} /><figcaption>{L.P1330682}</figcaption></figure>
-    <div class="xs-duo inverse"><p>{brenta.p[1]}</p><figure><Photo {...ph('P1330668')} sizes={demi} /><figcaption>{L.P1330668}</figcaption></figure></div>
-    <div class="xs-paire">{['P1330788', 'P1330819'].map((k) => <figure style={`--r:${ph(k).w / ph(k).h}`}><Photo {...ph(k)} sizes={demi} /><figcaption>{L[k]}</figcaption></figure>)}</div>
+    <div class="xs-duo inverse"><div>{brenta.p.slice(4, 6).map((x) => <p>{x}</p>)}</div><figure><Photo {...ph('P1330668')} sizes={demi} /><figcaption>{L.P1330668}</figcaption></figure></div>
+    <div class="xs-paire">{['P1330788', 'P1330727'].map((k) => <figure style={`--r:${ph(k).w / ph(k).h}`}><Photo {...ph(k)} sizes={demi} /><figcaption>{L[k]}</figcaption></figure>)}</div>
+    <div class="xs-duo"><div>{brenta.p.slice(6, 7).map((x) => <p>{x}</p>)}</div><figure><Photo {...ph('P1330819')} sizes={demi} /><figcaption>{L.P1330819}</figcaption></figure></div>
 
     <h2>{civetta.titre}</h2>
-    <div class="xs-duo"><p>{civetta.p[0]}</p><figure><Photo {...ph('P1340056')} sizes={demi} /><figcaption>{L.P1340056}</figcaption></figure></div>
+    <div class="xs-duo"><div>{civetta.p.slice(0, 1).map((x) => <p>{x}</p>)}</div><figure><Photo {...ph('P1340056')} sizes={demi} /><figcaption>{L.P1340056}</figcaption></figure></div>
     <div class="xs-paire">{['P1340036', 'P1340041'].map((k) => <figure style={`--r:${ph(k).w / ph(k).h}`}><Photo {...ph(k)} sizes={demi} /><figcaption>{L[k]}</figcaption></figure>)}</div>
     <figure class="xs-large"><Photo {...ph('P1340094')} sizes={large} /><figcaption>{L.P1340094}</figcaption></figure>
-    <div class="xs-duo inverse"><p>{civetta.p[1]}</p><figure><Photo {...ph('P1340119')} sizes={demi} /><figcaption>{L.P1340119}</figcaption></figure></div>
+    <div class="xs-texte">{civetta.p.slice(1, 2).map((x) => <p>{x}</p>)}</div>
+    <div class="xs-duo inverse"><div>{civetta.p.slice(2, 3).map((x) => <p>{x}</p>)}</div><figure><Photo {...ph('P1340119')} sizes={demi} /><figcaption>{L.P1340119}</figcaption></figure></div>
+
+    <h2>{marmolada.titre}</h2>
+    <div class="xs-duo"><div>{marmolada.p.slice(0, 2).map((x) => <p>{x}</p>)}</div><figure><Photo {...ph('P1340299')} sizes={demi} /><figcaption>{L.P1340299}</figcaption></figure></div>
+    <div class="xs-texte">{marmolada.p.slice(2, 3).map((x) => <p>{x}</p>)}</div>
+    <div class="xs-paire">{['P1340362', 'P1340343'].map((k) => <figure style={`--r:${ph(k).w / ph(k).h}`}><Photo {...ph(k)} sizes={demi} /><figcaption>{L[k]}</figcaption></figure>)}</div>
+    <div class="xs-texte">{marmolada.p.slice(3, 4).map((x) => <p>{x}</p>)}</div>
 
     <h2>{agner.titre}</h2>
-    <div class="xs-duo"><p>{agner.p[0]}</p><figure><Photo {...ph('P1340299')} sizes={demi} /><figcaption>{L.P1340299}</figcaption></figure></div>
-    <div class="xs-paire">{['P1340362', 'P1340343'].map((k) => <figure style={`--r:${ph(k).w / ph(k).h}`}><Photo {...ph(k)} sizes={demi} /><figcaption>{L[k]}</figcaption></figure>)}</div>
-    <div class="xs-duo inverse"><p>{agner.p[1]}</p><figure><Photo {...ph('P1340409')} sizes={demi} /><figcaption>{L.P1340409}</figcaption></figure></div>
+    <div class="xs-duo"><div>{agner.p.slice(0, 1).map((x) => <p>{x}</p>)}</div><figure><Photo {...ph('P1340409')} sizes={demi} /><figcaption>{L.P1340409}</figcaption></figure></div>
     <figure class="xs-large"><Photo {...ph('P1340445')} sizes={large} /><figcaption>{L.P1340445}</figcaption></figure>
-    <div class="xs-paire">{['P1340459', 'P1340468'].map((k) => <figure style={`--r:${ph(k).w / ph(k).h}`}><Photo {...ph(k)} sizes={demi} /><figcaption>{L[k]}</figcaption></figure>)}</div>
-    <div class="xs-duo"><p>{agner.p[2]}</p><figure><Photo {...ph('P1340631')} sizes={demi} /><figcaption>{L.P1340631}</figcaption></figure></div>
+    <div class="xs-duo inverse"><div>{agner.p.slice(1, 2).map((x) => <p>{x}</p>)}</div><figure><Photo {...ph('P1340459')} sizes={demi} /><figcaption>{L.P1340459}</figcaption></figure></div>
+    <div class="xs-texte">{agner.p.slice(2, 4).map((x) => <p>{x}</p>)}</div>
+    <div class="xs-paire">{['P1340468', 'P1340631'].map((k) => <figure style={`--r:${ph(k).w / ph(k).h}`}><Photo {...ph(k)} sizes={demi} /><figcaption>{L[k]}</figcaption></figure>)}</div>
 
     <details class="xs-galerie"><summary>Voir d’autres photos ({reste.length})</summary><div class="galerie">{reste.map((k) => <Photo {...ph(k)} sizes="(min-width:900px) 33vw, 50vw" class={ph(k).h > ph(k).w ? 'haute' : ''} />)}</div></details>
-    <p class="note xs-credit">Photos : Yann Borgnet. En ouverture, les tours de la Brenta.</p>
+    <p class="note xs-credit">Texte et photos : Yann Borgnet. Le texte, écrit en 2021, est paru dans Vertical n° 83. En ouverture, les tours de la Brenta.</p>
   </main>
   <footer class="trav-fin nuit">
     <div><p class="citation">De la Brenta à l’Agner, paroi par paroi.</p></div>

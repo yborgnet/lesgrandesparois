@@ -10,7 +10,7 @@ import { lien } from '../../data/site';
 import '../../styles/recit.css';
 import recit from '../../data/x-sierra.json';
 
-const t = (s: string) => s.replace(/ ([;:?!»])/g, '\u00a0$1');
+const t = (s: string) => s.replace(/ ([;:?!»])/g, '\u00a0$1').replace(/« /g, '«\u00a0');
 const p = recit.paragraphes.map(t);
 const [nom, sousTitre] = recit.titre.split(' : ');
 const ph = (fichier: string, h: number, alt: string, legende: string) => ({ src: `/photos/x-sierra/${fichier}-2048.webp`, petit: { src: `/photos/x-sierra/${fichier}-800.webp`, width: 800 }, w: 2048, h, alt, legende });

@@ -27,3 +27,8 @@ Le site est servi sur https://lesgrandesparois.com/ (Settings > Pages, DNS chez 
 - `src/pages/voyages/sardaigne.astro` : voyage repris de l'ancien site, programmé à l'automne 2027.
 - `outils/dessins.py` : régénère les dessins de Sogno d’eternità, d’Ultimo Valzer, de Last chance tourism et des camps sardes.
 - Photos dans `public/photos/`, en deux tailles.
+
+## Récits de traversée
+
+- `src/pages/traversees/x-sierra-californie-2016.astro` et `x-aste-dolomites-2017.astro`, styles communs dans `src/styles/recit.css`, textes dans `src/data/x-sierra.json` et `x-aste.json`.
+- Règle : les textes sont ceux de Yann, repris tels quels. On corrige l’orthographe, on ne réécrit pas.
