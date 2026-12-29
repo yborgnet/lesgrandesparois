@@ -5,6 +5,7 @@ import Page from '../../layouts/Page.astro';
 import EnTete from '../../components/EnTete.astro';
 import Dessin from '../../components/Dessin.astro';
 import Photo from '../../components/Photo.astro';
+import Portfolio from '../../components/Portfolio.astro';
 import Visionneuse from '../../components/Visionneuse.astro';
 import { lien } from '../../data/site';
 import '../../styles/recit.css';
@@ -25,8 +26,8 @@ const parois = [
   { nom: 'Pizzo d’Eghen', voie: 'Cassin-Comi, 1932' },
   { nom: 'Walker', voie: 'Grandes Jorasses', detail: 'trop de neige' },
 ];
-const dansLeTexte = new Set(['f103', 'f104', 'f12', 'f121', 'f16', 'f28', 'f30', 'f32', 'f33', 'f34', 'f37', 'f41', 'f45', 'f48', 'f49', 'f51', 'f54', 'f58', 'f6', 'f61', 'f62', 'f63', 'f65', 'f66', 'f67', 'f68', 'f73', 'f77', 'f82', 'f83', 'f84', 'f87', 'f94', 'o12', 'o15', 'o17', 'o18', 'o9']);
-const reste = Object.keys(fichiers).filter((k) => !dansLeTexte.has(k));
+/** Sélection du portfolio, dans l’ordre d’affichage : hors photos déjà dans le récit. */
+const portfolio = ['f21', 'f7', 'f22', 'f18', 'f15', 'f8', 'f19', 'f20', 'f14', 'f11', 'f35', 'f31', 'f40', 'f39', 'f57', 'f55', 'f64', 'f59', 'f56', 'f74', 'f69', 'f60', 'f81', 'f79', 'f47', 'f88', 'f91', 'f98', 'f99', 'f100', 'f95', 'f93', 'f76', 'f112', 'f110', 'f101', 'f119', 'f114', 'f118', 'f117', 'f17'];
 const large = '(min-width:1300px) 1200px, 100vw', demi = '(min-width:900px) 55vw, 100vw';
 ---
 <Page titre="X-Cassin 2015 – Traversée des Alpes à vélo et en grimpe | Yann Borgnet" description="En 2015, Yann Borgnet et Anaïs Aquioupou rallient cinq grandes voies de Riccardo Cassin à vélo, des Dolomites au Piz Badile et au Pizzo d’Eghen." image={ph('o9').src}>
@@ -92,9 +93,9 @@ const large = '(min-width:1300px) 1200px, 100vw', demi = '(min-width:900px) 55vw
     <div class="xs-duo"><div>{s.retour.slice(4, 6).map((x) => <p>{x}</p>)}</div><figure><Photo {...ph('o18')} sizes={demi} /><figcaption>{ph('o18').legende}</figcaption></figure></div>
     <div class="xs-texte">{s.retour.slice(6, 8).map((x) => <p>{x}</p>)}</div>
 
-    <details class="xs-galerie"><summary>Voir d’autres photos ({reste.length})</summary><div class="galerie">{reste.map((k) => <Photo {...ph(k)} sizes="(min-width:900px) 33vw, 50vw" class={ph(k).h > ph(k).w ? 'haute' : ''} />)}</div></details>
     <p class="note xs-credit">Texte : Yann Borgnet, 2015-2016, en partie paru dans Montagnes Magazine n° 433. Photos : Yann Borgnet et Anaïs Aquioupou.</p>
   </main>
+  <Portfolio photos={portfolio.map(ph)} note="Été 2015" />
   <footer class="trav-fin nuit">
     <div><p class="citation">De la Cima Ovest à la Walker, paroi par paroi.</p></div>
     <nav aria-label="Autres traversées"><a class="suivante" href={lien('traversees/cassin/')}>Cassin <i>→</i><span>La traversée en dessins</span></a><a href={lien('traversees/')}>Toutes les traversées</a><a href={lien('#contact')}>Me contacter</a></nav>

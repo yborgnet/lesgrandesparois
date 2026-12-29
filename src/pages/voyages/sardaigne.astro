@@ -4,6 +4,7 @@ import Page from '../../layouts/Page.astro';
 import EnTete from '../../components/EnTete.astro';
 import Dessin from '../../components/Dessin.astro';
 import Photo from '../../components/Photo.astro';
+import Portfolio from '../../components/Portfolio.astro';
 import Visionneuse from '../../components/Visionneuse.astro';
 import { lien, liens } from '../../data/site';
 
@@ -117,9 +118,9 @@ const galerie = [photos.giradili, photos.ginnircu, photos.longa2, photos.cusidor
       <h2>Un premier tour de l’île en 2017</h2>
       <p class="chapeau">Du calcaire, du vide et la Méditerranée.</p>
       <p class="recit-2017">En 2017, j’ai réalisé à titre amateur un voyage d’escalade en Sardaigne, avec l’idée d’explorer plusieurs sites et plusieurs styles de grimpe. Cala Gonone, Punta Cusidore, Cala Goloritzè, Punta Giradili, Pedra Longa, Monte Ginnircu. J’y ai découvert les accès, les ambiances, le rocher et la complémentarité de ces secteurs. Cette sélection de voies en vient en partie, et les photos de cette page aussi.</p>
-      <div class="galerie">{galerie.map((x) => <Photo {...x} sizes="(min-width:900px) 33vw, 50vw" />)}</div>
     </section>
   </main>
+  <Portfolio photos={galerie} note="Sardaigne, 2017" />
   <footer class="trav-fin nuit">
     <div><h2>Envie d’en parler ?</h2><p class="chapeau">On cale la semaine, les vols et le niveau de confort ensemble, avant de réserver.</p><p class="boutons"><a class="bouton plein" href={liens.whatsapp}>Écrire sur WhatsApp</a><a class="bouton" href={liens.lettre}>Recevoir la lettre</a></p></div>
     <nav aria-label="Suite"><a class="suivante" href={lien('#voyages')}>Où l’on part grimper <i>→</i><span>Toutes les destinations</span></a><a href={lien('traversees/')}>Traversées</a><a href={lien('mentions-legales/')}>Mentions légales</a></nav>

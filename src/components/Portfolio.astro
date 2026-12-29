@@ -1,0 +1,78 @@
+---
+/** Portfolio de fin de page : rangées justifiées, photos entières (le filigrane reste visible), ouverture en plein écran.
+ *  Au-delà de quelques rangées, la suite s'affiche avec un bouton. */
+import Photo from './Photo.astro';
+type F = { src: string; petit?: { src: string; width: number }; w: number; h: number; alt: string };
+interface Props { photos: F[]; note?: string }
+const { photos, note } = Astro.props;
+const rap = (f: F) => f.w / f.h;
+// Rangées ordinateur : on alterne grandes et petites, en cherchant le découpage le plus régulier (dernière rangée comprise).
+const cible = (n: number) => (n % 2 ? 4.3 : 3);
+const memo = new Map<string, { cout: number; fins: number[] }>();
+const coupe = (i: number, pair: number): { cout: number; fins: number[] } => {
+  if (i === photos.length) return { cout: 0, fins: [] };
+  const cle = `${i}-${pair}`;
+  if (memo.has(cle)) return memo.get(cle)!;
+  let mieux = { cout: Infinity, fins: [] as number[] };
+  for (let j = i + 1, s = 0; j <= Math.min(photos.length, i + 6); j++) {
+    s += rap(photos[j - 1]);
+    const suite = coupe(j, 1 - pair);
+    const cout = (s / cible(pair) - 1) ** 2 + suite.cout;
+    if (cout < mieux.cout) mieux = { cout, fins: [j, ...suite.fins] };
+  }
+  memo.set(cle, mieux);
+  return mieux;
+};
+const { fins } = coupe(0, 0);
+const rangees = fins.map((f, n) => photos.slice(n ? fins[n - 1] : 0, f));
+const visibles = rangees.length > 6 ? 4 : rangees.length;
+---
+{photos.length > 0 && (
+  <section class="portfolio nuit" id="portfolio" aria-label="Portfolio">
+    <div class="portfolio-corps">
+      <header><h2>Portfolio</h2><p>{note && <>{note}, </>}{photos.length} photos</p></header>
+      <div class="portfolio-rangees">
+        {rangees.map((r, n) => (
+          <div class="portfolio-rangee" hidden={n >= visibles}>
+            {r.map((f) => <div style={`--r:${rap(f)}`}><Photo {...f} sizes={`(min-width:900px) ${Math.round((rap(f) / r.reduce((s, x) => s + rap(x), 0)) * 100)}vw, 50vw`} /></div>)}
+          </div>
+        ))}
+      </div>
+      {visibles < rangees.length && <button type="button" class="bouton portfolio-suite">Voir tout le portfolio</button>}
+    </div>
+  </section>
+)}
+<script>
+  document.querySelectorAll<HTMLButtonElement>('.portfolio-suite').forEach((b) => b.addEventListener('click', () => {
+    const suite = b.parentElement!.querySelectorAll<HTMLElement>('.portfolio-rangee[hidden]');
+    suite.forEach((r) => (r.hidden = false));
+    b.remove();
+    suite[0]?.querySelector('button')?.focus({ preventScroll: true });
+  }));
+</script>
+<style>
+  .portfolio{--fond:#161614;padding:72px 20px 80px}
+  .portfolio-corps{max-width:1560px;margin:0 auto;display:grid;gap:32px}
+  header{display:grid;gap:10px}
+  header p{font-family:Newsreader,serif;font-style:italic;font-size:19px;line-height:1.35;color:var(--discret)}
+  .portfolio-rangees{columns:2;column-gap:8px}
+  .portfolio-rangee{display:contents}
+  .portfolio-rangee[hidden]{display:none}
+  .portfolio-rangee>div{break-inside:avoid;margin-bottom:8px}
+  .portfolio :global(.photo){display:block;width:100%;aspect-ratio:var(--r);padding:0;border:0;overflow:hidden;background:#0b0b0a;cursor:zoom-in}
+  .portfolio :global(.photo img){display:block;width:100%;height:100%;object-fit:cover;transition:opacity .25s}
+  .portfolio :global(.photo:hover img){opacity:.82}
+  .portfolio :global(.photo:focus-visible){outline:2px solid var(--accent);outline-offset:3px}
+  .portfolio-suite{justify-self:center;margin-top:12px;background:none;color:inherit;font-family:inherit;font-size:16px;cursor:pointer}
+  @media (min-width:900px){
+    .portfolio{padding:120px clamp(40px,5vw,72px) 128px}
+    .portfolio-corps{gap:52px}
+    header{grid-template-columns:1fr auto;align-items:end}
+    header h2{font-size:72px}
+    header p{font-size:22px;padding-bottom:6px}
+    .portfolio-rangees{columns:auto;display:grid;gap:14px}
+    .portfolio-rangee{display:flex;gap:14px}
+    .portfolio-rangee>div{flex:var(--r) 1 0;min-width:0;margin:0}
+  }
+  @media (prefers-reduced-motion:reduce){.portfolio :global(.photo img){transition:none}}
+</style>

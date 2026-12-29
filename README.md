@@ -32,3 +32,11 @@ Le site est servi sur https://lesgrandesparois.com/ (Settings > Pages, DNS chez 
 
 - `src/pages/traversees/x-sierra-californie-2016.astro` et `x-aste-dolomites-2017.astro`, styles communs dans `src/styles/recit.css`, textes dans `src/data/x-sierra.json` et `x-aste.json`.
 - Règle : les textes sont ceux de Yann, repris tels quels. On corrige l’orthographe, on ne réécrit pas.
+
+## Récits montés par `Recit.astro`
+
+Livanos, Alpine Line, Fiz, Glacier Noir, Bonatti et Bornes viennent de `src/data/recits.json` (textes de Yann, orthographe seule corrigée). X-Cassin : `src/data/x-cassin.json` et `x-cassin.photos.json`.
+
+## Portfolio
+
+`src/components/Portfolio.astro` ferme les récits, les ouvertures et la Sardaigne : photos entières, jamais recadrées, rangées justifiées. L’ordre de la liste est l’ordre d’affichage ; y mettre une sélection, sans doublon avec le récit.

@@ -5,6 +5,7 @@ import Page from '../../layouts/Page.astro';
 import EnTete from '../../components/EnTete.astro';
 import Dessin from '../../components/Dessin.astro';
 import Photo from '../../components/Photo.astro';
+import Portfolio from '../../components/Portfolio.astro';
 import Visionneuse from '../../components/Visionneuse.astro';
 import { lien } from '../../data/site';
 import '../../styles/recit.css';
@@ -48,7 +49,8 @@ const L: Record<string, string> = {
   P1340468: 'Au réveil.',
   P1340631: 'La route du retour.',
 };
-const reste = Object.keys(fichiers).filter((k) => !L[k] && k !== 'P1330649');
+/** Sélection du portfolio, dans l’ordre d’affichage : hors photos déjà dans le récit. */
+const portfolio = ['P1340089', 'P1330671', 'P1330592', 'P1340183', 'P1330758', 'P1330795', 'P1330658', 'P1340267', 'P1340383', 'P1340049', 'P1340393', 'P1340068', 'P1340635', 'P1340253', 'P1330654'];
 const large = '(min-width:1300px) 1200px, 100vw', demi = '(min-width:900px) 55vw, 100vw';
 ---
 <Page titre="X-Aste 2017 – Vélo et grandes voies dans les Dolomites | Yann Borgnet" description="Sur les traces d’Armando Aste, quinze jours de marche, vélo et escalade : Brenta, Civetta, Marmolada et Agner." image={ph('P1330649').src}>
@@ -101,9 +103,9 @@ const large = '(min-width:1300px) 1200px, 100vw', demi = '(min-width:900px) 55vw
     <div class="xs-texte">{agner.p.slice(2, 4).map((x) => <p>{x}</p>)}</div>
     <div class="xs-paire">{['P1340468', 'P1340631'].map((k) => <figure style={`--r:${ph(k).w / ph(k).h}`}><Photo {...ph(k)} sizes={demi} /><figcaption>{L[k]}</figcaption></figure>)}</div>
 
-    <details class="xs-galerie"><summary>Voir d’autres photos ({reste.length})</summary><div class="galerie">{reste.map((k) => <Photo {...ph(k)} sizes="(min-width:900px) 33vw, 50vw" class={ph(k).h > ph(k).w ? 'haute' : ''} />)}</div></details>
     <p class="note xs-credit">Texte et photos : Yann Borgnet. Le texte, écrit en 2021, est paru dans Vertical n° 83. En ouverture, les tours de la Brenta.</p>
   </main>
+  <Portfolio photos={portfolio.map(ph)} note="Été 2017" />
   <footer class="trav-fin nuit">
     <div><p class="citation">De la Brenta à l’Agner, paroi par paroi.</p></div>
     <nav aria-label="Autres traversées"><a class="suivante" href={lien('traversees/aste/')}>Aste <i>→</i><span>La traversée en dessins</span></a><a href={lien('traversees/')}>Toutes les traversées</a><a href={lien('#contact')}>Me contacter</a></nav>

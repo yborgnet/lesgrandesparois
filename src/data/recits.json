@@ -560,135 +560,14 @@
   ],
   "galerie": [
    {
-    "src": "/photos/livanos-2018/livanos-2018-cima-dei-tre-001-g.webp",
+    "src": "/photos/livanos-2018/livanos-2018-cima-delle-mede-080-g.webp",
     "petit": {
-     "src": "/photos/livanos-2018/livanos-2018-cima-dei-tre-001-p.webp",
-     "width": 533
-    },
-    "w": 1067,
-    "h": 1600,
-    "alt": "Paroi calcaire vue d’en bas et végétation sur une vire",
-    "legende": ""
-   },
-   {
-    "src": "/photos/livanos-2018/livanos-2018-cima-dei-tre-003-g.webp",
-    "petit": {
-     "src": "/photos/livanos-2018/livanos-2018-cima-dei-tre-003-p.webp",
+     "src": "/photos/livanos-2018/livanos-2018-cima-delle-mede-080-p.webp",
      "width": 800
     },
     "w": 1600,
-    "h": 1067,
-    "alt": "Grimpeuse en violet sous un surplomb, au-dessus des éboulis",
-    "legende": ""
-   },
-   {
-    "src": "/photos/livanos-2018/livanos-2018-cima-dei-tre-008-g.webp",
-    "petit": {
-     "src": "/photos/livanos-2018/livanos-2018-cima-dei-tre-008-p.webp",
-     "width": 533
-    },
-    "w": 1067,
-    "h": 1600,
-    "alt": "Grimpeuse au-dessus du vide dans une paroi grise",
-    "legende": ""
-   },
-   {
-    "src": "/photos/livanos-2018/livanos-2018-cima-dei-tre-011-g.webp",
-    "petit": {
-     "src": "/photos/livanos-2018/livanos-2018-cima-dei-tre-011-p.webp",
-     "width": 800
-    },
-    "w": 1600,
-    "h": 1067,
-    "alt": "Ascension en bordure de paroi et forêt profonde en contrebas",
-    "legende": ""
-   },
-   {
-    "src": "/photos/livanos-2018/livanos-2018-cima-dei-tre-017-g.webp",
-    "petit": {
-     "src": "/photos/livanos-2018/livanos-2018-cima-dei-tre-017-p.webp",
-     "width": 800
-    },
-    "w": 1600,
-    "h": 1067,
-    "alt": "Grimpeuse sur le bord droit d’une falaise dominant la vallée et ses éboulis",
-    "legende": ""
-   },
-   {
-    "src": "/photos/livanos-2018/livanos-2018-cima-dei-tre-018-g.webp",
-    "petit": {
-     "src": "/photos/livanos-2018/livanos-2018-cima-dei-tre-018-p.webp",
-     "width": 800
-    },
-    "w": 1600,
-    "h": 1067,
-    "alt": "Cordes en premier plan et grimpeur dans la grande paroi",
-    "legende": ""
-   },
-   {
-    "src": "/photos/livanos-2018/livanos-2018-cima-dei-tre-027-g.webp",
-    "petit": {
-     "src": "/photos/livanos-2018/livanos-2018-cima-dei-tre-027-p.webp",
-     "width": 800
-    },
-    "w": 1600,
-    "h": 1067,
-    "alt": "Portrait rapproché d’une grimpeuse équipée d’un casque bleu",
-    "legende": ""
-   },
-   {
-    "src": "/photos/livanos-2018/livanos-2018-cima-dei-tre-031-g.webp",
-    "petit": {
-     "src": "/photos/livanos-2018/livanos-2018-cima-dei-tre-031-p.webp",
-     "width": 800
-    },
-    "w": 1600,
-    "h": 1067,
-    "alt": "Névé creusé au pied des parois calcaires",
-    "legende": ""
-   },
-   {
-    "src": "/photos/livanos-2018/livanos-2018-cima-dei-tre-032-g.webp",
-    "petit": {
-     "src": "/photos/livanos-2018/livanos-2018-cima-dei-tre-032-p.webp",
-     "width": 800
-    },
-    "w": 1600,
-    "h": 1067,
-    "alt": "Vue en noir et blanc d’une voûte de neige au milieu des éboulis",
-    "legende": ""
-   },
-   {
-    "src": "/photos/livanos-2018/livanos-2018-cima-dei-tre-034-g.webp",
-    "petit": {
-     "src": "/photos/livanos-2018/livanos-2018-cima-dei-tre-034-p.webp",
-     "width": 800
-    },
-    "w": 1600,
-    "h": 1067,
-    "alt": "Grimpeuse assise sur un lit lors d’une pause entre les voies",
-    "legende": ""
-   },
-   {
-    "src": "/photos/livanos-2018/livanos-2018-cima-dei-tre-041-g.webp",
-    "petit": {
-     "src": "/photos/livanos-2018/livanos-2018-cima-dei-tre-041-p.webp",
-     "width": 800
-    },
-    "w": 1600,
-    "h": 1067,
-    "alt": "Grimpeuse s’éloignant sur un sentier bordé d’arbres",
-    "legende": ""
-   },
-   {
-    "src": "/photos/livanos-2018/livanos-2018-cima-dei-tre-043-g.webp",
-    "petit": {
-     "src": "/photos/livanos-2018/livanos-2018-cima-dei-tre-043-p.webp",
-     "width": 800
-    },
-    "w": 1600,
-    "h": 1067,
-    "alt": "Crêtes dolomitiques en noir et blanc au-dessus de la forêt",
+    "h": 1068,
+    "alt": "Marche de retour dans une prairie d’altitude sous les sommets dolomitiques",
     "legende": ""
    },
    {
@@ -703,6 +582,17 @@
     "legende": ""
    },
    {
+    "src": "/photos/livanos-2018/livanos-2018-cima-dei-tre-011-g.webp",
+    "petit": {
+     "src": "/photos/livanos-2018/livanos-2018-cima-dei-tre-011-p.webp",
+     "width": 800
+    },
+    "w": 1600,
+    "h": 1067,
+    "alt": "Ascension en bordure de paroi et forêt profonde en contrebas",
+    "legende": ""
+   },
+   {
     "src": "/photos/livanos-2018/livanos-2018-cima-della-terranova-049-g.webp",
     "petit": {
      "src": "/photos/livanos-2018/livanos-2018-cima-della-terranova-049-p.webp",
@@ -714,47 +604,69 @@
     "legende": ""
    },
    {
-    "src": "/photos/livanos-2018/livanos-2018-castello-della-busazza-054-g.webp",
+    "src": "/photos/livanos-2018/livanos-2018-cima-dei-tre-027-g.webp",
     "petit": {
-     "src": "/photos/livanos-2018/livanos-2018-castello-della-busazza-054-p.webp",
+     "src": "/photos/livanos-2018/livanos-2018-cima-dei-tre-027-p.webp",
      "width": 800
     },
     "w": 1600,
-    "h": 1068,
-    "alt": "Grimpeuse en rouge et jaune dans une fissure calcaire",
+    "h": 1067,
+    "alt": "Portrait rapproché d’une grimpeuse équipée d’un casque bleu",
     "legende": ""
    },
    {
-    "src": "/photos/livanos-2018/livanos-2018-castello-della-busazza-058-g.webp",
+    "src": "/photos/livanos-2018/livanos-2018-cima-dei-tre-003-g.webp",
     "petit": {
-     "src": "/photos/livanos-2018/livanos-2018-castello-della-busazza-058-p.webp",
+     "src": "/photos/livanos-2018/livanos-2018-cima-dei-tre-003-p.webp",
      "width": 800
     },
     "w": 1600,
-    "h": 1068,
-    "alt": "Vue vers le ciel et grimpeur dans une cheminée",
+    "h": 1067,
+    "alt": "Grimpeuse en violet sous un surplomb, au-dessus des éboulis",
     "legende": ""
    },
    {
-    "src": "/photos/livanos-2018/livanos-2018-castello-della-busazza-059-g.webp",
+    "src": "/photos/livanos-2018/livanos-2018-cima-dei-tre-043-g.webp",
     "petit": {
-     "src": "/photos/livanos-2018/livanos-2018-castello-della-busazza-059-p.webp",
+     "src": "/photos/livanos-2018/livanos-2018-cima-dei-tre-043-p.webp",
      "width": 800
     },
     "w": 1600,
-    "h": 1068,
-    "alt": "Grimpeuse en extension dans une cheminée déversante",
+    "h": 1067,
+    "alt": "Crêtes dolomitiques en noir et blanc au-dessus de la forêt",
     "legende": ""
    },
    {
-    "src": "/photos/livanos-2018/livanos-2018-castello-della-busazza-063-g.webp",
+    "src": "/photos/livanos-2018/livanos-2018-cima-dei-tre-032-g.webp",
     "petit": {
-     "src": "/photos/livanos-2018/livanos-2018-castello-della-busazza-063-p.webp",
+     "src": "/photos/livanos-2018/livanos-2018-cima-dei-tre-032-p.webp",
      "width": 800
     },
     "w": 1600,
-    "h": 1068,
-    "alt": "Vue vers le ciel depuis le fond de la cheminée rocheuse",
+    "h": 1067,
+    "alt": "Vue en noir et blanc d’une voûte de neige au milieu des éboulis",
+    "legende": ""
+   },
+   {
+    "src": "/photos/livanos-2018/livanos-2018-cima-dei-tre-031-g.webp",
+    "petit": {
+     "src": "/photos/livanos-2018/livanos-2018-cima-dei-tre-031-p.webp",
+     "width": 800
+    },
+    "w": 1600,
+    "h": 1067,
+    "alt": "Névé creusé au pied des parois calcaires",
+    "legende": ""
+   },
+   {
+    "src": "/photos/livanos-2018/livanos-2018-cima-delle-mede-089-g.webp",
+    "petit": {
+     "src": "/photos/livanos-2018/livanos-2018-cima-delle-mede-089-p.webp",
+     "width": 534
+    },
+    "w": 1068,
+    "h": 1600,
+    "alt": "Grimpeuse sur la crête d’approche, avec les vallées boisées en arrière-plan",
     "legende": ""
    },
    {
@@ -780,190 +692,14 @@
     "legende": ""
    },
    {
-    "src": "/photos/livanos-2018/livanos-2018-castello-della-busazza-074-g.webp",
+    "src": "/photos/livanos-2018/livanos-2018-castello-della-busazza-054-g.webp",
     "petit": {
-     "src": "/photos/livanos-2018/livanos-2018-castello-della-busazza-074-p.webp",
+     "src": "/photos/livanos-2018/livanos-2018-castello-della-busazza-054-p.webp",
      "width": 800
     },
     "w": 1600,
     "h": 1068,
-    "alt": "Détail des cordes et points d’assurage fixés dans le rocher",
-    "legende": ""
-   },
-   {
-    "src": "/photos/livanos-2018/livanos-2018-cima-delle-mede-080-g.webp",
-    "petit": {
-     "src": "/photos/livanos-2018/livanos-2018-cima-delle-mede-080-p.webp",
-     "width": 800
-    },
-    "w": 1600,
-    "h": 1068,
-    "alt": "Marche de retour dans une prairie d’altitude sous les sommets dolomitiques",
-    "legende": ""
-   },
-   {
-    "src": "/photos/livanos-2018/livanos-2018-cima-delle-mede-089-g.webp",
-    "petit": {
-     "src": "/photos/livanos-2018/livanos-2018-cima-delle-mede-089-p.webp",
-     "width": 534
-    },
-    "w": 1068,
-    "h": 1600,
-    "alt": "Grimpeuse sur la crête d’approche, avec les vallées boisées en arrière-plan",
-    "legende": ""
-   },
-   {
-    "src": "/photos/livanos-2018/livanos-2018-cima-delle-mede-096-g.webp",
-    "petit": {
-     "src": "/photos/livanos-2018/livanos-2018-cima-delle-mede-096-p.webp",
-     "width": 800
-    },
-    "w": 1600,
-    "h": 1068,
-    "alt": "Deux grimpeurs remontent un pierrier ponctué de végétation",
-    "legende": ""
-   },
-   {
-    "src": "/photos/livanos-2018/livanos-2018-cima-delle-mede-099-g.webp",
-    "petit": {
-     "src": "/photos/livanos-2018/livanos-2018-cima-delle-mede-099-p.webp",
-     "width": 800
-    },
-    "w": 1600,
-    "h": 1068,
-    "alt": "Grimpeuse franchissant des blocs près d’une pente herbeuse",
-    "legende": ""
-   },
-   {
-    "src": "/photos/livanos-2018/livanos-2018-cima-delle-mede-104-g.webp",
-    "petit": {
-     "src": "/photos/livanos-2018/livanos-2018-cima-delle-mede-104-p.webp",
-     "width": 800
-    },
-    "w": 1600,
-    "h": 1068,
-    "alt": "Grimpeuse en jaune franchissant un bloc à quatre appuis",
-    "legende": ""
-   },
-   {
-    "src": "/photos/livanos-2018/livanos-2018-cima-delle-mede-111-g.webp",
-    "petit": {
-     "src": "/photos/livanos-2018/livanos-2018-cima-delle-mede-111-p.webp",
-     "width": 800
-    },
-    "w": 1600,
-    "h": 1068,
-    "alt": "Grimpeur rouge sur une dalle fissurée, corde descendante",
-    "legende": ""
-   },
-   {
-    "src": "/photos/livanos-2018/livanos-2018-cima-delle-mede-116-g.webp",
-    "petit": {
-     "src": "/photos/livanos-2018/livanos-2018-cima-delle-mede-116-p.webp",
-     "width": 800
-    },
-    "w": 1600,
-    "h": 1068,
-    "alt": "Grimpeur s’élevant sur la paroi grise, corde rouge apparente",
-    "legende": ""
-   },
-   {
-    "src": "/photos/livanos-2018/livanos-2018-cima-della-terranova-120-g.webp",
-    "petit": {
-     "src": "/photos/livanos-2018/livanos-2018-cima-della-terranova-120-p.webp",
-     "width": 800
-    },
-    "w": 1600,
-    "h": 1068,
-    "alt": "Grimpeuse en violet et jaune sous un surplomb calcaire",
-    "legende": ""
-   },
-   {
-    "src": "/photos/livanos-2018/livanos-2018-cima-della-terranova-122-g.webp",
-    "petit": {
-     "src": "/photos/livanos-2018/livanos-2018-cima-della-terranova-122-p.webp",
-     "width": 800
-    },
-    "w": 1600,
-    "h": 1068,
-    "alt": "Grimpeuse casquée au relais avec cordes et sac de matériel",
-    "legende": ""
-   },
-   {
-    "src": "/photos/livanos-2018/livanos-2018-cima-della-terranova-125-g.webp",
-    "petit": {
-     "src": "/photos/livanos-2018/livanos-2018-cima-della-terranova-125-p.webp",
-     "width": 800
-    },
-    "w": 1600,
-    "h": 1068,
-    "alt": "Grimpeuse dans une dalle raide dominant une pente d’éboulis",
-    "legende": ""
-   },
-   {
-    "src": "/photos/livanos-2018/livanos-2018-cima-della-terranova-127-g.webp",
-    "petit": {
-     "src": "/photos/livanos-2018/livanos-2018-cima-della-terranova-127-p.webp",
-     "width": 800
-    },
-    "w": 1600,
-    "h": 1068,
-    "alt": "Progression encordée sur le calcaire au-dessus d’un immense vide",
-    "legende": ""
-   },
-   {
-    "src": "/photos/livanos-2018/livanos-2018-cima-della-terranova-131-g.webp",
-    "petit": {
-     "src": "/photos/livanos-2018/livanos-2018-cima-della-terranova-131-p.webp",
-     "width": 800
-    },
-    "w": 1600,
-    "h": 1068,
-    "alt": "Grimpeuse en violet en extension au-dessus du pierrier",
-    "legende": ""
-   },
-   {
-    "src": "/photos/livanos-2018/livanos-2018-cima-della-terranova-137-g.webp",
-    "petit": {
-     "src": "/photos/livanos-2018/livanos-2018-cima-della-terranova-137-p.webp",
-     "width": 800
-    },
-    "w": 1600,
-    "h": 1068,
-    "alt": "Grimpeuse sur une arête de calcaire verticale, vallée en arrière-plan",
-    "legende": ""
-   },
-   {
-    "src": "/photos/livanos-2018/livanos-2018-cima-della-terranova-143-g.webp",
-    "petit": {
-     "src": "/photos/livanos-2018/livanos-2018-cima-della-terranova-143-p.webp",
-     "width": 800
-    },
-    "w": 1600,
-    "h": 1068,
-    "alt": "Parois à peine visibles dans les nuées épaisses en noir et blanc",
-    "legende": ""
-   },
-   {
-    "src": "/photos/livanos-2018/livanos-2018-cima-della-terranova-150-g.webp",
-    "petit": {
-     "src": "/photos/livanos-2018/livanos-2018-cima-della-terranova-150-p.webp",
-     "width": 800
-    },
-    "w": 1600,
-    "h": 1068,
-    "alt": "Grimpeur rouge progressant dans une fissure, cordes à ses pieds",
-    "legende": ""
-   },
-   {
-    "src": "/photos/livanos-2018/livanos-2018-cima-della-terranova-152-g.webp",
-    "petit": {
-     "src": "/photos/livanos-2018/livanos-2018-cima-della-terranova-152-p.webp",
-     "width": 800
-    },
-    "w": 1600,
-    "h": 1068,
-    "alt": "Grimpeur en extension dans un dièdre, corde bleue visible",
+    "alt": "Grimpeuse en rouge et jaune dans une fissure calcaire",
     "legende": ""
    },
    {
@@ -978,25 +714,25 @@
     "legende": ""
    },
    {
-    "src": "/photos/livanos-2018/livanos-2018-cima-della-terranova-162-g.webp",
+    "src": "/photos/livanos-2018/livanos-2018-cima-delle-mede-116-g.webp",
     "petit": {
-     "src": "/photos/livanos-2018/livanos-2018-cima-della-terranova-162-p.webp",
-     "width": 534
-    },
-    "w": 1068,
-    "h": 1600,
-    "alt": "Vue verticale d’un toit imposant avec une grimpeuse en dessous",
-    "legende": ""
-   },
-   {
-    "src": "/photos/livanos-2018/livanos-2018-cima-della-terranova-168-g.webp",
-    "petit": {
-     "src": "/photos/livanos-2018/livanos-2018-cima-della-terranova-168-p.webp",
+     "src": "/photos/livanos-2018/livanos-2018-cima-delle-mede-116-p.webp",
      "width": 800
     },
     "w": 1600,
     "h": 1068,
-    "alt": "Grimpeuse cherchant une prise haute à la sortie du dévers",
+    "alt": "Grimpeur s’élevant sur la paroi grise, corde rouge apparente",
+    "legende": ""
+   },
+   {
+    "src": "/photos/livanos-2018/livanos-2018-cima-della-terranova-137-g.webp",
+    "petit": {
+     "src": "/photos/livanos-2018/livanos-2018-cima-della-terranova-137-p.webp",
+     "width": 800
+    },
+    "w": 1600,
+    "h": 1068,
+    "alt": "Grimpeuse sur une arête de calcaire verticale, vallée en arrière-plan",
     "legende": ""
    },
    {
@@ -1022,14 +758,102 @@
     "legende": ""
    },
    {
-    "src": "/photos/livanos-2018/livanos-2018-cima-della-terranova-173-g.webp",
+    "src": "/photos/livanos-2018/livanos-2018-cima-della-terranova-131-g.webp",
     "petit": {
-     "src": "/photos/livanos-2018/livanos-2018-cima-della-terranova-173-p.webp",
+     "src": "/photos/livanos-2018/livanos-2018-cima-della-terranova-131-p.webp",
      "width": 800
     },
     "w": 1600,
     "h": 1068,
-    "alt": "Deux grimpeurs sur un ressaut près du sol avec une caméra",
+    "alt": "Grimpeuse en violet en extension au-dessus du pierrier",
+    "legende": ""
+   },
+   {
+    "src": "/photos/livanos-2018/livanos-2018-cima-della-terranova-150-g.webp",
+    "petit": {
+     "src": "/photos/livanos-2018/livanos-2018-cima-della-terranova-150-p.webp",
+     "width": 800
+    },
+    "w": 1600,
+    "h": 1068,
+    "alt": "Grimpeur rouge progressant dans une fissure, cordes à ses pieds",
+    "legende": ""
+   },
+   {
+    "src": "/photos/livanos-2018/livanos-2018-cima-delle-mede-111-g.webp",
+    "petit": {
+     "src": "/photos/livanos-2018/livanos-2018-cima-delle-mede-111-p.webp",
+     "width": 800
+    },
+    "w": 1600,
+    "h": 1068,
+    "alt": "Grimpeur rouge sur une dalle fissurée, corde descendante",
+    "legende": ""
+   },
+   {
+    "src": "/photos/livanos-2018/livanos-2018-castello-della-busazza-074-g.webp",
+    "petit": {
+     "src": "/photos/livanos-2018/livanos-2018-castello-della-busazza-074-p.webp",
+     "width": 800
+    },
+    "w": 1600,
+    "h": 1068,
+    "alt": "Détail des cordes et points d’assurage fixés dans le rocher",
+    "legende": ""
+   },
+   {
+    "src": "/photos/livanos-2018/livanos-2018-cima-della-terranova-143-g.webp",
+    "petit": {
+     "src": "/photos/livanos-2018/livanos-2018-cima-della-terranova-143-p.webp",
+     "width": 800
+    },
+    "w": 1600,
+    "h": 1068,
+    "alt": "Parois à peine visibles dans les nuées épaisses en noir et blanc",
+    "legende": ""
+   },
+   {
+    "src": "/photos/livanos-2018/livanos-2018-cima-della-terranova-162-g.webp",
+    "petit": {
+     "src": "/photos/livanos-2018/livanos-2018-cima-della-terranova-162-p.webp",
+     "width": 534
+    },
+    "w": 1068,
+    "h": 1600,
+    "alt": "Vue verticale d’un toit imposant avec une grimpeuse en dessous",
+    "legende": ""
+   },
+   {
+    "src": "/photos/livanos-2018/livanos-2018-cima-della-terranova-168-g.webp",
+    "petit": {
+     "src": "/photos/livanos-2018/livanos-2018-cima-della-terranova-168-p.webp",
+     "width": 800
+    },
+    "w": 1600,
+    "h": 1068,
+    "alt": "Grimpeuse cherchant une prise haute à la sortie du dévers",
+    "legende": ""
+   },
+   {
+    "src": "/photos/livanos-2018/livanos-2018-cima-della-terranova-120-g.webp",
+    "petit": {
+     "src": "/photos/livanos-2018/livanos-2018-cima-della-terranova-120-p.webp",
+     "width": 800
+    },
+    "w": 1600,
+    "h": 1068,
+    "alt": "Grimpeuse en violet et jaune sous un surplomb calcaire",
+    "legende": ""
+   },
+   {
+    "src": "/photos/livanos-2018/livanos-2018-cima-della-terranova-122-g.webp",
+    "petit": {
+     "src": "/photos/livanos-2018/livanos-2018-cima-della-terranova-122-p.webp",
+     "width": 800
+    },
+    "w": 1600,
+    "h": 1068,
+    "alt": "Grimpeuse casquée au relais avec cordes et sac de matériel",
     "legende": ""
    }
   ],

@@ -4,6 +4,7 @@ import Page from '../layouts/Page.astro';
 import EnTete from './EnTete.astro';
 import Dessin from './Dessin.astro';
 import Photo from './Photo.astro';
+import Portfolio from './Portfolio.astro';
 import Visionneuse from './Visionneuse.astro';
 import { lien } from '../data/site';
 import '../styles/recit.css';
@@ -47,9 +48,9 @@ const large = '(min-width:1300px) 1200px, 100vw', demi = '(min-width:900px) 55vw
           <ol class:list={['xs-parois', 'xr-liste', { 'mobile-seul': !listeSeule }]}>{parois.map(([nom, voie, detail], n) => <li><ul><li><i>{n + 1}</i><span><b class="xs-nom">{nom}</b>{voie}{detail && <small>{t(detail)}</small>}</span></li></ul></li>)}</ol>
         </div></section>
     ))}
-    {r.galerie.length > 0 && <details class="xs-galerie"><summary>Voir d’autres photos ({r.galerie.length})</summary><div class="galerie">{r.galerie.map((f) => <Photo {...f} sizes="(min-width:900px) 33vw, 50vw" class={f.h > f.w ? 'haute' : ''} />)}</div></details>}
     <p class="note xs-credit">{t(r.credit)}{r.lien_film && <> <a href={r.lien_film}>{r.texte_film}</a></>}</p>
   </main>
+  <Portfolio photos={r.galerie} note={r.sur.split(', ')[1].toLowerCase().replace(/^./, (c) => c.toUpperCase())} />
   <footer class="trav-fin nuit">
     <div><p class="citation">{fiche?.citation ?? 'Relier des parois, à pied ou à vélo.'}</p></div>
     <nav aria-label="Autres traversées">{fiche && <a class="suivante" href={lien(`traversees/${fiche.slug}/`)}>{fiche.nom} <i>→</i><span>La traversée en dessins</span></a>}<a href={lien('traversees/')}>Toutes les traversées</a><a href={lien('#contact')}>Me contacter</a></nav>
