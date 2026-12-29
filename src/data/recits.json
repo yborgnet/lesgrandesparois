@@ -3818,5 +3818,838 @@
    "nom": "Jordanie",
    "sous": "Le récit du Wadi Rum, 2016"
   }
+ },
+ "chili-2019-ouvertures-marmolejo": {
+  "traversee": null,
+  "rubrique": "voies",
+  "sur": "RÉCIT, AOÛT 2019",
+  "nom": "Marmolejo",
+  "sous": "Deux ouvertures sur une glace noire",
+  "cles": "Couleur café et Fashion Luis, dans les Andes chiliennes, avec Lara Amoros et Bruno Sourzac",
+  "titre": "Marmolejo, Chili 2019 : Couleur café et Fashion Luis | Yann Borgnet",
+  "description": "Avec Lara Amoros et Bruno Sourzac, deux ouvertures en cascade de glace dans les Andes chiliennes, en plein hiver austral, sur les flancs du Marmolejo.",
+  "hero": {
+   "src": "/photos/chili-2019/chili-2019-fashion-luis-cascade-de-glace-noire-marmolejo-g.webp",
+   "petit": {
+    "src": "/photos/chili-2019/chili-2019-fashion-luis-cascade-de-glace-noire-marmolejo-p.webp",
+    "width": 800
+   },
+   "w": 2560,
+   "h": 1708,
+   "alt": "Alpiniste en rouge au relais dans la neige, un grimpeur dans la cascade de glace sombre de Fashion Luis, Marmolejo, Chili",
+   "legende": ""
+  },
+  "blocs": [
+   {
+    "t": "texte",
+    "p": [
+     "Rien ne m’aurait mené au Chili cet été-là si la marque française spécialisée dans la plume Pyrenex ne m’avait pas fait cette proposition alléchante : nous payer un voyage dans une contrée froide pour tester une nouvelle gamme de vêtements techniques. C’est ainsi que démarra l’aventure avec Lara Amoros, collègue de promo de guide, et son compagnon Bruno Sourzac, également professeur à l’ENSA. Ce dernier avait, dans le cadre des échanges que l’ENSA développe avec des pays et des formations étrangères, rencontré Sebastian Rojas. Ce guide chilien trentenaire habite à l’entrée du Cajón del Maipo, une vallée dont les sommets culminent à plus de 6000 m, très accessible de Santiago.",
+     "Léa nous accueille sur le parvis de l’aéroport, prête à nous conduire pour mener les quelques missions de début d’expédition : changer des euros en pesos chiliens, trouver une carte SIM, faire quelques courses d’appoint, trouver de l’essence et du gaz pour les réchauds… Il n’est pas très tôt lorsque nous arrivons à El Canelo, l’endroit où Léa sous-loue une petite maison, et là où nous allons passer notre première nuit chilienne."
+    ]
+   },
+   {
+    "t": "titre",
+    "x": "Baños Morales"
+   },
+   {
+    "t": "texte",
+    "p": [
+     "Lorsque l’on vient au Chili avec une vision alpine de la montagne, certaines choses peuvent paraître étranges. Ici, chacun peut acheter un glacier ou un haut sommet et en contrôler à sa guise l’accès.",
+     "Nous remontons la longue vallée menant à Baños Morales, une ancienne cité minière perchée sur un petit promontoire dominant le fond de vallée. Puis nous empruntons une piste boueuse, jusqu’à un parking au-dessus duquel de nombreux Chiliens s’en donnent à cœur joie sur des luges en plastique, sur une neige regelée, la réception se faisant souvent sur des blocs de basalte.",
+     "Pendant que nous montons à ski en coulant les virages, nous assistons à un ballet de camions et autres véhicules à quatre roues motrices. Là-haut se relaient à toutes heures du jour et par tous les temps des équipes d’ouvriers qui s’affairent à la construction de l’Alto Maipo, un grand barrage pour la production d’hydro-électricité. Nous dépassons le chantier et ses piles d’Algeco, puis nous engageons dans une vallée surplombée par une raide face rayée de trois grands couloirs. Le refuge est au pied, construit dans un pierrier d’immenses blocs. D’ailleurs, l’une de ses parois est montée sur l’un d’entre eux. La maisonnette est spartiate. Une seule petite pièce, équipée d’un plan de travail et d’une table en son centre. Au fond, et sur chaque côté, deux mezzanines servent de lit. Il ne fait pas chaud ici. En de nombreux recoins, il est possible de voir le jour, et de sentir le vent qui s’y engouffre sans retenue."
+    ]
+   },
+   {
+    "t": "large",
+    "photo": {
+     "src": "/photos/chili-2019/chili-2019-skieur-dans-le-vent-cajon-del-maipo-g.webp",
+     "petit": {
+      "src": "/photos/chili-2019/chili-2019-skieur-dans-le-vent-cajon-del-maipo-p.webp",
+      "width": 800
+     },
+     "w": 2048,
+     "h": 1366,
+     "alt": "Skieur de randonnée dans la neige soufflée par le vent, à contre-jour, Cajón del Maipo, Chili",
+     "legende": "30 juillet, à ski au-dessus du refuge."
+    }
+   },
+   {
+    "t": "texte",
+    "p": [
+     "Après un bon petit café, nous montons à la base du couloir central, où une petite résurgence a formé une belle cascade. Deux petites longueurs chacun, et il est déjà temps de rentrer car la nuit approche. Premier constat : le vent rend la température glaciale et empêche de bien grimper.",
+     "Nous prenons ainsi contact avec les montagnes de ce pays. Elles ne sont pas si différentes des nôtres, si ce n’est cette roche basaltique, absente de nos chères Alpes. Nous y skions, nous y grimpons pendant trois jours sur les quelques cascades de glace proches de la cabane."
+    ]
+   },
+   {
+    "t": "titre",
+    "x": "L’approche"
+   },
+   {
+    "t": "texte",
+    "p": [
+     "Quelques jours plus tard, après les derniers ajustements, nous repartons à Baños Morales.",
+     "Le 1er août, c’est le grand jour pour aller faire de la cascade de glace (!). Nico, le voisin, nous a donné rendez-vous à midi pour nous conduire jusqu’à Baños Morales. Ensuite débutera la longue approche, chargés de huit jours d’autonomie, de quoi dormir au chaud et à l’abri, et quelques accessoires pour arpenter des murs englacés. Au bas mot 25 kg de matériel à traîner sur une bonne dizaine de kilomètres linéaires, et un kilomètre vertical. La préparation du matériel est un rite pour lequel je suis particulièrement mauvais, pour la simple raison qu’elle nécessite de faire des choix. Là n’est plus la contrainte de la balance d’enregistrement des bagages, là est question de la capacité réelle à porter cette lourde charge pendant des heures, des jours. Tout est question de compromis entre confort et sécurité, dans tous les sens. Sécurité pour le dos d’abord, puis sécurité pour résister à des températures bien en deçà du neutre. Là-haut, à plus de 3500 m d’altitude, en plein hiver et pendant une grosse semaine, mieux vaut être correctement équipé. Il n’est déjà pas évident de préparer un sac pour affronter des conditions hivernales en pleine canicule, il l’est encore moins de faire les bons choix d’équipement le jour du départ.",
+     "Peu avant midi, un message de Léa nous avertit qu’il ne sera finalement pas possible pour Nicolas de nous mener. Nous étudions alors plusieurs possibilités, et optons finalement pour la moins pénible d’entre elles : aller manger des empanadas à San José, et reporter le départ au lendemain. Terrible mais sage décision !",
+     "Nous nous consacrons donc à tuer le temps, de terrasses de restaurants en salles de bar."
+    ]
+   },
+   {
+    "t": "large",
+    "photo": {
+     "src": "/photos/chili-2019/chili-2019-san-jose-de-maipo-g.webp",
+     "petit": {
+      "src": "/photos/chili-2019/chili-2019-san-jose-de-maipo-p.webp",
+      "width": 800
+     },
+     "w": 2048,
+     "h": 1366,
+     "alt": "Camionnette chargée de bouteilles de gaz orange devant l’office de tourisme de San José de Maipo, drapeaux chiliens au vent",
+     "legende": "San José de Maipo, le jour où nous ne sommes pas partis."
+    }
+   },
+   {
+    "t": "texte",
+    "p": [
+     "Pour assurer notre départ, notre stratagème a été de solliciter cette fois-ci un chauffeur qui habite sous le même toit. Diego Saez est alpiniste, bientôt guide UIAGM d’Équateur et photographe. Il est aussi très sympa, comme tous les Chiliens que nous avons rencontrés jusqu’à présent. Nous l’épargnons d’un réveil qui pourrait être vécu comme trop matinal et indécent pour un Chilien. Si bien que la matinée est déjà bien entamée lorsque nous chargeons nos lourds fardeaux. La première partie, ponctuée de pentes raides, de dévers glacés et parsemée de nombreux blocs de basalte, est tout sauf roulante… Nous sommes obligés de réaliser plusieurs allers et retours pour faire monter la pulka. Un peu plus tard, un pont de neige me piège, poussant mes deux pieds à l’eau. Mes chaussures de ski en ressortent de toute évidence trempées, ce qui n’augure rien de bon pour passer une semaine dans le froid."
+    ]
+   },
+   {
+    "t": "large",
+    "photo": {
+     "src": "/photos/chili-2019/chili-2019-pulka-rouge-approche-du-marmolejo-g.webp",
+     "petit": {
+      "src": "/photos/chili-2019/chili-2019-pulka-rouge-approche-du-marmolejo-p.webp",
+      "width": 800
+     },
+     "w": 2048,
+     "h": 1366,
+     "alt": "Pulka chargée d’un gros sac rouge et deux skieurs sur la neige, pendant l’approche du Marmolejo, Andes chiliennes",
+     "legende": "Une bonne dizaine de kilomètres, avec la pulka."
+    }
+   },
+   {
+    "t": "texte",
+    "p": [
+     "La suite est aussi fastidieuse que le début. Une vaste pente où certains se sont adonnés aux plaisirs de l’héliski, puis une zone moins raide, propice à poser un premier camp. Le froid nous cueille là, nous, alpinistes de l’hémisphère nord, tirés des douceurs estivales. Le vent souffle violemment ce soir. Chacun dans sa tente, seuls les bras opèrent le lien pour la livraison de nourriture et boissons chaudes.",
+     "Avant de repartir, il nous faut tout ranger. Sans nous presser, pour attendre que le soleil ne vienne atténuer l’impression, bien réelle, du froid. Nous faisons face à un crux : nous devons redescendre une pente dépassant légèrement les 30 degrés. Bruno skie devant en tirant la pulka, pendant que je m’avachis dessus pour en contrôler la vitesse. La suite est moins raide, et nous porte jusqu’au camp de base."
+    ]
+   },
+   {
+    "t": "paire",
+    "photos": [
+     {
+      "src": "/photos/chili-2019/chili-2019-premier-camp-tente-orange-g.webp",
+      "petit": {
+       "src": "/photos/chili-2019/chili-2019-premier-camp-tente-orange-p.webp",
+       "width": 800
+      },
+      "w": 1800,
+      "h": 1140,
+      "alt": "Un visage emmitouflé dans l’ouverture d’une tente orange, un alpiniste range son sac dans la neige",
+      "legende": "Le premier camp, au matin."
+     },
+     {
+      "src": "/photos/chili-2019/chili-2019-descente-de-la-pulka-g.webp",
+      "petit": {
+       "src": "/photos/chili-2019/chili-2019-descente-de-la-pulka-p.webp",
+       "width": 800
+      },
+      "w": 1800,
+      "h": 1140,
+      "alt": "Pulka rouge et skieurs dans une combe de neige vierge, près d’un ruisseau",
+      "legende": "Le crux de la pulka."
+     }
+    ]
+   },
+   {
+    "t": "titre",
+    "x": "Le camp"
+   },
+   {
+    "t": "texte",
+    "p": [
+     "Nous décidons de poser celui-ci proche d’une source d’eau chaude (disons tiède, à sa sortie, car elle devient ensuite rapidement gelée), signe d’une activité volcanique persistante. Arrivés tôt, nous prenons le temps de monter un camp confortable, qui nous accueillera les prochains jours dans une ambiance fraîche. Les montagnes ici, contrairement aux nôtres, ne sont que peu enneigées alors que nous sommes au cœur de l’hiver. Elles le sont de façon sélective : dans les combes et les vallons, en somme là où le vent finit par la déposer. Le froid y est en revanche mordant. Cela tombe bien, c’est lui qui nous a attirés jusque-là, dans un souci de tester l’isolation thermique d’une nouvelle gamme de vêtements techniques Pyrenex."
+    ]
+   },
+   {
+    "t": "large",
+    "photo": {
+     "src": "/photos/chili-2019/chili-2019-crepuscule-violet-sur-les-andes-g.webp",
+     "petit": {
+      "src": "/photos/chili-2019/chili-2019-crepuscule-violet-sur-les-andes-p.webp",
+      "width": 800
+     },
+     "w": 2048,
+     "h": 1366,
+     "alt": "Ciel rose et violet au-dessus des sommets enneigés des Andes, au crépuscule, vus du camp du Marmolejo",
+     "legende": "3 août, le premier soir au camp."
+    }
+   },
+   {
+    "t": "texte",
+    "p": [
+     "Il nous faut rapidement passer à la phase palpitante de l’expédition : chercher quelques glaçons sur lesquels nous pourrions jeter notre dévolu. Nous savons seulement qu’Anna Torretta et Cecilia Buil sont venues ici en 2014 et ont ouvert une ligne dans le mur qui nous surplombe. Nous devinons qu’elles sont allées sur sa gauche, laissant la voie libre juste au-dessus de nous, où deux lignes nous intriguent. Nous ne savons pas vraiment si cette masse sombre, d’une couleur bien différente des escarpements qui nous entourent, pourrait être gravie. Nous passons un moment à observer ce qui nous paraît être une cascade de glace, tant sa couleur noire ne nous est pas familière. Les doutes, autant que l’envie d’aller voir de plus près, nous envahissent. Attirés par cette inconnue, nous programmons un réveil matinal pour le lendemain."
+    ]
+   },
+   {
+    "t": "large",
+    "photo": {
+     "src": "/photos/chili-2019/chili-2019-camp-au-pied-de-la-paroi-du-marmolejo-g.webp",
+     "petit": {
+      "src": "/photos/chili-2019/chili-2019-camp-au-pied-de-la-paroi-du-marmolejo-p.webp",
+      "width": 800
+     },
+     "w": 1800,
+     "h": 1140,
+     "alt": "Deux petites tentes, une bleue et une orange, sous une grande paroi volcanique, Marmolejo",
+     "legende": "Les deux tentes, sous la paroi."
+    }
+   },
+   {
+    "t": "titre",
+    "x": "Couleur café"
+   },
+   {
+    "t": "texte",
+    "p": [
+     "C’est par une traversée en terrain foireux et exposé que nous rejoignons le couloir d’attaque. Il nous était impossible de le voir complètement depuis le camp, et c’est avec surprise que nous faisons rapidement face à un premier mur de glace. Lara attaque cette belle longueur, continuellement balayée par des spindrifts."
+    ]
+   },
+   {
+    "t": "large",
+    "photo": {
+     "src": "/photos/chili-2019/chili-2019-premier-mur-de-glace-spindrift-g.webp",
+     "petit": {
+      "src": "/photos/chili-2019/chili-2019-premier-mur-de-glace-spindrift-p.webp",
+      "width": 800
+     },
+     "w": 2048,
+     "h": 1366,
+     "alt": "Assureur au casque blanc et à la doudoune ocre devant un mur de glace bleue balayé par la neige soufflée, Marmolejo",
+     "legende": "Le premier mur, balayé par les spindrifts."
+    }
+   },
+   {
+    "t": "texte",
+    "p": [
+     "Lors de la deuxième longueur, la couleur de la glace se transforme subitement. Elle devient noire. Une longue pente de neige nous mène au pied du mur repéré du camp. Parfois, la vue d’en face accentue la raideur, mais cette fois-ci il semble bien qu’elle l’ait minorée. La cascade est par endroits déversante. Nous projetons au moins deux longueurs."
+    ]
+   },
+   {
+    "t": "large",
+    "photo": {
+     "src": "/photos/chili-2019/chili-2019-couleur-cafe-cascade-de-glace-marmolejo-g.webp",
+     "petit": {
+      "src": "/photos/chili-2019/chili-2019-couleur-cafe-cascade-de-glace-marmolejo-p.webp",
+      "width": 800
+     },
+     "w": 2048,
+     "h": 1366,
+     "alt": "Alpiniste minuscule dans la neige au pied de la cascade de Couleur café, au milieu d’une paroi volcanique rouge et brune",
+     "legende": "Au pied de Couleur café."
+    }
+   },
+   {
+    "t": "texte",
+    "p": [
+     "Lara attaque. Je sais que la suivante est pour moi, et je doute de la zone médiane, qui me semble fissurée et moins bien formée. En attaquant, j’arrête subrepticement de réfléchir à ces considérations pour me concentrer pleinement dans l’entreprise. La grimpe est belle. À plus de 4000 m d’altitude et au milieu d’une saison de guide de haute montagne où le cramponnage bipède est roi, il n’y a pas de transition. Ces instants ne se content pas, au risque d’en trahir le vécu véritable. Ils s’éprouvent, et ils éprouvent !"
+    ]
+   },
+   {
+    "t": "large",
+    "photo": {
+     "src": "/photos/chili-2019/chili-2019-grimpeur-dans-couleur-cafe-g.webp",
+     "petit": {
+      "src": "/photos/chili-2019/chili-2019-grimpeur-dans-couleur-cafe-p.webp",
+      "width": 800
+     },
+     "w": 2048,
+     "h": 1366,
+     "alt": "Grimpeur en rouge sombre au bord d’un ressaut de glace, le haut de la cascade de Couleur café derrière lui",
+     "legende": "Dans Couleur café, à plus de 4000 mètres."
+    }
+   },
+   {
+    "t": "texte",
+    "p": [
+     "Au sommet de cette longueur divine, nous prenons enfin le temps de détourner le regard de la paroi, de le pointer vers l’horizon, ici si vaste. Après ces heures où nous maintenions notre concentration sur les minuscules pointes d’acier qui prolongent nos membres, c’est comme si nous replacions l’objet de notre lutte dans l’immensité de son contexte. Nous découvrons, souvent avec stupeur, que le paysage, aussi beau soit-il, n’a jusque-là pas participé à l’intensité de l’expérience. Nous le regrettons, une fraction de seconde, avant de réaliser que la sensation de cette découverte soudaine était finalement aussi déstabilisante et puissante que l’engagement qui, quelques minutes plus tôt, nous avait portés vers d’autres mondes intérieurs, tout en imposant des œillères au regard.",
+     "La descente en rappel nous révèle autant la raideur, que nos muscles encore engourdis ont bien vécue, que cette couleur et ces formes si étranges. De la poussière de lave, transportée par le vent, s’est incrustée dans la glace, pour en faire une glace à la teinte marron foncé. « Couleur café », ainsi nous nommerons cette première cascade."
+    ]
+   },
+   {
+    "t": "titre",
+    "x": "Fashion Luis"
+   },
+   {
+    "t": "texte",
+    "p": [
+     "Pour rejoindre notre camp, nous optons pour une traversée à l’horizontale sous l’autre masse sombre qui se détachait pourtant, par la clarté de la glace, d’une roche à la couleur encore plus foncée. Si notre cascade du jour était impressionnante, celle-ci est encore plus fantastique. Elle me fait penser aux fameuses « Formes du Chaos » queyrassines, en plus austère. Cette couleur noire, la raideur incroyable, ces énormes pieuvres déversantes, des excroissances qui défient les lois de la gravité. La peur et l’excitation se mêlent, tout comme l’envie de rester là, à contempler cette étrangeté, et de fuir vers le plancher des vaches. Il ne peut y avoir d’autre programme pour le lendemain que d’aller naviguer parmi les pieuvres, et repenser à « Vingt mille lieues sous les mers »."
+    ]
+   },
+   {
+    "t": "large",
+    "photo": {
+     "src": "/photos/chili-2019/chili-2019-traversee-sous-la-seconde-cascade-g.webp",
+     "petit": {
+      "src": "/photos/chili-2019/chili-2019-traversee-sous-la-seconde-cascade-p.webp",
+      "width": 800
+     },
+     "w": 2048,
+     "h": 1366,
+     "alt": "Deux alpinistes traversent une pente de neige sous une coulée de glace sombre, dans une paroi ocre du Marmolejo",
+     "legende": "La traversée du retour, le 4 août."
+    }
+   },
+   {
+    "t": "texte",
+    "p": [
+     "Après un ressaut en glace bleue « normale », je revois encore Lara faire l’ascension d’une longueur étrange, où se mêlent des glaçons classiques, formés dans le sens de la gravité, et ces pieuvres sédimentées, à la manière dont les bandes de Forbes strient la Mer de Glace. Nous sommes bientôt au pied du mur de la veille. Bruno attaque avec légèreté, il me surprend d’aisance et d’agilité. Rien ne semble lui poser problème. Calmement, il grimpe et progresse régulièrement, en cherchant son chemin parmi les formes étranges et irrégulières de la glace."
+    ]
+   },
+   {
+    "t": "large",
+    "photo": {
+     "src": "/photos/chili-2019/chili-2019-fashion-luis-grimpeur-en-grand-ecart-g.webp",
+     "petit": {
+      "src": "/photos/chili-2019/chili-2019-fashion-luis-grimpeur-en-grand-ecart-p.webp",
+      "width": 800
+     },
+     "w": 2048,
+     "h": 1366,
+     "alt": "Grimpeur en rouge et bleu en grand écart sur les excroissances de glace sombre de Fashion Luis, Marmolejo",
+     "legende": "Parmi les pieuvres."
+    }
+   },
+   {
+    "t": "texte",
+    "p": [
+     "Lorsque j’arrive au relais, et malgré une grimpe rapide « en second », les bras sont déjà bien engourdis. L’escalade est incroyable. Déroutante car déversante et en trois dimensions, sur une glace fossile et toujours aussi sombre. Le vide se creuse et l’altitude rend la grimpe éprouvante. Un beau combat, toujours associé à la profonde satisfaction d’avoir réussi. Peut-être sans la classe de Bruno !"
+    ]
+   },
+   {
+    "t": "paire",
+    "photos": [
+     {
+      "src": "/photos/chili-2019/chili-2019-glace-sculptee-vue-plongeante-g.webp",
+      "petit": {
+       "src": "/photos/chili-2019/chili-2019-glace-sculptee-vue-plongeante-p.webp",
+       "width": 800
+      },
+      "w": 2048,
+      "h": 1366,
+      "alt": "Vue plongeante sur un grimpeur au milieu de la glace brune et sculptée de Fashion Luis",
+      "legende": "Le vide se creuse."
+     },
+     {
+      "src": "/photos/chili-2019/chili-2019-grimpeur-dans-la-glace-de-fashion-luis-g.webp",
+      "petit": {
+       "src": "/photos/chili-2019/chili-2019-grimpeur-dans-la-glace-de-fashion-luis-p.webp",
+       "width": 800
+      },
+      "w": 2048,
+      "h": 1366,
+      "alt": "Grimpeur au casque blanc dans une glace claire et irrégulière, contre un mur de rocher volcanique",
+      "legende": ""
+     }
+    ]
+   },
+   {
+    "t": "texte",
+    "p": [
+     "Nous l’appellerons « Fashion Luis », en hommage à l’icône de la marque Pyrenex dans les années 1970, le pyrénéiste Louis Audoubert, et à la ligne très « chic », tout en étant très technique, des vêtements que nous avons testés."
+    ]
+   },
+   {
+    "t": "titre",
+    "x": "La calotte"
+   },
+   {
+    "t": "texte",
+    "p": [
+     "Il y eut encore quelques jours au camp, avec l’objectif de faire l’ascension du volcan Marmolejo. La glace bleue et dure qui constitue son immense calotte aura raison des crampons à ficelle de Bruno et Lara, qui ne voudront tenter le diable. Les pointes pénètrent déjà à peine dans cette glace, et s’il se passait le moindre incident matériel, à cette altitude et dans ce lieu reculé, la situation pourrait devenir problématique."
+    ]
+   },
+   {
+    "t": "large",
+    "photo": {
+     "src": "/photos/chili-2019/chili-2019-calotte-glaciaire-du-marmolejo-g.webp",
+     "petit": {
+      "src": "/photos/chili-2019/chili-2019-calotte-glaciaire-du-marmolejo-p.webp",
+      "width": 800
+     },
+     "w": 2048,
+     "h": 1366,
+     "alt": "Deux alpinistes sur la glace bleue et dure de la calotte du Marmolejo, sommets des Andes à l’horizon",
+     "legende": "8 août, sur la calotte du Marmolejo."
+    }
+   },
+   {
+    "t": "texte",
+    "p": [
+     "Reste la redescente épique du camp en pulka et le festoiement de cette semaine de camp reculé.",
+     "Nous repartons bien trop vite de ce pays attachant, deux mois avant qu’il ne s’embrase et que la population ne descende dans la rue pour dénoncer les inégalités et l’augmentation du prix des services publics (notamment transports en commun), héritage du régime de Pinochet et de la plongée du pays dans un libéralisme agressif, laissant de côté les moins favorisés. Des manifestations réprimées, parfois avec violence, telles que le traduisent les photos que nous envoie Diego Saez, notre chauffeur, photographe et aujourd’hui guide UIAGM."
+    ]
+   }
+  ],
+  "galerie": [
+   {
+    "src": "/photos/chili-2019/chili-2019-grimpeur-sur-une-colonne-de-glace-sombre-g.webp",
+    "petit": {
+     "src": "/photos/chili-2019/chili-2019-grimpeur-sur-une-colonne-de-glace-sombre-p.webp",
+     "width": 534
+    },
+    "w": 1366,
+    "h": 2048,
+    "alt": "Grimpeur en rouge sur une colonne de glace sombre, ciel bleu, Fashion Luis",
+    "legende": ""
+   },
+   {
+    "src": "/photos/chili-2019/chili-2019-fractures-dans-la-glace-bleue-g.webp",
+    "petit": {
+     "src": "/photos/chili-2019/chili-2019-fractures-dans-la-glace-bleue-p.webp",
+     "width": 800
+    },
+    "w": 2048,
+    "h": 1366,
+    "alt": "Fractures blanches dans la glace bleue de la calotte du Marmolejo",
+    "legende": ""
+   },
+   {
+    "src": "/photos/chili-2019/chili-2019-retour-sous-la-paroi-ocre-g.webp",
+    "petit": {
+     "src": "/photos/chili-2019/chili-2019-retour-sous-la-paroi-ocre-p.webp",
+     "width": 800
+    },
+    "w": 2048,
+    "h": 1366,
+    "alt": "Deux alpinistes descendent en travers d’une pente de neige, sous une paroi ocre",
+    "legende": ""
+   },
+   {
+    "src": "/photos/chili-2019/chili-2019-premier-soleil-sur-les-cretes-des-andes-g.webp",
+    "petit": {
+     "src": "/photos/chili-2019/chili-2019-premier-soleil-sur-les-cretes-des-andes-p.webp",
+     "width": 800
+    },
+    "w": 1800,
+    "h": 1140,
+    "alt": "Le premier soleil éclaire les crêtes enneigées des Andes",
+    "legende": ""
+   },
+   {
+    "src": "/photos/chili-2019/chili-2019-croupe-de-roche-rouge-en-altitude-g.webp",
+    "petit": {
+     "src": "/photos/chili-2019/chili-2019-croupe-de-roche-rouge-en-altitude-p.webp",
+     "width": 800
+    },
+    "w": 1800,
+    "h": 1140,
+    "alt": "Alpiniste sur une croupe de roche volcanique rouge, les Andes enneigées à perte de vue",
+    "legende": ""
+   },
+   {
+    "src": "/photos/chili-2019/chili-2019-installation-du-camp-g.webp",
+    "petit": {
+     "src": "/photos/chili-2019/chili-2019-installation-du-camp-p.webp",
+     "width": 800
+    },
+    "w": 2048,
+    "h": 1366,
+    "alt": "Alpiniste qui gonfle son matelas près d’une tente bleue, au camp de base",
+    "legende": ""
+   },
+   {
+    "src": "/photos/chili-2019/chili-2019-skieurs-et-pulka-dans-la-vallee-g.webp",
+    "petit": {
+     "src": "/photos/chili-2019/chili-2019-skieurs-et-pulka-dans-la-vallee-p.webp",
+     "width": 800
+    },
+    "w": 1800,
+    "h": 1140,
+    "alt": "Deux skieurs tirent une pulka rouge dans une vallée enneigée",
+    "legende": ""
+   },
+   {
+    "src": "/photos/chili-2019/chili-2019-deux-skieurs-au-soleil-g.webp",
+    "petit": {
+     "src": "/photos/chili-2019/chili-2019-deux-skieurs-au-soleil-p.webp",
+     "width": 800
+    },
+    "w": 1800,
+    "h": 1140,
+    "alt": "Deux skieurs chargés remontent une vallée enneigée, à contre-jour",
+    "legende": ""
+   },
+   {
+    "src": "/photos/chili-2019/chili-2019-traversee-a-ski-sac-charge-g.webp",
+    "petit": {
+     "src": "/photos/chili-2019/chili-2019-traversee-a-ski-sac-charge-p.webp",
+     "width": 800
+    },
+    "w": 1800,
+    "h": 1140,
+    "alt": "Skieur au gros sac bleu en traversée sur une pente lisse",
+    "legende": ""
+   },
+   {
+    "src": "/photos/chili-2019/chili-2019-tente-orange-a-contre-jour-g.webp",
+    "petit": {
+     "src": "/photos/chili-2019/chili-2019-tente-orange-a-contre-jour-p.webp",
+     "width": 800
+    },
+    "w": 1800,
+    "h": 1140,
+    "alt": "Tente orange au soleil, au milieu des pierres et de la neige",
+    "legende": ""
+   },
+   {
+    "src": "/photos/chili-2019/chili-2019-paroi-volcanique-du-marmolejo-g.webp",
+    "petit": {
+     "src": "/photos/chili-2019/chili-2019-paroi-volcanique-du-marmolejo-p.webp",
+     "width": 800
+    },
+    "w": 1800,
+    "h": 1140,
+    "alt": "Paroi volcanique striée de couloirs de neige, vue du camp",
+    "legende": ""
+   },
+   {
+    "src": "/photos/chili-2019/chili-2019-aube-dans-la-cordillere-g.webp",
+    "petit": {
+     "src": "/photos/chili-2019/chili-2019-aube-dans-la-cordillere-p.webp",
+     "width": 800
+    },
+    "w": 1800,
+    "h": 1140,
+    "alt": "Lueur rose sur les sommets, le vallon encore dans l’ombre",
+    "legende": ""
+   },
+   {
+    "src": "/photos/chili-2019/chili-2019-cordee-au-pied-de-la-paroi-g.webp",
+    "petit": {
+     "src": "/photos/chili-2019/chili-2019-cordee-au-pied-de-la-paroi-p.webp",
+     "width": 800
+    },
+    "w": 2048,
+    "h": 1366,
+    "alt": "Deux alpinistes dans la neige au pied d’une paroi colorée et d’une cascade de glace",
+    "legende": ""
+   },
+   {
+    "src": "/photos/chili-2019/chili-2019-alpiniste-dans-la-pente-de-neige-g.webp",
+    "petit": {
+     "src": "/photos/chili-2019/chili-2019-alpiniste-dans-la-pente-de-neige-p.webp",
+     "width": 800
+    },
+    "w": 1800,
+    "h": 1140,
+    "alt": "Alpiniste encordé dans une longue pente de neige, sous des falaises brunes",
+    "legende": ""
+   },
+   {
+    "src": "/photos/chili-2019/chili-2019-coulee-de-glace-dans-le-rocher-brun-g.webp",
+    "petit": {
+     "src": "/photos/chili-2019/chili-2019-coulee-de-glace-dans-le-rocher-brun-p.webp",
+     "width": 562
+    },
+    "w": 1201,
+    "h": 1710,
+    "alt": "Coulée de glace verticale dans une haute paroi de rocher brun",
+    "legende": ""
+   },
+   {
+    "src": "/photos/chili-2019/chili-2019-glace-et-rocher-du-marmolejo-g.webp",
+    "petit": {
+     "src": "/photos/chili-2019/chili-2019-glace-et-rocher-du-marmolejo-p.webp",
+     "width": 561
+    },
+    "w": 1200,
+    "h": 1710,
+    "alt": "Cascade de glace mince dans une paroi volcanique",
+    "legende": ""
+   },
+   {
+    "src": "/photos/chili-2019/chili-2019-andes-centrales-depuis-la-paroi-g.webp",
+    "petit": {
+     "src": "/photos/chili-2019/chili-2019-andes-centrales-depuis-la-paroi-p.webp",
+     "width": 800
+    },
+    "w": 1800,
+    "h": 1140,
+    "alt": "Les Andes centrales enneigées, vues depuis la paroi",
+    "legende": ""
+   },
+   {
+    "src": "/photos/chili-2019/chili-2019-crete-et-ombres-dans-la-vallee-g.webp",
+    "petit": {
+     "src": "/photos/chili-2019/chili-2019-crete-et-ombres-dans-la-vallee-p.webp",
+     "width": 800
+    },
+    "w": 1800,
+    "h": 1140,
+    "alt": "Crête enneigée et grandes ombres dans la vallée",
+    "legende": ""
+   },
+   {
+    "src": "/photos/chili-2019/chili-2019-dernier-soleil-sur-la-paroi-g.webp",
+    "petit": {
+     "src": "/photos/chili-2019/chili-2019-dernier-soleil-sur-la-paroi-p.webp",
+     "width": 800
+    },
+    "w": 1800,
+    "h": 1140,
+    "alt": "Dernier soleil sur le haut de la paroi, au-dessus du camp",
+    "legende": ""
+   },
+   {
+    "src": "/photos/chili-2019/chili-2019-tente-bleue-sous-les-etoiles-g.webp",
+    "petit": {
+     "src": "/photos/chili-2019/chili-2019-tente-bleue-sous-les-etoiles-p.webp",
+     "width": 800
+    },
+    "w": 1800,
+    "h": 1140,
+    "alt": "Tente bleue éclairée de l’intérieur, sous les étoiles",
+    "legende": ""
+   },
+   {
+    "src": "/photos/chili-2019/chili-2019-strates-de-poussiere-dans-la-glace-g.webp",
+    "petit": {
+     "src": "/photos/chili-2019/chili-2019-strates-de-poussiere-dans-la-glace-p.webp",
+     "width": 800
+    },
+    "w": 1800,
+    "h": 1140,
+    "alt": "Strates sombres de poussière volcanique prises dans la glace",
+    "legende": ""
+   },
+   {
+    "src": "/photos/chili-2019/chili-2019-haut-de-la-cascade-grise-g.webp",
+    "petit": {
+     "src": "/photos/chili-2019/chili-2019-haut-de-la-cascade-grise-p.webp",
+     "width": 800
+    },
+    "w": 1800,
+    "h": 1140,
+    "alt": "Grimpeur en haut d’une grande cascade grise, au bord du rocher",
+    "legende": ""
+   },
+   {
+    "src": "/photos/chili-2019/chili-2019-gant-et-corde-dans-la-glace-sculptee-g.webp",
+    "petit": {
+     "src": "/photos/chili-2019/chili-2019-gant-et-corde-dans-la-glace-sculptee-p.webp",
+     "width": 800
+    },
+    "w": 1800,
+    "h": 1140,
+    "alt": "Main gantée au premier plan, un grimpeur plus bas dans la glace sculptée",
+    "legende": ""
+   },
+   {
+    "src": "/photos/chili-2019/chili-2019-grimpeur-en-bleu-glace-raide-g.webp",
+    "petit": {
+     "src": "/photos/chili-2019/chili-2019-grimpeur-en-bleu-glace-raide-p.webp",
+     "width": 800
+    },
+    "w": 1800,
+    "h": 1140,
+    "alt": "Grimpeur en bleu, piolets plantés dans une glace raide et irrégulière",
+    "legende": ""
+   },
+   {
+    "src": "/photos/chili-2019/chili-2019-retour-dans-l-ombre-g.webp",
+    "petit": {
+     "src": "/photos/chili-2019/chili-2019-retour-dans-l-ombre-p.webp",
+     "width": 800
+    },
+    "w": 1800,
+    "h": 1140,
+    "alt": "Alpiniste encordé dans la neige, à l’ombre, derniers rayons sur les crêtes",
+    "legende": ""
+   },
+   {
+    "src": "/photos/chili-2019/chili-2019-repos-au-camp-g.webp",
+    "petit": {
+     "src": "/photos/chili-2019/chili-2019-repos-au-camp-p.webp",
+     "width": 800
+    },
+    "w": 1800,
+    "h": 1140,
+    "alt": "Deux alpinistes en doudoune assis dans la neige, au camp",
+    "legende": ""
+   },
+   {
+    "src": "/photos/chili-2019/chili-2019-corvee-de-glace-au-camp-g.webp",
+    "petit": {
+     "src": "/photos/chili-2019/chili-2019-corvee-de-glace-au-camp-p.webp",
+     "width": 800
+    },
+    "w": 1800,
+    "h": 1140,
+    "alt": "Alpiniste en bleu et rouge penché sur la glace, près de la tente orange",
+    "legende": ""
+   },
+   {
+    "src": "/photos/chili-2019/chili-2019-falaises-volcaniques-du-camp-g.webp",
+    "petit": {
+     "src": "/photos/chili-2019/chili-2019-falaises-volcaniques-du-camp-p.webp",
+     "width": 800
+    },
+    "w": 1800,
+    "h": 1140,
+    "alt": "Grandes falaises volcaniques stratifiées au-dessus des couloirs de neige",
+    "legende": ""
+   },
+   {
+    "src": "/photos/chili-2019/chili-2019-neige-sculptee-par-le-vent-g.webp",
+    "petit": {
+     "src": "/photos/chili-2019/chili-2019-neige-sculptee-par-le-vent-p.webp",
+     "width": 800
+    },
+    "w": 1800,
+    "h": 1140,
+    "alt": "Neige sculptée par le vent au fond du vallon",
+    "legende": ""
+   },
+   {
+    "src": "/photos/chili-2019/chili-2019-soleil-rasant-sur-les-montagnes-g.webp",
+    "petit": {
+     "src": "/photos/chili-2019/chili-2019-soleil-rasant-sur-les-montagnes-p.webp",
+     "width": 800
+    },
+    "w": 1800,
+    "h": 1140,
+    "alt": "Soleil rasant derrière une ligne de sommets enneigés",
+    "legende": ""
+   },
+   {
+    "src": "/photos/chili-2019/chili-2019-nuages-en-vagues-sur-la-vallee-g.webp",
+    "petit": {
+     "src": "/photos/chili-2019/chili-2019-nuages-en-vagues-sur-la-vallee-p.webp",
+     "width": 800
+    },
+    "w": 1800,
+    "h": 1140,
+    "alt": "Nuages en vagues au-dessus de la paroi et du vallon",
+    "legende": ""
+   },
+   {
+    "src": "/photos/chili-2019/chili-2019-deux-tentes-dans-la-nuit-g.webp",
+    "petit": {
+     "src": "/photos/chili-2019/chili-2019-deux-tentes-dans-la-nuit-p.webp",
+     "width": 800
+    },
+    "w": 1800,
+    "h": 1140,
+    "alt": "Deux tentes éclairées, orange et bleue, dans la nuit noire",
+    "legende": ""
+   },
+   {
+    "src": "/photos/chili-2019/chili-2019-cafe-dans-la-tente-g.webp",
+    "petit": {
+     "src": "/photos/chili-2019/chili-2019-cafe-dans-la-tente-p.webp",
+     "width": 800
+    },
+    "w": 2048,
+    "h": 1366,
+    "alt": "Yann Borgnet, une tasse à la main, regarde la vallée par l’ouverture de la tente",
+    "legende": ""
+   },
+   {
+    "src": "/photos/chili-2019/chili-2019-bonnet-rouge-a-l-entree-de-la-tente-g.webp",
+    "petit": {
+     "src": "/photos/chili-2019/chili-2019-bonnet-rouge-a-l-entree-de-la-tente-p.webp",
+     "width": 800
+    },
+    "w": 1800,
+    "h": 1140,
+    "alt": "Alpiniste au bonnet rouge à l’entrée de la tente, montagnes enneigées dehors",
+    "legende": ""
+   },
+   {
+    "src": "/photos/chili-2019/chili-2019-ciel-du-soir-sur-les-andes-g.webp",
+    "petit": {
+     "src": "/photos/chili-2019/chili-2019-ciel-du-soir-sur-les-andes-p.webp",
+     "width": 800
+    },
+    "w": 1800,
+    "h": 1140,
+    "alt": "Nuages roses et ciel orangé au-dessus des Andes, le soir",
+    "legende": ""
+   },
+   {
+    "src": "/photos/chili-2019/chili-2019-depart-a-la-frontale-g.webp",
+    "petit": {
+     "src": "/photos/chili-2019/chili-2019-depart-a-la-frontale-p.webp",
+     "width": 800
+    },
+    "w": 1800,
+    "h": 1140,
+    "alt": "Alpiniste à la frontale sur une pente de neige, avant le jour",
+    "legende": ""
+   },
+   {
+    "src": "/photos/chili-2019/chili-2019-sommets-dores-au-lever-du-jour-g.webp",
+    "petit": {
+     "src": "/photos/chili-2019/chili-2019-sommets-dores-au-lever-du-jour-p.webp",
+     "width": 800
+    },
+    "w": 1800,
+    "h": 1140,
+    "alt": "Sommets dorés au lever du jour, versants encore bleus",
+    "legende": ""
+   },
+   {
+    "src": "/photos/chili-2019/chili-2019-glaciers-et-sommets-des-andes-g.webp",
+    "petit": {
+     "src": "/photos/chili-2019/chili-2019-glaciers-et-sommets-des-andes-p.webp",
+     "width": 800
+    },
+    "w": 1800,
+    "h": 1140,
+    "alt": "Glacier et grands sommets enneigés, vus d’une croupe volcanique",
+    "legende": ""
+   },
+   {
+    "src": "/photos/chili-2019/chili-2019-cailloux-volcaniques-et-calotte-blanche-g.webp",
+    "petit": {
+     "src": "/photos/chili-2019/chili-2019-cailloux-volcaniques-et-calotte-blanche-p.webp",
+     "width": 800
+    },
+    "w": 1800,
+    "h": 1140,
+    "alt": "Alpiniste dans les cailloux volcaniques, une calotte blanche derrière lui",
+    "legende": ""
+   },
+   {
+    "src": "/photos/chili-2019/chili-2019-pentes-d-herbe-et-de-neige-au-retour-g.webp",
+    "petit": {
+     "src": "/photos/chili-2019/chili-2019-pentes-d-herbe-et-de-neige-au-retour-p.webp",
+     "width": 800
+    },
+    "w": 1800,
+    "h": 1140,
+    "alt": "Bandes de neige et herbe jaune sur une pente, au retour",
+    "legende": ""
+   },
+   {
+    "src": "/photos/chili-2019/chili-2019-grillades-au-coin-du-feu-g.webp",
+    "petit": {
+     "src": "/photos/chili-2019/chili-2019-grillades-au-coin-du-feu-p.webp",
+     "width": 800
+    },
+    "w": 1800,
+    "h": 1140,
+    "alt": "Grillades sur les braises, une main éclairée par le feu, au retour",
+    "legende": ""
+   }
+  ],
+  "credit": "Texte et photos de Yann Borgnet. Expédition soutenue par Pyrenex, du 26 juillet au 12 août 2019.",
+  "citation": "Ces instants ne se content pas, au risque d’en trahir le vécu véritable.",
+  "suite": {
+   "href": "voies-ouvertes/ultimo-valzer/",
+   "nom": "Ultimo Valzer",
+   "sous": "L’ouverture suivante, au Crozzon di Brenta"
+  }
  }
 }
