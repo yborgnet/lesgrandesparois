@@ -25,13 +25,13 @@ const parois = [
   { nom: 'Pizzo d’Eghen', voie: 'Cassin-Comi, 1932' },
   { nom: 'Walker', voie: 'Grandes Jorasses', detail: 'trop de neige' },
 ];
-const dansLeTexte = new Set(['f103', 'f104', 'f12', 'f121', 'f16', 'f19', 'f28', 'f30', 'f32', 'f33', 'f34', 'f37', 'f41', 'f45', 'f48', 'f49', 'f51', 'f54', 'f58', 'f6', 'f61', 'f62', 'f63', 'f65', 'f66', 'f67', 'f68', 'f73', 'f77', 'f83', 'f84', 'f87', 'f94', 'o15', 'o17', 'o18', 'o9']);
+const dansLeTexte = new Set(['f103', 'f104', 'f12', 'f121', 'f16', 'f28', 'f30', 'f32', 'f33', 'f34', 'f37', 'f41', 'f45', 'f48', 'f49', 'f51', 'f54', 'f58', 'f6', 'f61', 'f62', 'f63', 'f65', 'f66', 'f67', 'f68', 'f73', 'f77', 'f82', 'f83', 'f84', 'f87', 'f94', 'o12', 'o15', 'o17', 'o18', 'o9']);
 const reste = Object.keys(fichiers).filter((k) => !dansLeTexte.has(k));
 const large = '(min-width:1300px) 1200px, 100vw', demi = '(min-width:900px) 55vw, 100vw';
 ---
-<Page titre="X-Cassin 2015 – Traversée des Alpes à vélo et en grimpe | Yann Borgnet" description="En 2015, Yann Borgnet et Anaïs Aquioupou rallient cinq grandes voies de Riccardo Cassin à vélo, des Dolomites au Piz Badile et au Pizzo d’Eghen." image={ph('f6').src}>
+<Page titre="X-Cassin 2015 – Traversée des Alpes à vélo et en grimpe | Yann Borgnet" description="En 2015, Yann Borgnet et Anaïs Aquioupou rallient cinq grandes voies de Riccardo Cassin à vélo, des Dolomites au Piz Badile et au Pizzo d’Eghen." image={ph('o9').src}>
   <div class="hero nuit xs-hero xc-hero">
-    <Photo {...ph('f6')} zoom={false} class="hero-photo" />
+    <Photo {...ph('o9')} zoom={false} class="hero-photo" />
     <EnTete actif="traversees" />
     <div class="hero-texte">
       <p class="sur">RÉCIT, ÉTÉ 2015</p>
@@ -50,7 +50,7 @@ const large = '(min-width:1300px) 1200px, 100vw', demi = '(min-width:900px) 55vw
 
     <h2>{titres.cime}</h2>
     <div class="xs-duo"><div>{s.cime.slice(0, 2).map((x) => <p>{x}</p>)}</div><figure><Photo {...ph('f16')} sizes={demi} /><figcaption>{ph('f16').legende}</figcaption></figure></div>
-    <div class="xs-paire">{['f28', 'f19', 'f12'].map((k) => <figure style={`--r:${ph(k).w / ph(k).h}`}><Photo {...ph(k)} sizes={demi} /><figcaption>{ph(k).legende}</figcaption></figure>)}</div>
+    <div class="xs-paire">{['f28', 'f6', 'f12'].map((k) => <figure style={`--r:${ph(k).w / ph(k).h}`}><Photo {...ph(k)} sizes={demi} /><figcaption>{ph(k).legende}</figcaption></figure>)}</div>
     <div class="xs-texte">{s.cime.slice(2, 4).map((x) => <p>{x}</p>)}</div>
     <div class="xs-duo inverse"><div>{s.cime.slice(4, 5).map((x) => <p>{x}</p>)}</div><figure><Photo {...ph('f33')} sizes={demi} /><figcaption>{ph('f33').legende}</figcaption></figure></div>
 
@@ -78,7 +78,7 @@ const large = '(min-width:1300px) 1200px, 100vw', demi = '(min-width:900px) 55vw
     <h2>{titres.badile}</h2>
     <div class="xs-duo"><div>{s.badile.slice(0, 2).map((x) => <p>{x}</p>)}</div><figure><Photo {...ph('f77')} sizes={demi} /><figcaption>{ph('f77').legende}</figcaption></figure></div>
     <div class="xs-paire">{['f94', 'f84', 'f87'].map((k) => <figure style={`--r:${ph(k).w / ph(k).h}`}><Photo {...ph(k)} sizes={demi} /><figcaption>{ph(k).legende}</figcaption></figure>)}</div>
-    <figure class="xs-large"><Photo {...ph('o9')} sizes={large} /><figcaption>{ph('o9').legende}</figcaption></figure>
+    <div class="xs-paire">{['o12', 'f82'].map((k) => <figure style={`--r:${ph(k).w / ph(k).h}`}><Photo {...ph(k)} sizes={demi} /><figcaption>{ph(k).legende}</figcaption></figure>)}</div>
     <div class="xs-duo inverse"><div>{s.badile.slice(2, 4).map((x) => <p>{x}</p>)}</div><figure><Photo {...ph('f83')} sizes={demi} /><figcaption>{ph('f83').legende}</figcaption></figure></div>
     <div class="xs-paire">{['o17', 'o15'].map((k) => <figure style={`--r:${ph(k).w / ph(k).h}`}><Photo {...ph(k)} sizes={demi} /><figcaption>{ph(k).legende}</figcaption></figure>)}</div>
 

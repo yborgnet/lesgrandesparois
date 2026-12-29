@@ -46,7 +46,7 @@
 .xs-nom{display:block;font:600 16px/1.3 Manrope,sans-serif}
 .xs-parois.mobile-seul{gap:12px}.xs-parois.mobile-seul ul{margin-top:0}
 @media (min-width:900px){.xa-hero .hero-photo{object-position:100% 30%}}
-@media (min-width:900px){.xc-hero .hero-photo{object-position:50% 45%}}
+@media (min-width:900px){.xc-hero .hero-photo{object-position:50% 85%}}
 .xs-paire{align-items:start}
 /* Récits montés par composants/Recit.astro */
 .xr-fiche{font-size:16px;color:var(--gris,#6b675f);margin:0}
@@ -63,4 +63,5 @@
 .xs-parois.xr-liste>li,.xs-parois.xr-liste>li:first-child,.xs-parois.xr-liste>li:last-child{display:block;padding:0;text-align:left}
 .xr-liste small{display:block;margin:4px 0 0!important}
 }
-.xs-hero.xr-alpine-line .hero-photo{object-position:50% 0}
+.xs-hero.xr-alpine-line .hero-photo{object-position:65% 55%}
+@media (max-width:899px){.xs-hero.xc-hero .hero-photo{object-position:92% 60%}}

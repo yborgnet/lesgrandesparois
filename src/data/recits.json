@@ -1037,26 +1037,32 @@
   "lien_film": "https://www.youtube.com/watch?v=7zlFZ4m5aac",
   "texte_film": "Voir la bande-annonce du film"
  },
- "alpine-line-corse-2015": {
+ "alpine-line-2015": {
   "traversee": "alpine-line",
-  "sur": "RÉCIT, FÉVRIER 2015",
+  "sur": "RÉCIT, 2015",
   "nom": "Alpine Line",
-  "sous": "Les premiers jours, en Corse",
-  "cles": "De la Paglia Orba au Monte Cinto, à vélo et à ski, avec Yoann Joly",
-  "titre": "Alpine Line 2015, les premiers jours en Corse | Yann Borgnet",
-  "description": "Février 2015. Yann Borgnet et Yoann Joly commencent Alpine Line en Corse, de la Paglia Orba au Monte Cinto, à vélo et à ski, avant la traversée à la voile.",
+  "sous": "Carnets de route",
+  "cles": "Les premiers jours en Corse, puis deux journées dans les Alpes, avec Yoann Joly",
+  "titre": "Alpine Line 2015, carnets de route de la Corse aux Alpes | Yann Borgnet",
+  "description": "En 2015, Yann Borgnet et Yoann Joly traversent les Alpes sans moteur. Carnets de route, de la Paglia Orba et du Monte Cinto au val d’Aoste et au Tessin.",
   "hero": {
-   "src": "/photos/alpine-line-2015/alpine-line-2015-alpine-line-sommet-du-monte-cinto-p1020164-g.webp",
+   "src": "/photos/alpine-line-2015/alpine-line-2015-flancs-du-monte-cinto-g.webp",
    "petit": {
-    "src": "/photos/alpine-line-2015/alpine-line-2015-alpine-line-sommet-du-monte-cinto-p1020164-p.webp",
+    "src": "/photos/alpine-line-2015/alpine-line-2015-flancs-du-monte-cinto-p.webp",
     "width": 800
    },
-   "w": 1023,
-   "h": 768,
-   "alt": "Deux alpinistes avec un drapeau bleu sur le sommet enneigé, ciel bleu.",
+   "w": 2048,
+   "h": 1538,
+   "alt": "Un skieur minuscule sous les arêtes givrées du Monte Cinto, face au soleil.",
    "legende": ""
   },
   "blocs": [
+   {
+    "t": "texte",
+    "p": [
+     "L’immensité ne s’est jamais autant révélée que lorsque la montagne plonge dans la mer. Et elle traduit bien l’ambition de ce voyage au long cours… Pas facile de s’imaginer de quoi vont être remplis les 5 prochains mois à travers les Alpes au 5e jour du périple. Sans aucun doute une aventure hors du commun et sans cesse renouvelée !"
+    ]
+   },
    {
     "t": "titre",
     "x": "Immersion insulaire"
@@ -1084,28 +1090,41 @@
     "x": "Paglia Orba, premier sommet !"
    },
    {
-    "t": "duo",
+    "t": "texte",
     "p": [
      "Premier jour du grand voyage. À partir de maintenant, nous n’utiliserons plus d’engins motorisés ! Nous partons donc à vélo dans la fraîcheur du matin pour rallier le petit village de Calasima, à une dizaine de kilomètres de Casamaccioli (prononcez « Casamacciol »). De là, nous posons les vélos et nous attaquons la longue approche de la face Est de la Paglia Orba. Ce n’est pas tant la longueur qui nous ralentit, mais la neige que nous brassons !",
      "Nous voulons grimper la voie Finch, une des premières voies rocheuses de l’île, dont la première ascension en 1909 a été conduite par un prétendant à l’Everest, qui y fera une belle tentative. C’est donc une ascension symbolique pour nous qui attaquons notre « Everest Alpin » ! En plus de cela, il n’y a pas plus logique que cette voie, qui traverse astucieusement la face de part en part pour y emprunter un cheminement esthétique ! Finch et ses compagnons ont d’ailleurs repéré la ligne grâce à la neige restée posée en début de saison. Un simple coup d’œil sur le tracé général nous suffira à grimper cette ligne, guidés par l’instinct.",
      "La difficulté est modérée, mais cette paroi nous réserve de beaux passages d’escalade ! Et dire qu’à l’époque ils avaient à peine une corde de chanvre… Le temps se gâte, et nous ne verrons malheureusement pas grand-chose du sommet ! Nous avons la chance de trouver directement le bon passage à la descente, et de rejoindre le refuge à la tombée de la nuit. Là, Pascal, Jeff, Philippe et Anne nous ont monté skis et chaussures, ce qui nous permet de gagner beaucoup de temps à la descente !"
-    ],
+    ]
+   },
+   {
+    "t": "large",
     "photo": {
-     "src": "/photos/alpine-line-2015/alpine-line-2015-approche-hivernale-de-la-paglia-orba-p1020124-1424767630214-jpg-g.webp",
+     "src": "/photos/alpine-line-2015/alpine-line-2015-yoann-voie-finch-paglia-orba-g.webp",
      "petit": {
-      "src": "/photos/alpine-line-2015/alpine-line-2015-approche-hivernale-de-la-paglia-orba-p1020124-1424767630214-jpg-p.webp",
-      "width": 600
+      "src": "/photos/alpine-line-2015/alpine-line-2015-yoann-voie-finch-paglia-orba-p.webp",
+      "width": 800
      },
-     "w": 600,
-     "h": 451,
-     "alt": "Grimpeur en jaune sur la roche dans le brouillard",
-     "legende": "La longue mais magnifique approche de la Paglia !"
-    },
-    "inverse": true
+     "w": 2048,
+     "h": 1538,
+     "alt": "Yoann grimpe dans la voie Finch, au-dessus des vallées enneigées de Corse.",
+     "legende": "Yoann dans la voie Finch à la Paglia Orba."
+    }
    },
    {
     "t": "paire",
     "photos": [
+     {
+      "src": "/photos/alpine-line-2015/alpine-line-2015-sommet-paglia-orba-g.webp",
+      "petit": {
+       "src": "/photos/alpine-line-2015/alpine-line-2015-sommet-paglia-orba-p.webp",
+       "width": 800
+      },
+      "w": 2048,
+      "h": 1538,
+      "alt": "Yann et Yoann derrière le drapeau corse, à côté de la croix du sommet.",
+      "legende": "Au sommet de la Paglia Orba, premier sommet de la traversée, et « plus belle montagne corse »."
+     },
      {
       "src": "/photos/alpine-line-2015/alpine-line-2015-approche-hivernale-de-la-paglia-orba-p1020109-1424767626937-jpg-g.webp",
       "petit": {
@@ -1115,17 +1134,6 @@
       "w": 600,
       "h": 451,
       "alt": "Pente neigeuse sous la paroi rocheuse de la Paglia Orba",
-      "legende": "La longue mais magnifique approche de la Paglia !"
-     },
-     {
-      "src": "/photos/alpine-line-2015/alpine-line-2015-approche-enneigee-de-la-paglia-orba-p1000156-1424767630444-jpg-g.webp",
-      "petit": {
-       "src": "/photos/alpine-line-2015/alpine-line-2015-approche-enneigee-de-la-paglia-orba-p1000156-1424767630444-jpg-p.webp",
-       "width": 600
-      },
-      "w": 600,
-      "h": 451,
-      "alt": "Grimpeur sur une fissure du calcaire bordée de neige",
       "legende": "La longue mais magnifique approche de la Paglia !"
      }
     ]
@@ -1187,17 +1195,17 @@
      "Ces ambiances de montagne déchaînées sont toujours particulières, et restent gravées longtemps ! À l’approche du refuge, le vent se lève, et des rafales vont jusqu’à nous déséquilibrer ! Nous atteignons notre abri à la tombée de la nuit ! Reste à s’accommoder avec le bois humide, mais l’acharnement de Pascal et Yo finira par payer, et nous passerons la soirée autour d’un bon feu ! La plâtrée de pâtes aux trompettes de mort est un vrai réconfort !"
     ],
     "photo": {
-     "src": "/photos/alpine-line-2015/alpine-line-2015-montee-au-refuge-tighiettu-img-2211-1424767627357-jpg-g.webp",
+     "src": "/photos/alpine-line-2015/alpine-line-2015-vers-le-refuge-tighjettu-g.webp",
      "petit": {
-      "src": "/photos/alpine-line-2015/alpine-line-2015-montee-au-refuge-tighiettu-img-2211-1424767627357-jpg-p.webp",
-      "width": 600
+      "src": "/photos/alpine-line-2015/alpine-line-2015-vers-le-refuge-tighjettu-p.webp",
+      "width": 800
      },
-     "w": 600,
-     "h": 450,
-     "alt": "Vallon enneigé en direction du refuge Tighiettu sous les nuages",
-     "legende": "Montée au refuge Tighiettu."
+     "w": 2048,
+     "h": 1536,
+     "alt": "Yoann et Yann à skis, capuches relevées, sous la neige qui tombe.",
+     "legende": "En route vers le refuge Tighjettu, sous un temps de chien !"
     },
-    "inverse": true
+    "inverse": false
    },
    {
     "t": "titre",
@@ -1210,15 +1218,15 @@
      "Arrivés à Corte, sur les conseils de notre ami guide Cédric Specia nous décidons de repartir en direction de la station d’Asco, afin de rallier le voilier à Calvi par les montagnes. Et 4 h de montée plus tard, nous voilà accueillis à la frontale par Anne et Pascal pour un bon repas de produits locaux !"
     ],
     "photo": {
-     "src": "/photos/alpine-line-2015/alpine-line-2015-celle-la-elle-n-est-plus-motorisee-p1020155-1424767628698-jpg-g.webp",
+     "src": "/photos/alpine-line-2015/alpine-line-2015-depart-pour-corte-g.webp",
      "petit": {
-      "src": "/photos/alpine-line-2015/alpine-line-2015-celle-la-elle-n-est-plus-motorisee-p1020155-1424767628698-jpg-p.webp",
-      "width": 600
+      "src": "/photos/alpine-line-2015/alpine-line-2015-depart-pour-corte-p.webp",
+      "width": 800
      },
-     "w": 600,
-     "h": 451,
-     "alt": "Skieur aux côtés d’un véhicule ancien enfoui sous la neige en forêt",
-     "legende": "Celle-là, elle n’est plus motorisée !"
+     "w": 2048,
+     "h": 1536,
+     "alt": "Yoann et Yann avec un vélo, sur un chemin caillouteux, des vaches derrière eux.",
+     "legende": "Départ pour Corte, après le but du Cinto au refuge Tighjettu !"
     },
     "inverse": false
    },
@@ -1233,17 +1241,17 @@
      "4 h plus tard, Pascal et nous deux sommes au sommet, avec la mer en toile de fond. Heureux, nous entamons l’arête qui nous mène vers une descente express, en poudreuse puis par un étroit canyon. Mais la journée est loin d’être terminée, et il nous faut encore remonter au sommet de la Muvrella par sa longue arête, avant de pouvoir basculer vers la mer. Comme d’habitude, nous arrivons de nuit, après une journée intense. Christian, le capitaine du Tirosa, le voilier, nous attend pour l’apéro !"
     ],
     "photo": {
-     "src": "/photos/alpine-line-2015/alpine-line-2015-sommet-du-monte-cinto-18-fevrier-2015-p1020170-1424767630004-jpg-g.webp",
+     "src": "/photos/alpine-line-2015/alpine-line-2015-alpine-line-sommet-du-monte-cinto-p1020164-g.webp",
      "petit": {
-      "src": "/photos/alpine-line-2015/alpine-line-2015-sommet-du-monte-cinto-18-fevrier-2015-p1020170-1424767630004-jpg-p.webp",
-      "width": 451
+      "src": "/photos/alpine-line-2015/alpine-line-2015-alpine-line-sommet-du-monte-cinto-p1020164-p.webp",
+      "width": 800
      },
-     "w": 451,
-     "h": 600,
-     "alt": "Les deux alpinistes au sommet enneigé avec un drapeau",
+     "w": 1023,
+     "h": 768,
+     "alt": "Deux alpinistes avec un drapeau bleu sur le sommet enneigé, ciel bleu.",
      "legende": "Sur le toit de la Corse !"
     },
-    "inverse": true
+    "inverse": false
    },
    {
     "t": "paire",
@@ -1269,22 +1277,6 @@
       "h": 451,
       "alt": "Deux skieurs au fond d’un vallon blanc bordé de parois",
       "legende": "Une journée de rêve."
-     }
-    ]
-   },
-   {
-    "t": "paire",
-    "photos": [
-     {
-      "src": "/photos/alpine-line-2015/alpine-line-2015-descente-a-ski-du-monte-cinto-p1000398-1424767628891-jpg-g.webp",
-      "petit": {
-       "src": "/photos/alpine-line-2015/alpine-line-2015-descente-a-ski-du-monte-cinto-p1000398-1424767628891-jpg-p.webp",
-       "width": 600
-      },
-      "w": 600,
-      "h": 338,
-      "alt": "Skieur en jaune descendant en neige au soleil",
-      "legende": "Descente du Cinto."
      },
      {
       "src": "/photos/alpine-line-2015/alpine-line-2015-arrivee-a-la-voile-au-port-de-nice-p1000473-1424767628001-jpg-g.webp",
@@ -1298,10 +1290,62 @@
       "legende": "Port de Nice au petit matin."
      }
     ]
+   },
+   {
+    "t": "titre",
+    "x": "Le col des Hirondelles"
+   },
+   {
+    "t": "fiche",
+    "x": "24 mai 2015. De Leschaux au val d’Aoste."
+   },
+   {
+    "t": "duo",
+    "p": [
+     "Ce jour-là, nous nous sommes rendu compte que la frontière franco-italienne était « naturellement » bien gardée ! Aucun point de passage évident, une météo incertaine, et pourtant une nécessité d’avancer, et de quitter la France ! Après une goulotte de 300 m, nous nous engageons dans la descente de la très raide et surchauffée face sud du col des Hirondelles. Un 50° bien tapé en ski d’approche et ski de rando carbone. Après 2 h de randonnée pour rejoindre le haut du Val Ferret, nous enfourchons les vélos pour 80 km au cœur du val d’Aoste ! Assurément une bonne grosse journée, finalement assez commune lors de ce voyage !"
+    ],
+    "photo": {
+     "src": "/photos/alpine-line-2015/alpine-line-2015-arete-de-neige-g.webp",
+     "petit": {
+      "src": "/photos/alpine-line-2015/alpine-line-2015-arete-de-neige-p.webp",
+      "width": 800
+     },
+     "w": 1447,
+     "h": 1087,
+     "alt": "Alpiniste encordé sur une arête de neige, au-dessus des nuages.",
+     "legende": "Un autre jour d’Alpine Line."
+    },
+    "inverse": false
+   },
+   {
+    "t": "titre",
+    "x": "L’imprévisibilité heureuse"
+   },
+   {
+    "t": "fiche",
+    "x": "6 juin 2015. Du Haut-Valais au Tessin."
+   },
+   {
+    "t": "duo",
+    "p": [
+     "Après une nuit dans une petite chapelle du Haut-Valais (seul abri que l’on ait trouvé !), nous attaquons la journée par la montée à pied du Nufenepass. Quelques heures plus tard, nous sortons les voiles de parapente, pour un simple vol balistique. Nous espérons rallier Airolo, voler le plus possible pour marcher le moins possible. Les conditions sont là, et c’est bientôt un « plaf » à 3 600 m en sellette string / voile montagne ! On posera 80 km plus loin, à deux doigts de se faire lessiver par un énorme cumulonimbus ! Quelques kilomètres à pied, la rencontre de 4 grosses autruches et bientôt une bonne grosse glace dans le petit bar de la place locale de Lodrino, à ressasser les souvenirs d’une journée folle en regardant la pluie tomber !"
+    ],
+    "photo": {
+     "src": "/photos/alpine-line-2015/alpine-line-2015-decollage-parapente-g.webp",
+     "petit": {
+      "src": "/photos/alpine-line-2015/alpine-line-2015-decollage-parapente-p.webp",
+      "width": 800
+     },
+     "w": 1490,
+     "h": 1056,
+     "alt": "Décollage en parapente orange, face aux montagnes.",
+     "legende": "Décollage, un autre jour d’Alpine Line."
+    },
+    "inverse": false
    }
   ],
   "galerie": [],
-  "credit": "Texte et légendes : Alpine Line, publiés par l’ENS Rennes en février 2015. Photos : Alpine Line."
+  "credit": "Textes : Yann Borgnet, 2015 et 2016, le récit de Corse ayant été publié par l’ENS Rennes. Photos : Yann Borgnet, Yoann Joly et Anne Delègue."
  },
  "tour-des-fiz-2012": {
   "traversee": "tour-des-fiz",
@@ -1317,8 +1361,8 @@
     "src": "/photos/fiz-2012/fiz-2012-en-route-vers-le-colonney-p.webp",
     "width": 800
    },
-   "w": 1200,
-   "h": 900,
+   "w": 1600,
+   "h": 1200,
    "alt": "Deux silhouettes marchent sur un plateau rocheux au-dessus des nuages, les Alpes en arrière-plan.",
    "legende": ""
   },
@@ -1345,8 +1389,8 @@
       "src": "/photos/fiz-2012/fiz-2012-biografiz-dans-la-paroi-danterne-p.webp",
       "width": 800
      },
-     "w": 1200,
-     "h": 900,
+     "w": 1600,
+     "h": 1200,
      "alt": "Une corde rouge monte sur une grande dalle calcaire sous un ciel moutonné.",
      "legende": "Paroi d’Anterne, Biografiz."
     },
@@ -1364,8 +1408,8 @@
       "src": "/photos/fiz-2012/fiz-2012-entre-les-gouttes-paroi-dayeres-p.webp",
       "width": 800
      },
-     "w": 1200,
-     "h": 900,
+     "w": 1600,
+     "h": 1200,
      "alt": "Un grimpeur sur une dalle raide dominant une vallée verdoyante.",
      "legende": "Paroi d’Ayères, Entre les gouttes."
     },
@@ -1382,8 +1426,8 @@
       "src": "/photos/fiz-2012/fiz-2012-portrait-sur-un-plateau-des-fiz-p.webp",
       "width": 800
      },
-     "w": 1200,
-     "h": 900,
+     "w": 1600,
+     "h": 1200,
      "alt": "Un alpiniste rouge sur un plateau herbeux, face aux montagnes et aux nuages.",
      "legende": ""
     },
@@ -1396,10 +1440,10 @@
       "src": "/photos/fiz-2012/fiz-2012-arete-de-sales-g.webp",
       "petit": {
        "src": "/photos/fiz-2012/fiz-2012-arete-de-sales-p.webp",
-       "width": 600
+       "width": 800
       },
-      "w": 600,
-      "h": 450,
+      "w": 1600,
+      "h": 1200,
       "alt": "Deux parois rocheuses sombres encadrent un passage dans une brume épaisse.",
       "legende": "Arête de Sales."
      },
@@ -1407,10 +1451,10 @@
       "src": "/photos/fiz-2012/fiz-2012-grimpeur-dans-biografiz-g.webp",
       "petit": {
        "src": "/photos/fiz-2012/fiz-2012-grimpeur-dans-biografiz-p.webp",
-       "width": 600
+       "width": 800
       },
-      "w": 600,
-      "h": 450,
+      "w": 1600,
+      "h": 1200,
       "alt": "Un grimpeur en bleu sur une paroi grise et jaune raide.",
       "legende": "Biografiz, 8a max."
      }
@@ -1423,10 +1467,10 @@
       "src": "/photos/fiz-2012/fiz-2012-arete-salestete-a-lane-g.webp",
       "petit": {
        "src": "/photos/fiz-2012/fiz-2012-arete-salestete-a-lane-p.webp",
-       "width": 600
+       "width": 800
       },
-      "w": 600,
-      "h": 450,
+      "w": 1600,
+      "h": 1200,
       "alt": "Un grimpeur minuscule en rouge sur une vaste paroi calcaire.",
       "legende": "Troisième jour, sur les arêtes."
      },
@@ -1434,10 +1478,10 @@
       "src": "/photos/fiz-2012/fiz-2012-escalade-au-marteau-et-a-plate-g.webp",
       "petit": {
        "src": "/photos/fiz-2012/fiz-2012-escalade-au-marteau-et-a-plate-p.webp",
-       "width": 600
+       "width": 800
       },
-      "w": 600,
-      "h": 450,
+      "w": 1600,
+      "h": 1200,
       "alt": "Une main tient une corde rouge au relais, contre une paroi de calcaire.",
       "legende": "Cinquième jour, le Marteau et Platé."
      }
@@ -1452,8 +1496,8 @@
        "src": "/photos/fiz-2012/fiz-2012-pause-lasagnes-pendant-le-tour-des-fiz-p.webp",
        "width": 800
       },
-      "w": 1200,
-      "h": 900,
+      "w": 1600,
+      "h": 1200,
       "alt": "Trois alpinistes à table devant un plat de lasagnes.",
       "legende": "Sixième jour, mauvais temps. Effet d’un plat de lasagnes sur des alpinistes affamés…"
      },
@@ -1463,8 +1507,8 @@
        "src": "/photos/fiz-2012/fiz-2012-lapiaz-et-nuages-dans-les-fiz-p.webp",
        "width": 800
       },
-      "w": 1200,
-      "h": 900,
+      "w": 1600,
+      "h": 1200,
       "alt": "Un grimpeur au bord d’une dalle calcaire rainurée sous un ciel bleu et des nuages.",
       "legende": ""
      }
@@ -1477,10 +1521,10 @@
       "src": "/photos/fiz-2012/fiz-2012-escalade-dans-les-fiz-jour-7-g.webp",
       "petit": {
        "src": "/photos/fiz-2012/fiz-2012-escalade-dans-les-fiz-jour-7-p.webp",
-       "width": 600
+       "width": 800
       },
-      "w": 600,
-      "h": 450,
+      "w": 1600,
+      "h": 1200,
       "alt": "Un grimpeur casqué en rouge sur une paroi calcaire grise, corde rouge visible.",
       "legende": ""
      },
@@ -1490,8 +1534,8 @@
        "src": "/photos/fiz-2012/fiz-2012-escalade-sur-la-paroi-dans-le-brouillard-p.webp",
        "width": 600
       },
-      "w": 900,
-      "h": 1200,
+      "w": 1200,
+      "h": 1600,
       "alt": "Un grimpeur en rouge progresse sur le calcaire, le vide se perd dans le brouillard.",
       "legende": ""
      }
@@ -1505,8 +1549,8 @@
       "src": "/photos/fiz-2012/fiz-2012-lalbatros-a-la-croix-de-fer-p.webp",
       "width": 800
      },
-     "w": 1200,
-     "h": 900,
+     "w": 1600,
+     "h": 1200,
      "alt": "Un grimpeur avance sur la dalle blanche de calcaire, deux cordes descendent vers l’appareil.",
      "legende": "Croix de Fer, l’Albatros."
     }
@@ -1541,8 +1585,8 @@
       "src": "/photos/glacier-noir-2011/glacier-noir-2011-depart-de-la-trilogie-du-glacier-noir-p.webp",
       "width": 800
      },
-     "w": 1200,
-     "h": 900,
+     "w": 1600,
+     "h": 1200,
      "alt": "Un alpiniste en tenue colorée et chargé d’un gros sac fait un pas exagéré sur un chemin.",
      "legende": ""
     },
@@ -1582,8 +1626,8 @@
       "src": "/photos/glacier-noir-2011/glacier-noir-2011-bivouac-de-la-trilogie-du-glacier-noir-p.webp",
       "width": 800
      },
-     "w": 1200,
-     "h": 900,
+     "w": 1600,
+     "h": 1200,
      "alt": "Un alpiniste assis près de matériel et de matelas orange au milieu d’un terrain de pierres.",
      "legende": "Le bivouac, au bord du Glacier Noir."
     },
@@ -1693,10 +1737,10 @@
      "src": "/photos/bonatti-2010/bonatti-2010-sommet-du-mont-blanc-apres-la-trilogie-bonatti-p1010308-g.webp",
      "petit": {
       "src": "/photos/bonatti-2010/bonatti-2010-sommet-du-mont-blanc-apres-la-trilogie-bonatti-p1010308-p.webp",
-      "width": 600
+      "width": 800
      },
-     "w": 600,
-     "h": 450,
+     "w": 1600,
+     "h": 1200,
      "alt": "Yann et Christophe sourient ensemble sur un sommet enneigé devant les Alpes.",
      "legende": "Sommet du mont Blanc… Fin du voyage, retour à la réalité…"
     },
@@ -1780,10 +1824,10 @@
      "src": "/photos/bornes-2010/bornes-2010-bivouac-sous-la-tete-a-turpin-2822-g.webp",
      "petit": {
       "src": "/photos/bornes-2010/bornes-2010-bivouac-sous-la-tete-a-turpin-2822-p.webp",
-      "width": 600
+      "width": 800
      },
-     "w": 600,
-     "h": 450,
+     "w": 1600,
+     "h": 1200,
      "alt": "Yann prépare le matériel et le sac de hissage jaune sous le plafond de la grotte.",
      "legende": "Les préparatifs du matin, dans notre grotte rêvée ! J’ai l’air très réveillé… (il est 5 h)"
     },
@@ -1803,10 +1847,10 @@
      "src": "/photos/bornes-2010/bornes-2010-yann-dans-salutation-au-soleil-2832-g.webp",
      "petit": {
       "src": "/photos/bornes-2010/bornes-2010-yann-dans-salutation-au-soleil-2832-p.webp",
-      "width": 600
+      "width": 800
      },
-     "w": 600,
-     "h": 450,
+     "w": 1600,
+     "h": 1200,
      "alt": "Yann, casqué de gris et orange, grimpe sur la paroi calcaire au-dessus de la forêt.",
      "legende": ""
     },
@@ -1819,10 +1863,10 @@
       "src": "/photos/bornes-2010/bornes-2010-debut-de-salutation-au-soleil-2826-g.webp",
       "petit": {
        "src": "/photos/bornes-2010/bornes-2010-debut-de-salutation-au-soleil-2826-p.webp",
-       "width": 450
+       "width": 599
       },
-      "w": 450,
-      "h": 600,
+      "w": 1199,
+      "h": 1600,
       "alt": "Un grimpeur encordé en veste orange évolue sur la paroi humide au-dessus de la forêt.",
       "legende": ""
      },
@@ -1830,10 +1874,10 @@
       "src": "/photos/bornes-2010/bornes-2010-meteo-sur-les-bornes-2831-g.webp",
       "petit": {
        "src": "/photos/bornes-2010/bornes-2010-meteo-sur-les-bornes-2831-p.webp",
-       "width": 600
+       "width": 800
       },
-      "w": 600,
-      "h": 450,
+      "w": 1600,
+      "h": 1200,
       "alt": "Brumes et nuages enveloppent la vallée verte au pied des falaises.",
       "legende": "Sympa les 70 % d’ensoleillement annoncés !"
      },
@@ -1841,10 +1885,10 @@
       "src": "/photos/bornes-2010/bornes-2010-relais-r3-a-turpin-2834-g.webp",
       "petit": {
        "src": "/photos/bornes-2010/bornes-2010-relais-r3-a-turpin-2834-p.webp",
-       "width": 600
+       "width": 800
       },
-      "w": 600,
-      "h": 450,
+      "w": 1600,
+      "h": 1200,
       "alt": "Christophe est visible loin sous le relais, dans une grande dalle grise.",
       "legende": "Christophe à R3."
      }
@@ -1857,10 +1901,10 @@
       "src": "/photos/bornes-2010/bornes-2010-longueur-4-de-salutation-au-soleil-2841-g.webp",
       "petit": {
        "src": "/photos/bornes-2010/bornes-2010-longueur-4-de-salutation-au-soleil-2841-p.webp",
-       "width": 450
+       "width": 599
       },
-      "w": 450,
-      "h": 600,
+      "w": 1199,
+      "h": 1600,
       "alt": "Christophe grimpe dans une fissure légèrement déversante de la paroi calcaire.",
       "legende": "Christophe dans L4, une belle fissure légèrement déversante !"
      },
@@ -1868,10 +1912,10 @@
       "src": "/photos/bornes-2010/bornes-2010-dernieres-longueurs-a-turpin-2844-g.webp",
       "petit": {
        "src": "/photos/bornes-2010/bornes-2010-dernieres-longueurs-a-turpin-2844-p.webp",
-       "width": 600
+       "width": 800
       },
-      "w": 600,
-      "h": 450,
+      "w": 1600,
+      "h": 1200,
       "alt": "Un grimpeur en veste orange s’agrippe à la paroi calcaire très raide.",
       "legende": "Dans les dernières longueurs de Salutation…"
      },
@@ -1879,10 +1923,10 @@
       "src": "/photos/bornes-2010/bornes-2010-christophe-au-relais-2846-g.webp",
       "petit": {
        "src": "/photos/bornes-2010/bornes-2010-christophe-au-relais-2846-p.webp",
-       "width": 450
+       "width": 599
       },
-      "w": 450,
-      "h": 600,
+      "w": 1199,
+      "h": 1600,
       "alt": "Christophe sourit de façon expressive devant la falaise et la vallée.",
       "legende": "Le pitre !"
      }
@@ -1901,10 +1945,10 @@
      "src": "/photos/bornes-2010/bornes-2010-transition-dans-la-foret-de-turpin-2852-g.webp",
      "petit": {
       "src": "/photos/bornes-2010/bornes-2010-transition-dans-la-foret-de-turpin-2852-p.webp",
-      "width": 450
+      "width": 599
      },
-     "w": 450,
-     "h": 600,
+     "w": 1199,
+     "h": 1600,
      "alt": "Un grimpeur portant un sac jaune traverse un sous-bois vert et dense.",
      "legende": "La fameuse forêt…"
     },
@@ -1917,10 +1961,10 @@
       "src": "/photos/bornes-2010/bornes-2010-sommet-de-la-tete-a-turpin-2854-g.webp",
       "petit": {
        "src": "/photos/bornes-2010/bornes-2010-sommet-de-la-tete-a-turpin-2854-p.webp",
-       "width": 600
+       "width": 800
       },
-      "w": 600,
-      "h": 450,
+      "w": 1600,
+      "h": 1200,
       "alt": "Yann et Christophe sourient ensemble dans la forêt sommitale.",
       "legende": "Le sommet de la Tête à Turpin, et de 1 !"
      },
@@ -1928,10 +1972,10 @@
       "src": "/photos/bornes-2010/bornes-2010-fin-de-salutation-au-soleil-2847-g.webp",
       "petit": {
        "src": "/photos/bornes-2010/bornes-2010-fin-de-salutation-au-soleil-2847-p.webp",
-       "width": 450
+       "width": 599
       },
-      "w": 450,
-      "h": 600,
+      "w": 1199,
+      "h": 1600,
       "alt": "Yann grimpe une dernière cheminée de rocher, bras écartés.",
       "legende": "La dernière longueur de Salutation."
      }
@@ -1952,10 +1996,10 @@
      "src": "/photos/bornes-2010/bornes-2010-falaise-du-perthuis-2864-g.webp",
      "petit": {
       "src": "/photos/bornes-2010/bornes-2010-falaise-du-perthuis-2864-p.webp",
-      "width": 600
+      "width": 800
      },
-     "w": 600,
-     "h": 450,
+     "w": 1600,
+     "h": 1200,
      "alt": "La grande falaise grise du Perthuis se dresse derrière la végétation.",
      "legende": "La deuxième face : la falaise du Perthuis."
     },
@@ -1978,10 +2022,10 @@
      "src": "/photos/bornes-2010/bornes-2010-liaison-vers-le-perthuis-2860-g.webp",
      "petit": {
       "src": "/photos/bornes-2010/bornes-2010-liaison-vers-le-perthuis-2860-p.webp",
-      "width": 450
+      "width": 599
      },
-     "w": 450,
-     "h": 600,
+     "w": 1199,
+     "h": 1600,
      "alt": "Une paroi de calcaire domine une pente herbeuse et un vallon boisé.",
      "legende": ""
     },
@@ -2011,10 +2055,10 @@
      "src": "/photos/bornes-2010/bornes-2010-depart-de-la-voie-des-averses-au-parmelan-p1030153-g.webp",
      "petit": {
       "src": "/photos/bornes-2010/bornes-2010-depart-de-la-voie-des-averses-au-parmelan-p1030153-p.webp",
-      "width": 600
+      "width": 800
      },
-     "w": 600,
-     "h": 450,
+     "w": 1600,
+     "h": 1200,
      "alt": "Yann et Christophe se préparent sous le rocher caractéristique qui marque le départ de la voie.",
      "legende": "Le menhir caractéristique qui marque le départ de la voie des Averses."
     },
@@ -2027,10 +2071,10 @@
       "src": "/photos/bornes-2010/bornes-2010-troisieme-longueur-de-la-voie-des-averses-p1030164-g.webp",
       "petit": {
        "src": "/photos/bornes-2010/bornes-2010-troisieme-longueur-de-la-voie-des-averses-p1030164-p.webp",
-       "width": 600
+       "width": 800
       },
-      "w": 600,
-      "h": 450,
+      "w": 1600,
+      "h": 1200,
       "alt": "Une paroi calcaire fissurée et alvéolée s’élève au-dessus du pied de voie.",
       "legende": "Au départ de L3."
      },
@@ -2038,10 +2082,10 @@
       "src": "/photos/bornes-2010/bornes-2010-quatrieme-longueur-de-la-voie-des-averses-p1030177-g.webp",
       "petit": {
        "src": "/photos/bornes-2010/bornes-2010-quatrieme-longueur-de-la-voie-des-averses-p1030177-p.webp",
-       "width": 600
+       "width": 800
       },
-      "w": 600,
-      "h": 450,
+      "w": 1600,
+      "h": 1200,
       "alt": "Deux silhouettes minuscules et leurs cordes sont visibles sur un grand mur calcaire.",
       "legende": "L4."
      },
@@ -2049,10 +2093,10 @@
       "src": "/photos/bornes-2010/bornes-2010-cinquieme-longueur-au-parmelan-p1030182-g.webp",
       "petit": {
        "src": "/photos/bornes-2010/bornes-2010-cinquieme-longueur-au-parmelan-p1030182-p.webp",
-       "width": 600
+       "width": 800
       },
-      "w": 600,
-      "h": 450,
+      "w": 1600,
+      "h": 1200,
       "alt": "Un grimpeur apparaît minuscule au milieu d’une immense dalle fissurée.",
       "legende": "L5."
      }
@@ -2073,10 +2117,10 @@
       "src": "/photos/bornes-2010/bornes-2010-cordee-de-retour-au-sommet-du-parmelan-p1030200-g.webp",
       "petit": {
        "src": "/photos/bornes-2010/bornes-2010-cordee-de-retour-au-sommet-du-parmelan-p1030200-p.webp",
-       "width": 600
+       "width": 800
       },
-      "w": 600,
-      "h": 450,
+      "w": 1600,
+      "h": 1200,
       "alt": "Yann et Christophe, souriants et encordés, se retrouvent en haut de la troisième voie.",
       "legende": "Heureux mais crevé(s) !"
      },
@@ -2084,10 +2128,10 @@
       "src": "/photos/bornes-2010/bornes-2010-rangement-de-cordes-avec-vue-sur-annecy-p1030201-g.webp",
       "petit": {
        "src": "/photos/bornes-2010/bornes-2010-rangement-de-cordes-avec-vue-sur-annecy-p1030201-p.webp",
-       "width": 600
+       "width": 800
       },
-      "w": 600,
-      "h": 450,
+      "w": 1600,
+      "h": 1200,
       "alt": "Christophe et Yann rassemblent les cordes sur un replat herbeux au-dessus de la ville.",
       "legende": "Rangement du matos au-dessus d’Annecy ! L’aventure à la maison est encore possible !"
      }
@@ -2105,10 +2149,10 @@
      "src": "/photos/bornes-2010/bornes-2010-rayons-de-soleil-sur-le-bassin-annecien-p1030213-g.webp",
      "petit": {
       "src": "/photos/bornes-2010/bornes-2010-rayons-de-soleil-sur-le-bassin-annecien-p1030213-p.webp",
-      "width": 600
+      "width": 800
      },
-     "w": 600,
-     "h": 450,
+     "w": 1600,
+     "h": 1200,
      "alt": "Des rayons de lumière percent les nuages au-dessus des montagnes et de la vallée.",
      "legende": "Les seuls rayons de soleil de la journée, même pas pour nous !"
     },
