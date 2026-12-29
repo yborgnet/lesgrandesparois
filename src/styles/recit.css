@@ -62,3 +62,5 @@
 }
 .xs-hero.xr-alpine-line .hero-photo{object-position:65% 55%}
 @media (max-width:899px){.xs-hero.xc-hero .hero-photo{object-position:92% 60%}}
+.xs-hero.xsi-hero .hero-photo{object-position:70% 40%}
+@media (min-width:900px){.xs-hero.xsi-hero .hero-photo{object-position:50% 60%}}

@@ -1,30 +1,25 @@
 ---
 /** Récit X-Sierra (été 2016). Texte de Yann dans src/data/x-sierra.json, à ne pas réécrire ici.
- *  Photos : seulement celles au filigrane « © Yann Borgnet », jamais recadrées pour garder le crédit. */
+ *  Photos : sélection originale de Yann (src/data/x-sierra.photos.json), datées par l’appareil. Filigrane à garder visible. */
 import Page from '../../layouts/Page.astro';
 import EnTete from '../../components/EnTete.astro';
 import Dessin from '../../components/Dessin.astro';
 import Photo from '../../components/Photo.astro';
+import Portfolio from '../../components/Portfolio.astro';
 import Visionneuse from '../../components/Visionneuse.astro';
 import { lien } from '../../data/site';
 import '../../styles/recit.css';
+import fichiers from '../../data/x-sierra.photos.json';
 import recit from '../../data/x-sierra.json';
 
 const t = (s: string) => s.replace(/ ([;:?!»])/g, '\u00a0$1').replace(/« /g, '«\u00a0');
 const p = recit.paragraphes.map(t);
 const [nom, sousTitre] = recit.titre.split(' : ');
-const ph = (fichier: string, h: number, alt: string, legende: string) => ({ src: `/photos/x-sierra/${fichier}-2048.webp`, petit: { src: `/photos/x-sierra/${fichier}-800.webp`, width: 800 }, w: 2048, h, alt, legende });
-const photos = {
-  ouverture: ph('2016-08-02-roosevelt-lake-coucher-soleil', 1365, 'Reflet presque symétrique des montagnes rocheuses dans l’eau calme de Roosevelt Lake', 'Roosevelt Lake au coucher du soleil, avant de rejoindre Tuolumne Meadows.'),
-  hulk: ph('2016-07-28-incredible-hulk-paroi', 1365, 'Aiguille et grandes parois de granite clair au-dessus d’une forêt de conifères, sous un ciel bleu', 'La paroi de l’Incredible Hulk.'),
-  positive: ph('2016-07-28-incredible-hulk-positive-vibration', 1365, 'Grimpeuse au milieu d’un grand mur de granite fissuré', 'Anaïs dans Positive Vibration, à l’Incredible Hulk.'),
-  mccabe: ph('2016-07-31-mccabe-lake-coucher-soleil', 1365, 'Soleil rasant entre les conifères au bord d’un lac entouré de granite', 'Coucher de soleil à McCabe Lake.'),
-  peche: ph('2016-10-20-mccabe-lake-peche-barbecue', 1152, 'Lac calme bordé de pins, crêtes orangées reflétées dans l’eau', 'McCabe Lake, le lac de la pêche et du barbecue partagé.'),
-  flore: ph('2016-07-29-high-sierra-flore', 1365, 'Fleurs roses au ras du sol', 'Fleurs de la High Sierra.'),
-  roosevelt: ph('2016-07-31-roosevelt-lake-bivouac', 1366, 'Sommets de granite éclairés par les premiers rayons au-dessus d’un lac encore sombre', 'Lever de soleil depuis Roosevelt Lake, juste avant la face sud-ouest du mont Conness.'),
-  conness: ph('2016-09-07-conness-lever-soleil', 1365, 'Le soleil apparaît derrière l’arête du mont Conness, au-dessus d’un alpage parsemé de blocs', 'Lever de soleil sur le mont Conness.'),
-  halfDome: ph('2016-08-02-yosemite-half-dome-fumees', 1365, 'Grimpeuse en rouge au-dessus d’un grand versant de granite, les montagnes du Yosemite à l’horizon', 'Vue sur le Yosemite et Half Dome, un jour de fumées d’incendie.'),
-};
+type F = { src: string; petit: { src: string; width: number }; w: number; h: number; alt: string; legende: string; usage: string };
+const ph = (n: string) => (fichiers as Record<string, F>)[n];
+/** Portfolio, dans l’ordre d’affichage. */
+const portfolio = ['lever-de-soleil-high-sierra', 'marche-dans-la-high-sierra', 'dalle-de-granite-incredible-hulk', 'grimpeur-sur-une-arete-de-l-incredible-hulk', 'grimpeuse-red-dihedral', 'cretes-de-la-sierra-depuis-incredible-hulk', 'descente-de-l-incredible-hulk', 'depart-de-l-incredible-hulk', 'neve-sous-l-incredible-hulk', 'blocs-de-roosevelt-lake', 'ruisseau-et-cretes-de-la-high-sierra', 'dalles-de-granite-high-sierra', 'fleurs-roses-high-sierra', 'sentier-vers-burro-pass', 'passage-raide-matterhorn-pass', 'sommet-de-granite-high-sierra', 'lis-orange-au-bord-d-un-ruisseau', 'prairie-vers-mccabe-lake', 'mccabe-lake-le-soir', 'au-dessus-de-mccabe-lake', 'dalles-entre-mccabe-lake-et-roosevelt-lake', 'ciel-du-yosemite', 'lupins-high-sierra', 'arrivee-au-pied-du-mont-conness', 'escalade-mont-conness-face-sud-ouest', 'mont-conness-grimpeur-de-profil', 'mont-conness-arete-et-yosemite', 'domes-du-yosemite-dans-la-brume', 'lacs-turquoise-sous-le-mont-conness', 'saut-entre-deux-blocs-roosevelt-lake', 'reflet-du-mont-conness-a-roosevelt-lake', 'depart-de-roosevelt-lake'];
+const large = '(min-width:1300px) 1200px, 100vw', demi = '(min-width:900px) 55vw, 100vw';
 /** Voies gravies pendant la traversée, sourcées par les légendes de 2016. Même numérotation que le dessin
  *  (VOIES_XS dans outils/dessins.py). Le récit en compte six : trois restent à retrouver. */
 const parois = [
@@ -32,41 +27,47 @@ const parois = [
   { nom: 'Mont Conness', voies: [{ n: 3, nom: 'Face sud-ouest' }] },
   { nom: 'Tuolumne Meadows', note: 'L’arrivée, dans le parc du Yosemite' },
 ];
-type P = (typeof photos)['hulk'];
 ---
-<Page titre="X-Sierra 2016 – Traversée en marche et grimpe | Yann Borgnet" description="Récit d’une traversée estivale de la High Sierra californienne : dix jours hors sentier, grandes voies sur l’Incredible Hulk et le mont Conness, bivouacs et rencontres jusqu’à Yosemite." image="/photos/x-sierra/2016-08-02-roosevelt-lake-coucher-soleil-2048.webp">
-  <div class="hero nuit xs-hero">
-    <Photo {...photos.ouverture} zoom={false} class="hero-photo" />
+<Page titre="X-Sierra 2016 – Traversée en marche et grimpe | Yann Borgnet" description="Récit d’une traversée estivale de la High Sierra californienne : dix jours hors sentier, grandes voies sur l’Incredible Hulk et le mont Conness, bivouacs et rencontres jusqu’à Yosemite." image={ph('roosevelt-lake-lever-de-soleil').src}>
+  <div class="hero nuit xs-hero xsi-hero">
+    <Photo {...ph('roosevelt-lake-lever-de-soleil')} zoom={false} class="hero-photo" />
     <EnTete actif="traversees" />
     <div class="hero-texte">
       <p class="sur">RÉCIT, ÉTÉ 2016</p>
       <h1>{nom}<span class="xs-deux-points"> :</span> <span class="xs-sous">{sousTitre}</span></h1>
-      <p class="xs-cles">Une dizaine de jours, avec Anaïs Aquioupou</p>
+      <p class="xs-cles">Du 18 au 26 juillet, avec Anaïs Aquioupou</p>
     </div>
   </div>
   <main class="xs">
     <div class="xs-texte"><p class="xs-entree">{p[0]}</p><p>{p[1]}</p></div>
+    <div class="xs-paire">{['materiel-de-grimpe-et-de-bivouac', 'approche-incredible-hulk-depuis-twin-lakes'].map((k) => <figure style={`--r:${ph(k).w / ph(k).h}`}><Photo {...ph(k)} sizes={demi} /><figcaption>{ph(k).legende}</figcaption></figure>)}</div>
     <section class="xs-carte nuit" aria-label="La traversée, paroi par paroi">
       <div>
         <Dessin nom="traversees/x-sierra" />
         <ol class="xs-parois">{parois.map((x) => <li><b>{x.nom}</b>{x.voies ? <ul>{x.voies.map((v) => <li><i>{v.n}</i><span>{v.nom}{v.detail && <small>{v.detail}</small>}</span></li>)}</ul> : <p>{x.note}</p>}</li>)}</ol>
       </div>
     </section>
-    <figure class="xs-large"><Photo {...photos.hulk} sizes="(min-width:1300px) 1200px, 100vw" /><figcaption>{photos.hulk.legende}</figcaption></figure>
-    <div class="xs-duo"><p>{p[2]}</p><figure><Photo {...photos.positive} sizes="(min-width:900px) 55vw, 100vw" /><figcaption>{photos.positive.legende}</figcaption></figure></div>
-    <div class="xs-texte"><p>{p[3]}</p></div>
-    <div class="xs-paire">
-      {([photos.peche, photos.mccabe] as P[]).map((x) => <figure style={`--r:${x.w / x.h}`}><Photo {...x} sizes="(min-width:900px) 50vw, 100vw" /><figcaption>{x.legende}</figcaption></figure>)}
-    </div>
-    <figure class="xs-large"><Photo {...photos.roosevelt} sizes="(min-width:1300px) 1200px, 100vw" /><figcaption>{photos.roosevelt.legende}</figcaption></figure>
+    <figure class="xs-large"><Photo {...ph('incredible-hulk-paroi-de-granite')} sizes={large} /><figcaption>{ph('incredible-hulk-paroi-de-granite').legende}</figcaption></figure>
+    <div class="xs-duo"><div><p>{p[2]}</p></div><figure><Photo {...ph('positive-vibration-incredible-hulk')} sizes={demi} /><figcaption>{ph('positive-vibration-incredible-hulk').legende}</figcaption></figure></div>
+    <div class="xs-paire">{['escalade-en-fissure-positive-vibration', 'grimpeuse-positive-vibration-vue-d-en-haut'].map((k) => <figure style={`--r:${ph(k).w / ph(k).h}`}><Photo {...ph(k)} sizes={demi} /><figcaption>{ph(k).legende}</figcaption></figure>)}</div>
+    <div class="xs-paire">{['red-dihedral-passage-entre-les-blocs', 'red-dihedral-fissure-large'].map((k) => <figure style={`--r:${ph(k).w / ph(k).h}`}><Photo {...ph(k)} sizes={demi} /><figcaption>{ph(k).legende}</figcaption></figure>)}</div>
+    <div class="xs-paire">{['vue-depuis-red-dihedral-incredible-hulk', 'cordee-au-sommet-de-l-incredible-hulk'].map((k) => <figure style={`--r:${ph(k).w / ph(k).h}`}><Photo {...ph(k)} sizes={demi} /><figcaption>{ph(k).legende}</figcaption></figure>)}</div>
+    <figure class="xs-large"><Photo {...ph('ice-lake-dernieres-lumieres')} sizes={large} /><figcaption>{ph('ice-lake-dernieres-lumieres').legende}</figcaption></figure>
+    <div class="xs-duo inverse"><div><p>{p[3]}</p></div><figure><Photo {...ph('marche-hors-sentier-vers-burro-pass')} sizes={demi} /><figcaption>{ph('marche-hors-sentier-vers-burro-pass').legende}</figcaption></figure></div>
+    <div class="xs-paire">{['traversee-de-ruisseau-vers-mccabe-lake', 'peche-a-mccabe-lake'].map((k) => <figure style={`--r:${ph(k).w / ph(k).h}`}><Photo {...ph(k)} sizes={demi} /><figcaption>{ph(k).legende}</figcaption></figure>)}</div>
+    <figure class="xs-large"><Photo {...ph('mccabe-lake-coucher-de-soleil')} sizes={large} /><figcaption>{ph('mccabe-lake-coucher-de-soleil').legende}</figcaption></figure>
+    <div class="xs-paire">{['mccabe-lake-lever-de-soleil', 'bivouac-roosevelt-lake-mont-conness'].map((k) => <figure style={`--r:${ph(k).w / ph(k).h}`}><Photo {...ph(k)} sizes={demi} /><figcaption>{ph(k).legende}</figcaption></figure>)}</div>
+    <figure class="xs-large"><Photo {...ph('roosevelt-lake-lumiere-du-soir')} sizes={large} /><figcaption>{ph('roosevelt-lake-lumiere-du-soir').legende}</figcaption></figure>
+    <div class="xs-paire">{['mont-conness-escalade-au-dessus-du-yosemite', 'sommet-du-mont-conness'].map((k) => <figure style={`--r:${ph(k).w / ph(k).h}`}><Photo {...ph(k)} sizes={demi} /><figcaption>{ph(k).legende}</figcaption></figure>)}</div>
+    <div class="xs-paire">{['yann-borgnet-mont-conness-fissure', 'petit-dejeuner-au-bivouac-roosevelt-lake'].map((k) => <figure style={`--r:${ph(k).w / ph(k).h}`}><Photo {...ph(k)} sizes={demi} /><figcaption>{ph(k).legende}</figcaption></figure>)}</div>
     <h2>{recit.intertitre}</h2>
-    <div class="xs-duo inverse"><div><p>{p[4]}</p><p>{p[5]}</p></div><figure><Photo {...photos.halfDome} sizes="(min-width:900px) 55vw, 100vw" /><figcaption>{photos.halfDome.legende}</figcaption></figure></div>
-    <div class="xs-paire">
-      {([photos.flore, photos.conness] as P[]).map((x) => <figure style={`--r:${x.w / x.h}`}><Photo {...x} sizes="(min-width:900px) 50vw, 100vw" /><figcaption>{x.legende}</figcaption></figure>)}
-    </div>
+    <div class="xs-duo"><div><p>{p[4]}</p></div><figure><Photo {...ph('mont-conness-face-sud-ouest-escalade')} sizes={demi} /><figcaption>{ph('mont-conness-face-sud-ouest-escalade').legende}</figcaption></figure></div>
+    <div class="xs-duo inverse"><div><p>{p[5]}</p></div><figure><Photo {...ph('arrivee-a-tuolumne-meadows')} sizes={demi} /><figcaption>{ph('arrivee-a-tuolumne-meadows').legende}</figcaption></figure></div>
+    <figure class="xs-large"><Photo {...ph('bivouac-sous-les-etoiles-roosevelt-lake')} sizes={large} /><figcaption>{ph('bivouac-sous-les-etoiles-roosevelt-lake').legende}</figcaption></figure>
     <div class="xs-texte"><p>{p[6]}</p></div>
-    <p class="note xs-credit">Photos : Yann Borgnet. En ouverture, Roosevelt Lake au coucher du soleil.</p>
+    <p class="note xs-credit">Photos : collection Yann Borgnet. En ouverture, le mont Conness et Roosevelt Lake au lever du soleil, le 26 juillet 2016.</p>
   </main>
+  <Portfolio photos={portfolio.map(ph)} note="High Sierra, juillet 2016" />
   <footer class="trav-fin nuit">
     <div><p class="citation">D’Incredible Hulk à Tuolumne Meadows, étape par étape.</p></div>
     <nav aria-label="Autres traversées"><a class="suivante" href={lien('traversees/high-sierra/')}>High Sierra <i>→</i><span>La traversée en dessins</span></a><a href={lien('traversees/')}>Toutes les traversées</a><a href={lien('#contact')}>Me contacter</a></nav>
