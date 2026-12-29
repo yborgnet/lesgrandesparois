@@ -3536,11 +3536,42 @@
     "x": "À l’assaut des dômes de granit"
    },
    {
+    "t": "large",
+    "photo": {
+     "src": "/photos/tchad-2017/tchad-2017-domes-de-granit-de-berethe-g.webp",
+     "petit": {
+      "src": "/photos/tchad-2017/tchad-2017-domes-de-granit-de-berethe-p.webp",
+      "width": 800
+     },
+     "w": 2048,
+     "h": 1368,
+     "alt": "Deux dômes de granit au-dessus de la savane, dans le Guéra",
+     "legende": ""
+    }
+   },
+   {
     "t": "texte",
     "p": [
-     "Le lendemain, nous partons enfin à l’assaut de ces dômes de granit qui nous narguent tant. L’approche, au soleil, est harassante. Il n’y avait pas d’hiver chez nous, ici il y a un vrai été ! La base des falaises atteinte, nous retombons dans l’enfance et notre impatience grandit. Nous nous projetons dans chaque anfractuosité de la roche. Puis vient l’œil du grimpeur averti : ces falaises semblent hostiles, sévères. Les fissures sont souvent très larges, type off-width. Nous trouvons une ligne à notre mesure. Mais sa difficulté nous surprendra. Ici, l’escalade n’est pas à prendre avec désinvolture. Notre isolement accentue la tension nerveuse. Nous ne pouvons compter que sur nous-mêmes, et un éventuel rapatriement serait long et compliqué.",
-     "Le lendemain, nous partons pour un objectif plus ambitieux : une grande fissure rectiligne, large et déversante, qui raye les trois cents mètres de paroi. Avec les chauves-souris, tous nos sens sont en éveil : elles piaillent vigoureusement, leur odeur pénètre nos narines, et leurs fientes rendent la surface de la roche glissante. Mais nous nous souviendrons surtout du goût de l’eau de nos gourdes. Cet élixir de vie nous a fait vivre un véritable calvaire. Stocké dans d’anciens bidons de gasoil, il a maltraité nos estomacs, assurant des lendemains difficiles. Nous baptiserons ainsi cette voie « Ascendant gasoil ». Et c’est encore l’aventure au sommet. Les singes nous y accueillent, apeurés. Ils ont pourtant bien tenté de nous dissuader d’accéder à leur fief. Mais la déferlante de cailloux était trop peu précise pour nous atteindre. Nous avons peut-être eu de la chance cette fois-ci…"
+     "Le lendemain, nous partons enfin à l’assaut de ces dômes de granit qui nous narguent tant. L’approche, au soleil, est harassante. Il n’y avait pas d’hiver chez nous, ici il y a un vrai été ! La base des falaises atteinte, nous retombons dans l’enfance et notre impatience grandit. Nous nous projetons dans chaque anfractuosité de la roche. Puis vient l’œil du grimpeur averti : ces falaises semblent hostiles, sévères. Les fissures sont souvent très larges, type off-width. Nous trouvons une ligne à notre mesure. Mais sa difficulté nous surprendra. Ici, l’escalade n’est pas à prendre avec désinvolture. Notre isolement accentue la tension nerveuse. Nous ne pouvons compter que sur nous-mêmes, et un éventuel rapatriement serait long et compliqué."
     ]
+   },
+   {
+    "t": "duo",
+    "p": [
+     "Le lendemain, nous partons pour un objectif plus ambitieux : une grande fissure rectiligne, large et déversante, qui raye les trois cents mètres de paroi. Avec les chauves-souris, tous nos sens sont en éveil : elles piaillent vigoureusement, leur odeur pénètre nos narines, et leurs fientes rendent la surface de la roche glissante. Mais nous nous souviendrons surtout du goût de l’eau de nos gourdes. Cet élixir de vie nous a fait vivre un véritable calvaire. Stocké dans d’anciens bidons de gasoil, il a maltraité nos estomacs, assurant des lendemains difficiles. Nous baptiserons ainsi cette voie « Ascendant gasoil ». Et c’est encore l’aventure au sommet. Les singes nous y accueillent, apeurés. Ils ont pourtant bien tenté de nous dissuader d’accéder à leur fief. Mais la déferlante de cailloux était trop peu précise pour nous atteindre. Nous avons peut-être eu de la chance cette fois-ci…"
+    ],
+    "photo": {
+     "src": "/photos/tchad-2017/tchad-2017-grande-fissure-de-granit-g.webp",
+     "petit": {
+      "src": "/photos/tchad-2017/tchad-2017-grande-fissure-de-granit-p.webp",
+      "width": 800
+     },
+     "w": 2048,
+     "h": 1368,
+     "alt": "Grimpeur casqué d’orange, mains gantées dans une large fissure de granit",
+     "legende": ""
+    },
+    "inverse": false
    },
    {
     "t": "titre",
@@ -3549,7 +3580,26 @@
    {
     "t": "texte",
     "p": [
-     "Après quatre jours à Béréthé, il est temps de lever le camp, et de partir en direction du désert de l’Ennedi, au nord-est du pays. Il nous faudra près de trois jours de piste pour l’atteindre, durant lesquels nous faisons halte dans la sensible ville d’Abéché, plaque tournante du commerce avec le Soudan. La porte d’entrée du désert se nomme Fada. Cette petite ville héberge une antenne de l’OTT où nous ferons un arrêt pour passer la nuit. Les chauffeurs refusent de conduire dans l’obscurité du désert, et même si les raisons de ce choix nous semblent peu claires, nous sommes obligés de l’accepter. Il est vrai que nos arguments parviennent rarement à faire entendre raison à nos chauffeurs.",
+     "Après quatre jours à Béréthé, il est temps de lever le camp, et de partir en direction du désert de l’Ennedi, au nord-est du pays. Il nous faudra près de trois jours de piste pour l’atteindre, durant lesquels nous faisons halte dans la sensible ville d’Abéché, plaque tournante du commerce avec le Soudan. La porte d’entrée du désert se nomme Fada. Cette petite ville héberge une antenne de l’OTT où nous ferons un arrêt pour passer la nuit. Les chauffeurs refusent de conduire dans l’obscurité du désert, et même si les raisons de ce choix nous semblent peu claires, nous sommes obligés de l’accepter. Il est vrai que nos arguments parviennent rarement à faire entendre raison à nos chauffeurs."
+    ]
+   },
+   {
+    "t": "large",
+    "photo": {
+     "src": "/photos/tchad-2017/tchad-2017-plaine-et-acacias-de-l-ennedi-g.webp",
+     "petit": {
+      "src": "/photos/tchad-2017/tchad-2017-plaine-et-acacias-de-l-ennedi-p.webp",
+      "width": 800
+     },
+     "w": 2048,
+     "h": 1152,
+     "alt": "Dune ridée au premier plan, plaine d’acacias et falaises de l’Ennedi à l’horizon",
+     "legende": ""
+    }
+   },
+   {
+    "t": "texte",
+    "p": [
      "Au réveil, les premiers dômes de grès orangé surgissent du sable chaud, suscitant notre enthousiasme. Mais il faut d’abord effectuer les démarches administratives habituelles. Nous rencontrons la plupart du temps des hommes politiques incompétents car très souvent installés là par favoritisme. Mais le gouverneur de l’Ennedi tient au contraire un discours réfléchi sur l’avenir de sa région. Il en a compris le potentiel touristique, mais assiste désemparé aux premières manifestations du changement climatique : la région de la Guelta d’Archeï s’assèche, et les arbres dépérissent à vue d’œil, en raison de la raréfaction de l’eau. Ce qui remet en question tout l’art de vie local qui lui est étroitement relié."
     ]
    },
@@ -3590,6 +3640,33 @@
     ]
    },
    {
+    "t": "paire",
+    "photos": [
+     {
+      "src": "/photos/tchad-2017/tchad-2017-grimpeur-dans-un-mur-au-dessus-des-acacias-g.webp",
+      "petit": {
+       "src": "/photos/tchad-2017/tchad-2017-grimpeur-dans-un-mur-au-dessus-des-acacias-p.webp",
+       "width": 800
+      },
+      "w": 2048,
+      "h": 1368,
+      "alt": "Grimpeur dans un grand mur de grès, les acacias et les falaises de l’Ennedi derrière",
+      "legende": ""
+     },
+     {
+      "src": "/photos/tchad-2017/tchad-2017-grimpeur-vu-d-en-haut-g.webp",
+      "petit": {
+       "src": "/photos/tchad-2017/tchad-2017-grimpeur-vu-d-en-haut-p.webp",
+       "width": 534
+      },
+      "w": 1368,
+      "h": 2048,
+      "alt": "Grimpeur vu d’en haut dans une fissure de grès, le sable en dessous",
+      "legende": ""
+     }
+    ]
+   },
+   {
     "t": "large",
     "photo": {
      "src": "/photos/tchad-2017/tchad-2017-ouverture-dans-un-grand-mur-ocre-g.webp",
@@ -3613,6 +3690,20 @@
    {
     "t": "titre",
     "x": "Tours sculptées et retour mouvementé"
+   },
+   {
+    "t": "large",
+    "photo": {
+     "src": "/photos/tchad-2017/tchad-2017-tours-des-quarante-portes-g.webp",
+     "petit": {
+      "src": "/photos/tchad-2017/tchad-2017-tours-des-quarante-portes-p.webp",
+      "width": 800
+     },
+     "w": 2048,
+     "h": 1368,
+     "alt": "Tours de grès dressées au-dessus du sable, dans l’Ennedi",
+     "legende": ""
+    }
    },
    {
     "t": "duo",
@@ -3641,7 +3732,85 @@
     ]
    }
   ],
-  "galerie": [],
+  "galerie": [
+   {
+    "src": "/photos/tchad-2017/tchad-2017-coucher-de-soleil-entre-les-tours-g.webp",
+    "petit": {
+     "src": "/photos/tchad-2017/tchad-2017-coucher-de-soleil-entre-les-tours-p.webp",
+     "width": 800
+    },
+    "w": 2048,
+    "h": 1152,
+    "alt": "Le soleil se couche entre deux tours de grès",
+    "legende": ""
+   },
+   {
+    "src": "/photos/tchad-2017/tchad-2017-tour-de-gres-et-chaos-de-blocs-g.webp",
+    "petit": {
+     "src": "/photos/tchad-2017/tchad-2017-tour-de-gres-et-chaos-de-blocs-p.webp",
+     "width": 800
+    },
+    "w": 2048,
+    "h": 1369,
+    "alt": "Tour de grès au-dessus d’un chaos de blocs",
+    "legende": ""
+   },
+   {
+    "src": "/photos/tchad-2017/tchad-2017-grimpeur-sous-le-ciel-g.webp",
+    "petit": {
+     "src": "/photos/tchad-2017/tchad-2017-grimpeur-sous-le-ciel-p.webp",
+     "width": 534
+    },
+    "w": 1368,
+    "h": 2048,
+    "alt": "Grimpeur vu d’en bas, dans un mur de grès sous un ciel léger",
+    "legende": ""
+   },
+   {
+    "src": "/photos/tchad-2017/tchad-2017-soleil-rasant-sur-un-canyon-g.webp",
+    "petit": {
+     "src": "/photos/tchad-2017/tchad-2017-soleil-rasant-sur-un-canyon-p.webp",
+     "width": 800
+    },
+    "w": 2048,
+    "h": 1369,
+    "alt": "Soleil rasant sur un canyon ensablé",
+    "legende": ""
+   },
+   {
+    "src": "/photos/tchad-2017/tchad-2017-grimpeur-dans-les-blocs-de-granit-g.webp",
+    "petit": {
+     "src": "/photos/tchad-2017/tchad-2017-grimpeur-dans-les-blocs-de-granit-p.webp",
+     "width": 534
+    },
+    "w": 1368,
+    "h": 2048,
+    "alt": "Grimpeur minuscule entre deux grands blocs de granit",
+    "legende": ""
+   },
+   {
+    "src": "/photos/tchad-2017/tchad-2017-feu-au-pied-de-la-paroi-g.webp",
+    "petit": {
+     "src": "/photos/tchad-2017/tchad-2017-feu-au-pied-de-la-paroi-p.webp",
+     "width": 800
+    },
+    "w": 2048,
+    "h": 1369,
+    "alt": "Feu de camp au pied de la paroi, la nuit",
+    "legende": ""
+   },
+   {
+    "src": "/photos/tchad-2017/tchad-2017-derniere-lumiere-sur-les-tours-g.webp",
+    "petit": {
+     "src": "/photos/tchad-2017/tchad-2017-derniere-lumiere-sur-les-tours-p.webp",
+     "width": 800
+    },
+    "w": 2048,
+    "h": 1152,
+    "alt": "Dernière lumière derrière les tours",
+    "legende": ""
+   }
+  ],
   "credit": "Texte : Yann Borgnet, écrit pour le magazine Wider, 2018. Photos : © Yann Borgnet. Étienne Mouret a tiré de ce voyage un film, « Les Voleurs d’écho ».",
   "citation": "Il n’est pas lointain, il est là.",
   "suite": {
