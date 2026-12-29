@@ -14,11 +14,10 @@ const niveau = [
 ];
 ---
 <Page titre="Les Grandes Parois, voyages en escalade avec Yann Borgnet" description="Voyages et grandes voies avec un guide de haute montagne : Dolomites, Chamonix, Maroc, Espagne, Jordanie, Sardaigne. 6a minimum en second, deux grimpeurs par guide.">
-  <div class="ouverture">
-    <Dessin nom="accueil/sass-maor" class="fond" />
-    <p class="legende-voie">Oltre l’invisibile</p>
+  <div class="hero nuit accueil-photo">
+    <Photo src="/photos/sogno-d-eternita/sass-maor-cuspide-et-cima-della-madonna-matin-1600.jpg" petit={{ src: '/photos/sogno-d-eternita/sass-maor-cuspide-et-cima-della-madonna-matin-800.jpg', width: 800 }} alt="Le Sass Maor et la Cima della Madonna au premier soleil" w={1600} h={1067} zoom={false} class="hero-photo" />
     <EnTete />
-    <div class="titre">
+    <div class="hero-texte">
       <p class="sur">ALPES · MÉDITERRANÉE · DÉSERTS</p>
       <h1>LES GRANDES<br />PAROIS<span>EN ESCALADE</span></h1>
       <p class="sous">Pour ceux qui aiment les voyages verticaux</p>
@@ -43,6 +42,10 @@ const niveau = [
         <p><b>Aste, 2017.</b> <span>Et aussi Bonatti, Glacier Noir, Tour des Fiz, Vercors, Alpine Line, Cassin, High Sierra, Livanos.</span></p>
         <a class="fleche" href={lien('traversees/')}>Toutes les traversées →</a>
       </div>
+      <a class="bande-photo" href={lien('traversees/x-sierra-californie-2016/')}>
+        <Photo src="/photos/x-sierra/2016-08-02-yosemite-half-dome-fumees-2048.webp" petit={{ src: '/photos/x-sierra/2016-08-02-yosemite-half-dome-fumees-800.webp', width: 800 }} alt="Grimpeuse en rouge au-dessus d’un grand versant de granite, dans la High Sierra" w={2048} h={1365} zoom={false} />
+        <span><b>X-Sierra</b> Une dizaine de jours de marche et de grimpe en Californie, été 2016 <i>Lire le récit →</i></span>
+      </a>
     </section>
     <section class="bloc suite deux" id="niveau">
       <div><h2>Faut-il être fort ?</h2><p class="chapeau orange">Il faut surtout aimer quand c’est long.</p></div>
@@ -58,12 +61,15 @@ const niveau = [
         <a href={lien('voies-ouvertes/sogno-d-eternita/')}><Photo src="/photos/sogno-d-eternita/sass-maor-dalle-vue-sur-la-vallee-sogno-eternita-800.jpg" alt="Marco Gianola dans les dalles de Sogno d’eternità" w={800} h={535} zoom={false} /><h3>Sogno d’eternità</h3><p class="fiche">Août 2024, avec Marco Gianola<br />1 100 m, VII+/VIII- max, soutenu dans le VI+/VII</p><p>Deux jours, vingt-quatre longueurs, presque tout en dalle. Le rocher est excellent, sauf dans les quatre premières longueurs.</p><span class="fleche">Récit, topo et photos →</span></a>
       </div>
     </section>
-    <section class="bloc table">
+    <section class="bloc table table-photo">
+      <div>
       <p class="grand">Et après, linguine et risotto aux champignons à la Ritonda.</p>
       <p class="note">L’auberge des grimpeurs, au pied du Sass Maor, avec la photo de la face accrochée au mur.</p>
+      </div>
+      <figure><Photo src="/photos/sogno-d-eternita/sass-maor-refuge-del-velo-bieres-apres-ouverture-1600.jpg" petit={{ src: '/photos/sogno-d-eternita/sass-maor-refuge-del-velo-bieres-apres-ouverture-800.jpg', width: 800 }} alt="Bières en terrasse au refuge, les parois derrière" w={1600} h={1200} zoom={false} /><figcaption>Refuge del Velo, après l’ouverture de Sogno d’eternità.</figcaption></figure>
     </section>
     <section class="bloc suite deux guide" id="guide">
-      <h2>Yann Borgnet</h2>
+      <div><h2>Yann Borgnet</h2><figure class="guide-photo"><Photo src="/photos/sogno-d-eternita/sass-maor-sommet-2812-m-yann-borgnet-marco-gianola-1600.jpg" petit={{ src: '/photos/sogno-d-eternita/sass-maor-sommet-2812-m-yann-borgnet-marco-gianola-800.jpg', width: 800 }} alt="Yann Borgnet et Marco Gianola au sommet du Sass Maor" w={1600} h={1067} zoom={false} /><figcaption>Au sommet du Sass Maor avec Marco Gianola, août 2024.</figcaption></figure></div>
       <div><p class="lettre">Guide de haute montagne UIAGM et docteur en géographie. En 2015, j’ai traversé les Alpes en 161 jours, sans moteur. J’en ai gardé une obsession, le Sass Maor. L’hiver, je guide des raids à ski. Le reste du temps, je grimpe.</p><a class="fleche" href={liens.raids}>Voir Les Grands Raids à Ski ↗</a></div>
     </section>
   </main>
