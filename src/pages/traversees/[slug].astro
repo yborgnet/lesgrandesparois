@@ -47,7 +47,7 @@ const etapes = t.etapes as Etape[];
     </section>
   </main>
   <footer class="trav-fin nuit">
-    <div><p class="citation">{t.citation}</p><p class="note">{t.citationNote}</p></div>
+    <div><p class="citation">{t.citation}</p><p class="note">{t.citationNote}</p>{'recit' in t && <p class="boutons"><a class="bouton plein" href={lien(t.recit as string)}>Lire le récit</a></p>}</div>
     <nav aria-label="Autres traversées"><a class="suivante" href={lien(`traversees/${suivante.slug}/`)}>{suivante.nom} <i>→</i><span>Traversée suivante</span></a><a href={lien('traversees/')}>Toutes les traversées</a><a href={lien('#contact')}>Me contacter</a></nav>
     <p class="mention">Silhouettes stylisées et tracés schématiques. Ils ne remplacent pas un topo.</p>
   </footer>

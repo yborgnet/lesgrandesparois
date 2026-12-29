@@ -1,0 +1,90 @@
+---
+/** Récit X-Sierra (été 2016). Texte de Yann dans src/data/x-sierra.json, à ne pas réécrire ici.
+ *  Photos : seulement celles au filigrane « © Yann Borgnet », jamais recadrées pour garder le crédit. */
+import Page from '../../layouts/Page.astro';
+import EnTete from '../../components/EnTete.astro';
+import Dessin from '../../components/Dessin.astro';
+import Photo from '../../components/Photo.astro';
+import Visionneuse from '../../components/Visionneuse.astro';
+import { lien } from '../../data/site';
+import recit from '../../data/x-sierra.json';
+
+const t = (s: string) => s.replace(/ ([;:?!»])/g, '\u00a0$1');
+const p = recit.paragraphes.map(t);
+const [nom, sousTitre] = recit.titre.split(' : ');
+const ph = (fichier: string, h: number, alt: string, legende: string) => ({ src: `/photos/x-sierra/${fichier}-2048.webp`, petit: { src: `/photos/x-sierra/${fichier}-800.webp`, width: 800 }, w: 2048, h, alt, legende });
+const photos = {
+  ouverture: ph('2016-08-02-roosevelt-lake-coucher-soleil', 1365, 'Reflet presque symétrique des montagnes rocheuses dans l’eau calme de Roosevelt Lake', 'Roosevelt Lake au coucher du soleil, avant de rejoindre Tuolumne Meadows.'),
+  hulk: ph('2016-07-28-incredible-hulk-paroi', 1365, 'Aiguille et grandes parois de granite clair au-dessus d’une forêt de conifères, sous un ciel bleu', 'La paroi de l’Incredible Hulk.'),
+  positive: ph('2016-07-28-incredible-hulk-positive-vibration', 1365, 'Grimpeuse au milieu d’un grand mur de granite fissuré', 'Anaïs dans Positive Vibration, à l’Incredible Hulk.'),
+  mccabe: ph('2016-07-31-mccabe-lake-coucher-soleil', 1365, 'Soleil rasant entre les conifères au bord d’un lac entouré de granite', 'Coucher de soleil à McCabe Lake.'),
+  peche: ph('2016-10-20-mccabe-lake-peche-barbecue', 1152, 'Lac calme bordé de pins, crêtes orangées reflétées dans l’eau', 'McCabe Lake, le lac de la pêche et du barbecue partagé.'),
+  flore: ph('2016-07-29-high-sierra-flore', 1365, 'Fleurs roses au ras du sol', 'Fleurs de la High Sierra.'),
+  roosevelt: ph('2016-07-31-roosevelt-lake-bivouac', 1366, 'Sommets de granite éclairés par les premiers rayons au-dessus d’un lac encore sombre', 'Lever de soleil depuis Roosevelt Lake, juste avant la face sud-ouest du mont Conness.'),
+  conness: ph('2016-09-07-conness-lever-soleil', 1365, 'Le soleil apparaît derrière l’arête du mont Conness, au-dessus d’un alpage parsemé de blocs', 'Lever de soleil sur le mont Conness.'),
+  halfDome: ph('2016-08-02-yosemite-half-dome-fumees', 1365, 'Grimpeuse en rouge au-dessus d’un grand versant de granite, les montagnes du Yosemite à l’horizon', 'Vue sur le Yosemite et Half Dome, un jour de fumées d’incendie.'),
+};
+type P = (typeof photos)['hulk'];
+---
+<Page titre="X-Sierra 2016 – Traversée en marche et grimpe | Yann Borgnet" description="Récit d’une traversée estivale de la High Sierra californienne : dix jours hors sentier, grandes voies sur l’Incredible Hulk et le mont Conness, bivouacs et rencontres jusqu’à Yosemite." image="/photos/x-sierra/2016-08-02-roosevelt-lake-coucher-soleil-2048.webp">
+  <div class="nuit">
+    <EnTete actif="traversees" />
+    <div class="trav-titre xs-titre">
+      <div><p class="sur">RÉCIT</p><h1>{nom}<span class="xs-deux-points"> :</span> <span class="xs-sous">{sousTitre}</span></h1></div>
+      <div><p class="fiche"><b>Une dizaine de jours</b>, été 2016<br />Avec Anaïs Aquioupou</p></div>
+      <Dessin nom="traversees/high-sierra" />
+    </div>
+    <figure class="xs-pleine"><Photo {...photos.ouverture} zoom={false} /><figcaption>{photos.ouverture.legende}</figcaption></figure>
+  </div>
+  <main class="xs">
+    <div class="xs-texte"><p class="xs-entree">{p[0]}</p><p>{p[1]}</p></div>
+    <figure class="xs-large"><Photo {...photos.hulk} sizes="(min-width:1300px) 1200px, 100vw" /><figcaption>{photos.hulk.legende}</figcaption></figure>
+    <div class="xs-duo"><p>{p[2]}</p><figure><Photo {...photos.positive} sizes="(min-width:900px) 55vw, 100vw" /><figcaption>{photos.positive.legende}</figcaption></figure></div>
+    <div class="xs-texte"><p>{p[3]}</p></div>
+    <div class="xs-paire">
+      {([photos.peche, photos.mccabe] as P[]).map((x) => <figure style={`--r:${x.w / x.h}`}><Photo {...x} sizes="(min-width:900px) 50vw, 100vw" /><figcaption>{x.legende}</figcaption></figure>)}
+    </div>
+    <figure class="xs-large"><Photo {...photos.roosevelt} sizes="(min-width:1300px) 1200px, 100vw" /><figcaption>{photos.roosevelt.legende}</figcaption></figure>
+    <h2>{recit.intertitre}</h2>
+    <div class="xs-duo inverse"><div><p>{p[4]}</p><p>{p[5]}</p></div><figure><Photo {...photos.halfDome} sizes="(min-width:900px) 55vw, 100vw" /><figcaption>{photos.halfDome.legende}</figcaption></figure></div>
+    <div class="xs-paire">
+      {([photos.flore, photos.conness] as P[]).map((x) => <figure style={`--r:${x.w / x.h}`}><Photo {...x} sizes="(min-width:900px) 50vw, 100vw" /><figcaption>{x.legende}</figcaption></figure>)}
+    </div>
+    <div class="xs-texte"><p>{p[6]}</p></div>
+    <p class="note xs-credit">Photos : Yann Borgnet.</p>
+  </main>
+  <footer class="trav-fin nuit">
+    <div><p class="citation">D’Incredible Hulk à Tuolumne Meadows, étape par étape.</p></div>
+    <nav aria-label="Autres traversées"><a class="suivante" href={lien('traversees/high-sierra/')}>High Sierra <i>→</i><span>La traversée en dessins</span></a><a href={lien('traversees/')}>Toutes les traversées</a><a href={lien('#contact')}>Me contacter</a></nav>
+  </footer>
+  <Visionneuse />
+</Page>
+
+<style is:global>
+.xs-titre h1{line-height:1}
+.xs-titre .xs-sous{display:block;font:italic 400 clamp(26px,3vw,44px)/1.12 Newsreader,serif;letter-spacing:0;margin-top:18px;max-width:18em}
+.xs-deux-points{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+.xs-pleine{margin:0}.xs-pleine img{display:block;width:100%;height:auto}
+.xs figure{margin:0}.xs .photo,.xs .photo img{display:block;width:100%;height:auto;aspect-ratio:auto}
+.xs figcaption,.xs-pleine figcaption{font-size:14px;line-height:1.45;margin-top:10px;opacity:.72}
+.xs-pleine figcaption{margin:0;padding:12px 24px 20px}
+.xs{display:grid;gap:56px;padding:56px 24px 72px}
+.xs>*{min-width:0}
+.xs p:not(.note){font:400 19px/1.62 Newsreader,serif;margin:0}
+.xs p.xs-entree:not(.note){font-size:23px;line-height:1.48}
+.xs-texte,.xs-duo>div{display:grid;gap:1.1em;align-content:start}
+.xs h2{margin:24px 0 -20px}
+.xs-duo,.xs-paire{display:grid;gap:28px}
+.xs-credit{margin:0}
+@media (min-width:900px){
+.xs{gap:104px;padding:112px clamp(40px,5vw,72px) 120px;max-width:1344px;margin:0 auto}
+.xs p:not(.note){font-size:21px}.xs p.xs-entree:not(.note){font-size:29px;line-height:1.42}
+.xs-texte{max-width:720px;margin-left:calc((100% - 720px)/2)}
+.xs-large{width:100%}
+.xs-duo{grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(40px,5vw,72px);align-items:start}
+.xs-duo.inverse{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.xs-paire{display:flex;gap:24px}.xs-paire figure{flex:var(--r) 1 0}
+.xs h2{margin:0 0 -56px;max-width:none}
+.xs-pleine figcaption{padding:14px clamp(40px,5vw,72px) 24px}
+}
+</style>
