@@ -473,3 +473,32 @@ html{overflow-x:clip}
 .parois .fond{bottom:0;height:auto}
 .parois-titre{top:10vw;right:auto}
 }
+
+/* Accueil : encarts Désert et Méditerranée */
+.horizon{padding-bottom:64px}
+.horizon.mer{padding-bottom:72px}
+.horizon-photo{position:relative;overflow:hidden}
+.horizon-photo img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;object-position:10% 40%}
+.mer .horizon-photo img{object-position:46% center}
+.horizon-photo::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,11,10,0) 38%,rgba(11,11,10,.78) 74%,var(--encre) 100%)}
+.horizon-photo>div{position:absolute;z-index:1;left:var(--marge);right:var(--marge);bottom:20px;display:grid;gap:14px}
+.terres{display:grid;gap:44px;padding:32px var(--marge) 0}
+.terres>*{display:grid;gap:10px;align-content:start}
+.terres img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;margin-bottom:8px}
+.terres h3{font:italic 400 32px/1.05 Newsreader,serif;color:var(--accent)}
+.terres.quatre{gap:0}
+.terres.quatre>*{padding:20px 0;border-top:1px solid var(--filet)}
+@media (min-width:900px){
+.horizon{padding-bottom:clamp(80px,9vw,128px)}
+.horizon-photo img{aspect-ratio:auto;height:min(82vh,56vw);object-position:center 30%}
+.mer .horizon-photo img{object-position:center 45%}
+.horizon-photo::after{background:linear-gradient(270deg,rgba(11,11,10,.6) 0,rgba(11,11,10,0) 60%),linear-gradient(180deg,rgba(11,11,10,0) 60%,var(--encre) 100%)}
+.horizon-photo>div{left:auto;right:max(var(--marge),calc((100vw - 1440px)/2 + 72px));bottom:72px;width:min(560px,42vw);gap:22px}
+.horizon-photo h2{font-size:clamp(56px,6vw,92px)}
+.terres{gap:clamp(28px,3vw,48px);padding:48px max(var(--marge),calc((100vw - 1440px)/2 + 72px)) 0}
+.terres>*{gap:14px;font-size:18px}
+.terres h3{font-size:46px}
+.terres.trois{grid-template-columns:repeat(3,minmax(0,1fr))}
+.terres.quatre{grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(28px,3vw,48px)}
+.terres.quatre h3{font-size:38px}
+}

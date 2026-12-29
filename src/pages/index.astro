@@ -34,7 +34,30 @@ const niveau = [
       <a class="photo" href={lien('voyages/sardaigne/')} aria-label="Voyage en Sardaigne, automne 2027"><Photo src="/photos/sardaigne/pedra-longa-escalade-au-bord-de-la-mer-1600.jpg" petit={{ src: '/photos/sardaigne/pedra-longa-escalade-au-bord-de-la-mer-800.jpg', width: 800 }} alt="Grimpeuse à Pedra Longa, la mer juste en dessous" w={1600} h={900} zoom={false} sizes="(min-width:900px) 55vw, 100vw" /></a>
       <div><p class="sur">PROCHAIN VOYAGE, AUTOMNE 2027</p><h2>Sardaigne</h2><p class="chapeau">Grandes voies entre mer et Supramonte.</p><p class="fiche">8 jours, trois camps de base, deux grimpeurs maximum.<br />Voies autour de 6b, 6c.</p><a class="fleche" href={lien('voyages/sardaigne/')}>Voir le voyage →</a></div>
     </section>
-    <section class="bloc suite deux" id="niveau">
+    <section class="nuit horizon desert" id="desert">
+      <div class="horizon-photo">
+        <Photo src="/photos/tchad-2017/tchad-grimpeur-face-aux-tours-de-l-ennedi-2000.jpg" petit={{ src: '/photos/tchad-2017/tchad-grimpeur-face-aux-tours-de-l-ennedi-1000.jpg', width: 1000 }} alt="Grimpeur au sommet d’une tour de grès, face aux parois de l’Ennedi, Tchad" w={2000} h={1082} zoom={false} />
+        <div><h2>Désert</h2><p class="chapeau">Il n’est pas lointain, il est là. Il sert à la fois de route, de camp de base, de chemins d’approche et de retour.</p></div>
+      </div>
+      <div class="terres trois">
+        <article><Photo src="/photos/jordanie-2016/jordanie-relais-au-dessus-du-sable-wadi-rum-1200.jpg" petit={{ src: '/photos/jordanie-2016/jordanie-relais-au-dessus-du-sable-wadi-rum-700.jpg', width: 700 }} alt="Une grimpeuse et un grimpeur bédouin rient au relais, le sable du Wadi Rum en dessous" w={1200} h={1800} zoom={false} sizes="(min-width:900px) 30vw, 100vw" /><h3>Jordanie</h3><p class="fiche">Wadi Rum, avril et mai 2016</p><p>Trois semaines chez Sabbah Eid, dans le village de Rum. De longues journées, qui démarraient avant l’aube et s’achevaient après l’appel du muezzin.</p></article>
+        <article><Photo src="/photos/taghia/taghia-grande-voie-au-dessus-de-l-oued-980.jpg" petit={{ src: '/photos/taghia/taghia-grande-voie-au-dessus-de-l-oued-700.jpg', width: 700 }} alt="Deux grimpeurs dans une paroi rouge de Taghia, l’oued loin en dessous" w={980} h={1225} zoom={false} sizes="(min-width:900px) 30vw, 100vw" /><h3>Maroc</h3><p class="fiche">Taghia, Haut Atlas, mai 2018</p><p>Des gorges, de grandes parois rouges et l’oued tout en bas.</p></article>
+        <article><Photo src="/photos/tchad-2017/tchad-fissure-dans-le-gres-de-l-ennedi-1200.jpg" petit={{ src: '/photos/tchad-2017/tchad-fissure-dans-le-gres-de-l-ennedi-700.jpg', width: 700 }} alt="Grimpeur dans une fissure de grès orange, Tchad" w={1200} h={1583} zoom={false} sizes="(min-width:900px) 30vw, 100vw" /><h3>Tchad</h3><p class="fiche">Guéra et Ennedi, février 2017</p><p>Béréthé, la Guelta d’Archeï, les Quarante Portes. Tout reste à faire, nous ouvrons plusieurs lignes par jour.</p></article>
+      </div>
+    </section>
+    <section class="nuit horizon mer" id="mediterranee">
+      <div class="horizon-photo">
+        <Photo src="/photos/sardaigne/cala-gonone-escalade-au-dessus-de-la-mer-turquoise-1600.jpg" petit={{ src: '/photos/sardaigne/cala-gonone-escalade-au-dessus-de-la-mer-turquoise-800.jpg', width: 800 }} alt="Grimpeur au-dessus de la mer turquoise à Cala Gonone, Sardaigne" w={1600} h={900} zoom={false} />
+        <div><h2>Méditerranée</h2><p class="chapeau">L’infini de l’horizon marin effraie le grimpeur, qui reste prudemment sur la terre ferme et verticale.</p></div>
+      </div>
+      <div class="terres quatre">
+        <article><h3>Maroc</h3><p class="fiche">Taghia</p><p>De l’autre côté de la mer, les grandes parois de l’Atlas.</p></article>
+        <a href={lien('traversees/livanos-dolomites-2018/')}><h3>Calanques</h3><p class="fiche">Marseille</p><p>Sur les traces de Georges Livanos, dit « le Grec », avant celles des Dolomites.</p><span class="fleche">Lire le récit →</span></a>
+        <a href={lien('voyages/sardaigne/')}><h3>Sardaigne</h3><p class="fiche">Entre mer et Supramonte</p><p>Prochain voyage, automne 2027.</p><span class="fleche">Voir le voyage →</span></a>
+        <a href={lien('traversees/alpine-line-2015/')}><h3>Corse</h3><p class="fiche">Paglia Orba et Monte Cinto, hiver 2015</p><p>Les premiers sommets d’Alpine Line, avec Yoann Joly.</p><span class="fleche">Lire le récit →</span></a>
+      </div>
+    </section>
+    <section class="bloc deux" id="niveau">
       <div><h2>Faut-il grimper dans le 8 ?</h2><p class="chapeau orange">Il faut surtout aimer quand c’est long !</p></div>
       <dl>{niveau.map(([t, p]) => <div><dt>{t}</dt><dd>{p}</dd></div>)}</dl>
     </section>
