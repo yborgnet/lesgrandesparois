@@ -2426,5 +2426,766 @@
   ],
   "galerie": [],
   "credit": "Texte : Yann Borgnet, publié sur son blog My Routes le 12 juin 2010. Photos du Parmelan : Alain Borgnet. Film « Bornes to be wild » de Bruno Peyronnet."
+ },
+ "jordanie-wadi-rum-2016": {
+  "traversee": null,
+  "rubrique": "voyages",
+  "sur": "RÉCIT, PRINTEMPS 2016",
+  "nom": "Jordanie",
+  "sous": "Wadi Rum",
+  "cles": "Trois semaines dans le désert, avec Anaïs Aquioupou",
+  "titre": "Jordanie 2016, trois semaines de grandes voies au Wadi Rum | Yann Borgnet",
+  "description": "Récit de trois semaines d’escalade au Wadi Rum, au printemps 2016 : La Guerre Sainte, Rock Fascination, No way for Ibex, Inshallah Factor, et la vie au village de Rum.",
+  "hero": {
+   "src": "/photos/jordanie-2016/jordanie-2016-grimpeur-au-dessus-du-village-de-rum-g.webp",
+   "petit": {
+    "src": "/photos/jordanie-2016/jordanie-2016-grimpeur-au-dessus-du-village-de-rum-p.webp",
+    "width": 800
+   },
+   "w": 2048,
+   "h": 1366,
+   "alt": "Grimpeur dans une arête de grès au-dessus du village de Rum",
+   "legende": ""
+  },
+  "blocs": [
+   {
+    "t": "texte",
+    "p": [
+     "La Jordanie, dans l’œil du cyclone de malheureux conflits meurtriers, nous a ouvert ses portes pour trois semaines d’un voyage dont on se souviendra longtemps. Le dépaysement du désert, l’accueil de ce formidable peuple bédouin et le potentiel extraordinaire pour l’escalade ont été les principaux ingrédients d’une très belle aventure.",
+     "Même les courtes journées de repos étaient remplies d’un sacré programme : snorkeling dans la magnifique barrière de corail de la mer Rouge, à quelques encablures de l’Arabie saoudite, de l’Égypte et d’Israël, visite de la cité antique de Petra, où un travail titanesque a permis de tailler d’imposants bâtiments dans le grès local, et apesanteur dans l’étonnante mer Morte. Ainsi, bien plus qu’un simple trip de grimpe, nous avons vécu un vrai voyage, en immersion dans une culture locale bien différente de la nôtre."
+    ]
+   },
+   {
+    "t": "large",
+    "photo": {
+     "src": "/photos/jordanie-2016/jordanie-2016-desert-et-massifs-du-wadi-rum-g.webp",
+     "petit": {
+      "src": "/photos/jordanie-2016/jordanie-2016-desert-et-massifs-du-wadi-rum-p.webp",
+      "width": 800
+     },
+     "w": 2048,
+     "h": 1365,
+     "alt": "Massifs de grès et désert du Wadi Rum dans la lumière du soir",
+     "legende": ""
+    }
+   },
+   {
+    "t": "titre",
+    "x": "Au village de Rum"
+   },
+   {
+    "t": "duo",
+    "p": [
+     "Grâce à notre ami mi-français mi-bédouin Philippe Brass, nous atterrissons dans la maison de Sabbah Eid, premier Bédouin à avoir rallié la cime de l’imposant Nassrani Nord, qui surplombe le paisible village de Rum. Il est 2 h du matin, et nous venons de faire 4 h de taxi depuis Amman, ponctuées de pauses thé. Eid, le fils aîné, nous pose deux matelas sur un sol poussiéreux et nous montre la petite dépendance qui fera office de salle de bain, de douche et de toilettes.",
+     "Évidemment, nous revoyons à la baisse nos standards d’hygiène et de confort : le trou ne semble pas s’évacuer, et l’odeur qui s’en dégage donne un cachet certain au lieu. À peine arrivés, nous sommes plongés dans le bain si j’ose dire, tout en étant heureux de partager ce mode de vie simple, loin des confortables camps de touristes installés dans le désert, proposant même des douches chaudes !"
+    ],
+    "photo": {
+     "src": "/photos/jordanie-2016/jordanie-2016-the-dans-le-desert-g.webp",
+     "petit": {
+      "src": "/photos/jordanie-2016/jordanie-2016-the-dans-le-desert-p.webp",
+      "width": 800
+     },
+     "w": 2048,
+     "h": 1365,
+     "alt": "Préparation du thé sur un feu de brindilles, devant une tente bédouine",
+     "legende": "Quelques brindilles dans le sable suffisent."
+    },
+    "inverse": false
+   },
+   {
+    "t": "texte",
+    "p": [
+     "Ce qui me paraît bien différent à notre arrivée me semble normal après trois semaines de voyage. C’est à présent notre confort qui me paraît superflu ! J’aime cette simplicité matérielle de vie. L’important est ailleurs. J’ai l’impression que nos vies occidentales sont ainsi vécues car nous n’avons pas beaucoup le choix, les tentations sont grandes d’acquérir et de posséder toujours mieux, toujours plus.",
+     "D’ailleurs, les nombreux petits markets du village ne proposent que le strict nécessaire « vital », et en premier lieu des batteries de théières de toutes tailles, pour la préparation du fameux « whisky bédouin », comme ils aiment l’appeler. Quelques brindilles dans le sable suffisent à préparer cette boisson. Bien plus que le simple acte de se réhydrater, le « chai » représente un médiateur de partage et de rencontre. Il est offert à tout le monde, et à toute heure !"
+    ]
+   },
+   {
+    "t": "large",
+    "photo": {
+     "src": "/photos/jordanie-2016/jordanie-2016-feu-et-theiere-la-nuit-g.webp",
+     "petit": {
+      "src": "/photos/jordanie-2016/jordanie-2016-feu-et-theiere-la-nuit-p.webp",
+      "width": 800
+     },
+     "w": 2048,
+     "h": 1365,
+     "alt": "Deux jeunes Bédouins autour du feu et de la théière, la nuit",
+     "legende": "Le « whisky bédouin », à toute heure."
+    }
+   },
+   {
+    "t": "paire",
+    "photos": [
+     {
+      "src": "/photos/jordanie-2016/jordanie-2016-village-de-rum-a-la-tombee-du-jour-g.webp",
+      "petit": {
+       "src": "/photos/jordanie-2016/jordanie-2016-village-de-rum-a-la-tombee-du-jour-p.webp",
+       "width": 800
+      },
+      "w": 2048,
+      "h": 1152,
+      "alt": "Le village de Rum vu d’en haut, à la tombée du jour",
+      "legende": ""
+     },
+     {
+      "src": "/photos/jordanie-2016/jordanie-2016-repas-de-fete-dans-le-desert-g.webp",
+      "petit": {
+       "src": "/photos/jordanie-2016/jordanie-2016-repas-de-fete-dans-le-desert-p.webp",
+       "width": 800
+      },
+      "w": 2048,
+      "h": 1365,
+      "alt": "Grands plats de riz et de viande partagés dans le désert",
+      "legende": ""
+     }
+    ]
+   },
+   {
+    "t": "titre",
+    "x": "Le sable"
+   },
+   {
+    "t": "duo",
+    "p": [
+     "Venons-en au but premier de ce voyage : l’escalade. Tous ceux avec qui l’on a parlé Jordanie avant de partir évoquent le sable. Celui du désert, bien sûr, mais aussi celui des parois de grès : la gomme du chausson qui crisse sur le rocher, la préhension fuyante. J’ai ces images dans la tête : celle d’une paroi qui se délite un peu plus à chaque passage !",
+     "Heureusement, les premières voies font évoluer ces idées partiellement fausses : il y a aussi du rocher « béton » en Jordanie. D’ailleurs, plus il est foncé, plus il est résistant. Cela ne nous empêchera pas d’avoir une confiance tout à fait relative dans le rocher : les doigts d’une main ne suffisent d’ailleurs pas à comptabiliser le nombre de prises cassées."
+    ],
+    "photo": {
+     "src": "/photos/jordanie-2016/jordanie-2016-grimpeur-dans-un-diedre-de-gres-g.webp",
+     "petit": {
+      "src": "/photos/jordanie-2016/jordanie-2016-grimpeur-dans-un-diedre-de-gres-p.webp",
+      "width": 800
+     },
+     "w": 2048,
+     "h": 1538,
+     "alt": "Grimpeur en opposition dans un dièdre de grès",
+     "legende": ""
+    },
+    "inverse": true
+   },
+   {
+    "t": "paire",
+    "photos": [
+     {
+      "src": "/photos/jordanie-2016/jordanie-2016-grimpeur-a-contre-jour-g.webp",
+      "petit": {
+       "src": "/photos/jordanie-2016/jordanie-2016-grimpeur-a-contre-jour-p.webp",
+       "width": 800
+      },
+      "w": 2048,
+      "h": 1538,
+      "alt": "Grimpeur à contre-jour dans un mur de grès rouge",
+      "legende": ""
+     },
+     {
+      "src": "/photos/jordanie-2016/jordanie-2016-grand-ecart-dans-un-diedre-g.webp",
+      "petit": {
+       "src": "/photos/jordanie-2016/jordanie-2016-grand-ecart-dans-un-diedre-p.webp",
+       "width": 800
+      },
+      "w": 2048,
+      "h": 1538,
+      "alt": "Grand écart entre les deux faces d’un dièdre",
+      "legende": ""
+     }
+    ]
+   },
+   {
+    "t": "texte",
+    "p": [
+     "Souvent sans conséquence, je me suis fait une fois une bonne frayeur. C’était dans la masterpiece de la célèbre cordée Precht/Haupolter : « No way for Ibex », comprenez « passage impossible pour le chamois local », pourtant doté d’une agilité hors pair dans ce type de terrain. Autant dire un beau morceau d’escalade, décrit sur le topo grâce à l’échelle de cotation UIAA, qui réserve souvent de belles surprises !",
+     "Quelques mètres au-dessus de la grande terrasse du relais, je parviens enfin à mettre un micro-coinceur. Il ne m’inspire qu’à moitié, mais je n’ai pas d’autre choix. Sans être extrême, la grimpe est néanmoins soutenue, mais j’ai assez de marge pour assurer. Suit un petit réta où je dois charger un pied qui semble sain. Moins d’une seconde passe entre le moment où je commence à pousser sur cet appui et celui où je me retrouve pendu quelques mètres en contrebas, juste au-dessus de la vire. Entre-temps, j’ai eu le temps de penser à ce mauvais coinceur, à cette grande terrasse moyennement accueillante depuis le haut, et de pousser un cri aigu et strident qui a bien fait rire Ana, après coup ! Mon coinceur a tenu, et il est à présent si bien coincé qu’il restera en place ad vitam æternam !"
+    ]
+   },
+   {
+    "t": "titre",
+    "x": "Les lignes de fissures"
+   },
+   {
+    "t": "texte",
+    "p": [
+     "On peut dire qu’il y a trois grands types de voies en Jordanie. Les incontournables sont des voies classiques, souvent de magnifiques lignes de fissures, qui se descendent en rappel sur des relais béton. De quoi passer de belles journées de grimpe sans se mettre la pression, seulement pour la beauté intrinsèque du geste. Ainsi, nous grimperons les short climbs du Jebel Rum, Goldfinger (D+, 6a) et Inferno (TD, 6b, 150 m). Avec une approche un peu plus complexe, et une bonne entrée en matière quant à la découverte des méandres jordaniens, il y a la magnifique Beauty (TD-, 6a, 150 m), et sa voisine Alan and his perverse frog (TD+, 6a+, 150 m).",
+     "Confiants, nous sommes partis le deuxième jour du voyage pour réaliser l’ascension de ces voies. Lorsque quatre heures plus tard nous nous retrouvons de l’autre côté de l’imposant massif Ishrin, nous comprenons qu’il est bon d’étudier à deux fois le topo, de croiser les informations, et de se renseigner auprès des locaux ! S’ensuivront deux heures de marche dans le désert, sous un soleil de plomb, pour contourner le massif par le sud et rentrer au village."
+    ]
+   },
+   {
+    "t": "large",
+    "photo": {
+     "src": "/photos/jordanie-2016/jordanie-2016-grande-fissure-verticale-g.webp",
+     "petit": {
+      "src": "/photos/jordanie-2016/jordanie-2016-grande-fissure-verticale-p.webp",
+      "width": 800
+     },
+     "w": 2048,
+     "h": 1538,
+     "alt": "Un grimpeur minuscule dans une fissure qui fend toute la paroi",
+     "legende": ""
+    }
+   },
+   {
+    "t": "duo",
+    "p": [
+     "Un peu plus longue, mais toujours aussi pure, nous avons remonté la magnifique ligne de fissure de Lionheart (ED-, 6b, 350 m) à Abu Aina. Chaque jour, nous apprenons beaucoup dans ce terrain bien différent de celui auquel nous sommes habituellement confrontés dans les Alpes.",
+     "Le grès est un rocher à la fois tendre et très abrasif. Les cordes y glissent mal, et je n’ai jamais autant coincé de rappels que lors de ces quinze jours. À mesure du passage et des cordes qui frottent, des gorges se creusent, qui deviennent de parfaits pièges à nœuds."
+    ],
+    "photo": {
+     "src": "/photos/jordanie-2016/jordanie-2016-grimpeuse-dans-une-fissure-g.webp",
+     "petit": {
+      "src": "/photos/jordanie-2016/jordanie-2016-grimpeuse-dans-une-fissure-p.webp",
+      "width": 533
+     },
+     "w": 1366,
+     "h": 2048,
+     "alt": "Grimpeuse dans une fissure, le pied de la paroi loin en dessous",
+     "legende": ""
+    },
+    "inverse": false
+   },
+   {
+    "t": "titre",
+    "x": "« I don’t trust rope »"
+   },
+   {
+    "t": "duo",
+    "p": [
+     "Enfin, à quelques encablures du village se trouve la splendide vallée de Barrah, qui compte de nombreuses lignes de fissures parmi les plus pures de Rum. Nous ne concevions pas ce voyage sans partager quelques voies avec les Bédouins. À la question « Do you climb with rope? », nous obtenions toujours la même réponse : « I don’t trust rope ».",
+     "Les Bédouins sont tous de très bons grimpeurs. Ils développent cette habileté-là très jeunes, et la mettent en pratique pour aller récupérer les troupeaux de chèvres, mais aussi pour le simple plaisir de grimper. Eid, Sabbah et Mafale sont de jeunes guides du désert, et des étincelles illuminent leurs yeux lorsqu’on leur propose d’aller grimper quelques belles fissures. Enfiler un baudrier, chausser des chaussons et porter un casque sont de grandes premières pour eux."
+    ],
+    "photo": {
+     "src": "/photos/jordanie-2016/jordanie-2016-relais-avec-un-guide-du-desert-g.webp",
+     "petit": {
+      "src": "/photos/jordanie-2016/jordanie-2016-relais-avec-un-guide-du-desert-p.webp",
+      "width": 533
+     },
+     "w": 1366,
+     "h": 2048,
+     "alt": "Une grimpeuse et un grimpeur bédouin rient au relais",
+     "legende": ""
+    },
+    "inverse": true
+   },
+   {
+    "t": "texte",
+    "p": [
+     "Dès les premiers mouvements, on sent une disposition naturelle pour l’univers vertical. Nous grimperons ainsi les fissures ultimes de Merlin’s Wand (TD, 6a+, 150 m) et de Sundown (TD, 6a, 150 m), ainsi que le magnifique livre ouvert des Rumeurs de la pluie (D+, 5c, 150 m). Le plus dur sera sûrement de se pendre dans le baudrier pour descendre en rappel. Là, la confiance dans le matériel n’est plus. À maintes reprises, ils nous demanderont si le relais est costaud !"
+    ]
+   },
+   {
+    "t": "duo",
+    "p": [
+     "En échange, nous prendrons le volant du Land Cruiser pour une initiation à la conduite dans le désert. Ici, le permis de conduire est tacitement obtenu lorsque les jambes sont assez grandes pour toucher la pédale d’accélérateur ! Autant dire que l’on avait pas mal de choses à apprendre !"
+    ],
+    "photo": {
+     "src": "/photos/jordanie-2016/jordanie-2016-au-volant-du-land-cruiser-g.webp",
+     "petit": {
+      "src": "/photos/jordanie-2016/jordanie-2016-au-volant-du-land-cruiser-p.webp",
+      "width": 800
+     },
+     "w": 2048,
+     "h": 1538,
+     "alt": "Au volant du Land Cruiser dans le désert",
+     "legende": ""
+    },
+    "inverse": false
+   },
+   {
+    "t": "titre",
+    "x": "La Guerre Sainte"
+   },
+   {
+    "t": "duo",
+    "p": [
+     "Plus longues et entièrement équipées, une deuxième catégorie de voies permet de grimper à Rum en gardant un niveau d’engagement limité. Ainsi, nous avons eu la chance de grimper « La Guerre Sainte » (ED+, 7b+, 450 m), qui remonte le très raide et compact mur de la face est du Nassrani Nord. Souvent nommée « Jihad » par les Bédouins, et connue par eux comme étant l’une des voies les plus dures de Rum, elle a été équipée en 2000 par une forte équipe conduite par Arnaud Petit, et propose douze longueurs très soutenues dans le 6b/c, dont quatre entre le 7a+ et le 7b+.",
+     "Moins classe, mais néanmoins très belle, la voie « Raid mit the Camel » (ED+, 7a, 450 m) remonte l’imposante face est du Jebel Rum. Elle comporte notamment le mythique passage du Chameau : une impressionnante écaille décollée qu’il s’agit de remonter."
+    ],
+    "photo": {
+     "src": "/photos/jordanie-2016/jordanie-2016-grimpeuse-au-dessus-du-sable-rouge-g.webp",
+     "petit": {
+      "src": "/photos/jordanie-2016/jordanie-2016-grimpeuse-au-dessus-du-sable-rouge-p.webp",
+      "width": 800
+     },
+     "w": 2048,
+     "h": 1366,
+     "alt": "Grimpeuse dans un mur de grès, le sable rouge en dessous",
+     "legende": ""
+    },
+    "inverse": true
+   },
+   {
+    "t": "paire",
+    "photos": [
+     {
+      "src": "/photos/jordanie-2016/jordanie-2016-traversee-dans-une-grande-paroi-g.webp",
+      "petit": {
+       "src": "/photos/jordanie-2016/jordanie-2016-traversee-dans-une-grande-paroi-p.webp",
+       "width": 800
+      },
+      "w": 2048,
+      "h": 1538,
+      "alt": "Traversée au milieu d’une grande paroi dorée",
+      "legende": ""
+     },
+     {
+      "src": "/photos/jordanie-2016/jordanie-2016-sourire-au-relais-g.webp",
+      "petit": {
+       "src": "/photos/jordanie-2016/jordanie-2016-sourire-au-relais-p.webp",
+       "width": 800
+      },
+      "w": 2048,
+      "h": 1366,
+      "alt": "Grimpeuse souriante à l’arrivée au relais",
+      "legende": ""
+     }
+    ]
+   },
+   {
+    "t": "titre",
+    "x": "Avant l’aube, après le muezzin"
+   },
+   {
+    "t": "duo",
+    "p": [
+     "L’engagement caractérise le dernier type d’itinéraires de l’escalade jordanienne : des voies longues, dépourvues d’équipement, qui parcourent d’impressionnantes faces, et dont les descentes sont toujours interminables et complexes. Toutes ces escalades nous ont demandé de longues journées, qui démarraient avant l’aube, et s’achevaient après l’appel du muezzin annonçant le coucher du soleil…",
+     "L’Autrichien Albert Precht a été très actif dans les années 1990 et a laissé de nombreux itinéraires d’ampleur. Avec une éthique rigoureuse interdisant l’usage de spits, un engagement total, et une fascinante intelligence d’ouverture, il a ouvert pléthore de voies à la journée (!!!), aujourd’hui devenues de véritables mythes de l’escalade jordanienne."
+    ],
+    "photo": {
+     "src": "/photos/jordanie-2016/jordanie-2016-descente-dans-un-couloir-de-gres-g.webp",
+     "petit": {
+      "src": "/photos/jordanie-2016/jordanie-2016-descente-dans-un-couloir-de-gres-p.webp",
+      "width": 533
+     },
+     "w": 1366,
+     "h": 2048,
+     "alt": "Descente dans un couloir de grès poli, le désert au fond",
+     "legende": "Des descentes toujours interminables et complexes."
+    },
+    "inverse": false
+   },
+   {
+    "t": "large",
+    "photo": {
+     "src": "/photos/jordanie-2016/jordanie-2016-approche-dans-les-canyons-g.webp",
+     "petit": {
+      "src": "/photos/jordanie-2016/jordanie-2016-approche-dans-les-canyons-p.webp",
+      "width": 800
+     },
+     "w": 2048,
+     "h": 1366,
+     "alt": "Marche d’approche entre deux massifs, au-dessus d’un canyon",
+     "legende": ""
+    }
+   },
+   {
+    "t": "texte",
+    "p": [
+     "Nous avons ainsi eu la chance de parcourir les chefs-d’œuvre de « Rock Fascination » au Jebel Khazareth (ED, 6b, 500 m) et la fameuse « No way for Ibex » (ED, 6b, 500 m) à Abu Jaidaidah. Un peu plus facile mais non moins superbe, Hiker’s Road au Nassrani Nord n’est pas qu’un simple chemin de randonnée, et il traduit le niveau exceptionnel de la cordée Precht/Haupolter.",
+     "Enfin, la cordée Howard/Shaw, précurseur de la grimpe à Rum, a inauguré la ligne la plus logique de la face est du Jebel Rum. Il en fallait en effet de la chance pour ouvrir « Inshallah Factor » (ED, 6c, 450 m), avec son étonnante cheminée qui permet de sortir sur le plateau, et qui me laisse d’impérissables souvenirs ! À noter que nous n’avons pas eu le temps de grimper toutes les voies qui nous attiraient. D’autres monuments ouverts par Precht méritent ainsi le détour, notamment Muezzin (ED, 450 m) et Jolly Joker (ED+, 450 m) au Nassrani Nord."
+    ]
+   },
+   {
+    "t": "paire",
+    "photos": [
+     {
+      "src": "/photos/jordanie-2016/jordanie-2016-grimpeuse-face-au-jebel-rum-g.webp",
+      "petit": {
+       "src": "/photos/jordanie-2016/jordanie-2016-grimpeuse-face-au-jebel-rum-p.webp",
+       "width": 800
+      },
+      "w": 2048,
+      "h": 1366,
+      "alt": "Grimpeuse au-dessus du village de Rum et de son désert",
+      "legende": ""
+     },
+     {
+      "src": "/photos/jordanie-2016/jordanie-2016-opposition-dans-le-gres-orange-g.webp",
+      "petit": {
+       "src": "/photos/jordanie-2016/jordanie-2016-opposition-dans-le-gres-orange-p.webp",
+       "width": 800
+      },
+      "w": 2048,
+      "h": 1538,
+      "alt": "Grimpeur en opposition dans une fissure de grès orange",
+      "legende": ""
+     }
+    ]
+   },
+   {
+    "t": "large",
+    "photo": {
+     "src": "/photos/jordanie-2016/jordanie-2016-au-sommet-au-dessus-du-desert-g.webp",
+     "petit": {
+      "src": "/photos/jordanie-2016/jordanie-2016-au-sommet-au-dessus-du-desert-p.webp",
+      "width": 800
+     },
+     "w": 2048,
+     "h": 1366,
+     "alt": "Deux grimpeurs pieds nus au sommet, le désert du Wadi Rum derrière eux",
+     "legende": ""
+    }
+   },
+   {
+    "t": "texte",
+    "p": [
+     "Durant ces trois semaines de voyage, les nombreuses rencontres nous ont appris à découvrir une culture complètement différente de la nôtre à de nombreux égards."
+    ]
+   }
+  ],
+  "galerie": [
+   {
+    "src": "/photos/jordanie-2016/jordanie-2016-lever-du-jour-sur-rum-g.webp",
+    "petit": {
+     "src": "/photos/jordanie-2016/jordanie-2016-lever-du-jour-sur-rum-p.webp",
+     "width": 800
+    },
+    "w": 2048,
+    "h": 1152,
+    "alt": "Lever du jour sur le village de Rum",
+    "legende": ""
+   },
+   {
+    "src": "/photos/jordanie-2016/jordanie-2016-sable-rouge-g.webp",
+    "petit": {
+     "src": "/photos/jordanie-2016/jordanie-2016-sable-rouge-p.webp",
+     "width": 800
+    },
+    "w": 2048,
+    "h": 1538,
+    "alt": "Sable rouge et massifs du Wadi Rum",
+    "legende": ""
+   },
+   {
+    "src": "/photos/jordanie-2016/jordanie-2016-grimpeuse-dans-le-gres-g.webp",
+    "petit": {
+     "src": "/photos/jordanie-2016/jordanie-2016-grimpeuse-dans-le-gres-p.webp",
+     "width": 800
+    },
+    "w": 2048,
+    "h": 1366,
+    "alt": "Grimpeuse souriante dans un mur de grès",
+    "legende": ""
+   },
+   {
+    "src": "/photos/jordanie-2016/jordanie-2016-grimpeuse-vue-d-en-haut-g.webp",
+    "petit": {
+     "src": "/photos/jordanie-2016/jordanie-2016-grimpeuse-vue-d-en-haut-p.webp",
+     "width": 533
+    },
+    "w": 1366,
+    "h": 2048,
+    "alt": "Grimpeuse vue d’en haut dans un dièdre de grès mauve",
+    "legende": ""
+   },
+   {
+    "src": "/photos/jordanie-2016/jordanie-2016-domes-de-gres-g.webp",
+    "petit": {
+     "src": "/photos/jordanie-2016/jordanie-2016-domes-de-gres-p.webp",
+     "width": 800
+    },
+    "w": 2048,
+    "h": 1365,
+    "alt": "Dômes de grès",
+    "legende": ""
+   },
+   {
+    "src": "/photos/jordanie-2016/jordanie-2016-marche-pieds-nus-sur-les-domes-g.webp",
+    "petit": {
+     "src": "/photos/jordanie-2016/jordanie-2016-marche-pieds-nus-sur-les-domes-p.webp",
+     "width": 800
+    },
+    "w": 2048,
+    "h": 1366,
+    "alt": "Marche pieds nus sur les dômes, corde autour du cou",
+    "legende": ""
+   },
+   {
+    "src": "/photos/jordanie-2016/jordanie-2016-parapente-au-dessus-du-sable-g.webp",
+    "petit": {
+     "src": "/photos/jordanie-2016/jordanie-2016-parapente-au-dessus-du-sable-p.webp",
+     "width": 800
+    },
+    "w": 2048,
+    "h": 1538,
+    "alt": "Parapente au-dessus du sable rouge",
+    "legende": ""
+   },
+   {
+    "src": "/photos/jordanie-2016/jordanie-2016-the-au-pied-des-parois-g.webp",
+    "petit": {
+     "src": "/photos/jordanie-2016/jordanie-2016-the-au-pied-des-parois-p.webp",
+     "width": 533
+    },
+    "w": 1365,
+    "h": 2048,
+    "alt": "Deux hommes assis dans le sable, un thé à la main",
+    "legende": ""
+   },
+   {
+    "src": "/photos/jordanie-2016/jordanie-2016-village-et-paroi-g.webp",
+    "petit": {
+     "src": "/photos/jordanie-2016/jordanie-2016-village-et-paroi-p.webp",
+     "width": 800
+    },
+    "w": 2048,
+    "h": 1152,
+    "alt": "Le village au pied de la paroi",
+    "legende": ""
+   },
+   {
+    "src": "/photos/jordanie-2016/jordanie-2016-parois-au-soleil-couchant-g.webp",
+    "petit": {
+     "src": "/photos/jordanie-2016/jordanie-2016-parois-au-soleil-couchant-p.webp",
+     "width": 800
+    },
+    "w": 2048,
+    "h": 1152,
+    "alt": "Parois dorées au soleil couchant",
+    "legende": ""
+   },
+   {
+    "src": "/photos/jordanie-2016/jordanie-2016-desert-au-couchant-g.webp",
+    "petit": {
+     "src": "/photos/jordanie-2016/jordanie-2016-desert-au-couchant-p.webp",
+     "width": 800
+    },
+    "w": 2048,
+    "h": 1365,
+    "alt": "Le désert au coucher du soleil",
+    "legende": ""
+   }
+  ],
+  "credit": "Texte : Yann Borgnet, 2016. Photos : collection Yann Borgnet.",
+  "citation": "Bien plus qu’un simple trip de grimpe, nous avons vécu un vrai voyage.",
+  "suite": {
+   "href": "voyages/tchad-ennedi-2017/",
+   "nom": "Tchad",
+   "sous": "Le récit de l’Ennedi, 2017"
+  }
+ },
+ "tchad-ennedi-2017": {
+  "traversee": null,
+  "rubrique": "voyages",
+  "sur": "RÉCIT, FÉVRIER 2017",
+  "nom": "Tchad",
+  "sous": "Aller grimper dans le désert",
+  "cles": "Du Guéra à l’Ennedi, avec Thomas Ferrandi, Pascal Morin, Olivier Obin, Étienne Mouret et Étienne Grosclaude",
+  "titre": "Tchad 2017, escalade dans le désert de l’Ennedi | Yann Borgnet",
+  "description": "Récit d’un voyage d’escalade au Tchad en 2017 : les dômes de granit de Béréthé, la Guelta d’Archeï et les tours des Quarante Portes, dans le désert de l’Ennedi.",
+  "hero": {
+   "src": "/photos/tchad-2017/tchad-2017-grimpeur-face-a-l-ennedi-g.webp",
+   "petit": {
+    "src": "/photos/tchad-2017/tchad-2017-grimpeur-face-a-l-ennedi-p.webp",
+    "width": 800
+   },
+   "w": 2048,
+   "h": 1108,
+   "alt": "Grimpeur au sommet d’une tour de grès, face aux parois de l’Ennedi",
+   "legende": ""
+  },
+  "blocs": [
+   {
+    "t": "texte",
+    "p": [
+     "Tchad. Afrique noire. Il y a des noms qui, lorsqu’ils sont prononcés, résonnent longtemps, et mènent l’esprit aventureux dans un univers à la fois rêvé et inconnu. Entre Sahara et Sahel : l’évocation de ces contrées nous entraîne au milieu de terres inhabitées et arides. Lorsque de surcroît ces espaces laissent présager la possibilité de pratiquer une activité dont on ne se passe pas, alors l’hésitation n’est plus de mise, il faut partir. Aller grimper au Tchad.",
+     "Le désert. Cette vaste étendue semblant seulement minérale et sans vie m’a toujours fasciné. L’expérience de la grimpe dans ce milieu pourrait ressembler à celle que l’on vit au-dessus de l’eau, comme à Pen-Hir en Bretagne, dans les Calanques de Marseille ou sur les îles corse et sarde. L’infini de l’horizon marin effraie le grimpeur, qui reste prudemment sur la terre ferme et verticale, ne changeant pas de monde. Mais dans le désert, tout est différent. Il n’est pas lointain, il est là. Il sert à la fois de route, de camp de base, de chemins d’approche et de retour. Il est paysage et horizon pour le regard. Il est très chaud en journée et glacial la nuit. Le sable s’infiltre partout, il devient partie de soi. Chaud de couleur, dans toutes ses teintes. Le désert sera toujours le symbole d’aventures marquantes."
+    ]
+   },
+   {
+    "t": "large",
+    "photo": {
+     "src": "/photos/tchad-2017/tchad-2017-guelta-d-archei-vue-d-en-haut-g.webp",
+     "petit": {
+      "src": "/photos/tchad-2017/tchad-2017-guelta-d-archei-vue-d-en-haut-p.webp",
+      "width": 800
+     },
+     "w": 1075,
+     "h": 675,
+     "alt": "Le fond de la Guelta d’Archeï vu d’en haut, des troupeaux près de l’eau",
+     "legende": "La Guelta d’Archeï."
+    }
+   },
+   {
+    "t": "titre",
+    "x": "N’Djamena"
+   },
+   {
+    "t": "texte",
+    "p": [
+     "L’atterrissage sur le macadam de N’Djamena ne se déroule donc pas sans une certaine excitation pour les membres de l’équipe. Nous quittons le triste hiver parisien pour l’air troublé par la chaleur et la poussière de la capitale tchadienne. Le Tchad a beau avoir été une colonie française, le genre de vie (pour reprendre l’expression du géographe Vidal de La Blache) n’a rien à voir avec le nôtre. Cette première journée de planification du voyage avec nos amis tchadiens prendra l’allure d’une merveilleuse « organisation désorganisée ». Certains membres de l’équipe (française) ont un certain tropisme pour ce mode, auquel ils se conforment donc sans effort : tout le monde part de son côté réaliser une tâche collective dont personne n’est vraiment informé.",
+     "Mais l’individualisme me rattrape, car il devient urgent de me décharger de ma parure hivernale. Je me fais donc conduire chez un coiffeur. J’affectionne particulièrement visiter à l’étranger ces endroits que je fuis en France. Chance ! J’ai l’honneur de me faire couper la tignasse à côté d’un éminent membre de la famille présidentielle, à l’appartenance de laquelle s’associe une grande prospérité dans ce pays. Intrigué par la blancheur de ma peau, il s’enquit des raisons de ma présence ici. Je lui expliquai donc l’objet de notre voyage : « nous sommes invités par l’OTT (Office du Tourisme Tchadien) pour développer l’activité touristique autour de l’escalade. Nous partons à la découverte des falaises du Sahel, autour d’Abtouyour, puis dans le désert de l’Ennedi, non loin de Fada ». L’éminent personnage ne se montra pas si intéressé. N’ayant pas d’intérêt propre dans cette affaire, il s’en alla comme il était arrivé, avec prestance.",
+     "Je n’avais pas fait avancer l’œuvre collective, mais au moins ne l’avais-je pas ralentie."
+    ]
+   },
+   {
+    "t": "titre",
+    "x": "Moustiques, crevaisons et retards : l’art du voyage au Tchad"
+   },
+   {
+    "t": "texte",
+    "p": [
+     "Le soir nous sommes déjà tous presque tchadiens dans l’âme, prêts à accepter avec bonhomie toute l’imprévisibilité du voyage à venir. Nous nous retrouvons tous dans le jardin d’un de nos chauffeurs, à la périphérie de la capitale. Des moustiques très sociables viennent rapidement à notre rencontre. Discrets mais redoutablement efficaces, certainement plus compétitifs que leurs semblables européens ! Ces pays où de réels dangers persistent nous rappellent à notre simple condition, au sein d’un collectif d’êtres vivants non hiérarchisés. Ces minuscules bestioles sont parvenues à nous déclasser de notre position d’Homme supérieur et grand prédateur, nous laissant apeurés et tourmentés. Nous avons nommé à raison ces peurs paludisme, fièvre jaune, etc.",
+     "Ce premier réveil au Tchad marque notre défaite face à l’attaque magistralement diligentée de la horde des moustiques. Nous continuons à organiser notre voyage, tout en réalisant que nous ne maîtrisons décidément rien. La liste des tâches à effectuer avant de partir de la capitale était pourtant bien établie. Mais les Tchadiens nous tiennent ! Trouver des bidons d’eau n’ayant pas servi auparavant pour le gasoil (précision qui aura son importance), signer un document obligatoire pour les voyageurs au ministère des Affaires étrangères, récupérer l’argent qu’est censé nous laisser l’OTT pour payer l’essence des véhicules (nous assisterons sur ce point à notre première suspicion de détournement intentionnel d’argent à des fins personnelles). Ces tâches et bien d’autres encore nous laissent présager une longue et imprévisible journée. Quand partirons-nous ? À notre grand étonnement, tout semble tout à coup miraculeusement résolu en vue de notre grand saut vers l’inconnu ! Si ce n’est que la nuit arrive, ce qui nous interdit, pour des raisons évidentes de sécurité, de prendre la route. Nous jouerons donc notre revanche dans la bataille contre les moustiques, lors de cette seconde nuit à la belle étoile sur la terre battue de N’Djamena !"
+    ]
+   },
+   {
+    "t": "duo",
+    "p": [
+     "Tous les Français habitués à vilipender la SNCF (à peu près l’ensemble des usagers du train) devraient suivre le rite initiatique d’un trajet tchadien. Car cette expérience permettrait sûrement d’apaiser douleurs et sentiments. L’heure approximative de départ est déjà impossible à prévoir, il apparaît rapidement illusoire de vouloir programmer quoi que ce soit. Étonnamment, nous accueillons avec sérénité les heures de retard sur un planning occidental bien trop millimétré. Il s’agit de toute évidence d’une bonne cure de désintoxication de nos temps trop réglés et trop remplis."
+    ],
+    "photo": {
+     "src": "/photos/tchad-2017/tchad-2017-acacia-dans-la-plaine-g.webp",
+     "petit": {
+      "src": "/photos/tchad-2017/tchad-2017-acacia-dans-la-plaine-p.webp",
+      "width": 707
+     },
+     "w": 707,
+     "h": 451,
+     "alt": "Acacia penché dans une plaine d’herbes jaunes",
+     "legende": ""
+    },
+    "inverse": false
+   },
+   {
+    "t": "texte",
+    "p": [
+     "Un petit rien peut occasionner une négociation de longue haleine, dont le terme se monnaye au revers d’une veste. Je me souviens notamment de la photo « volée » par Thomas. Nostalgique des Peugeot 504, il s’est risqué à en photographier une depuis la fenêtre du Land Cruiser lors d’un contrôle de police. Ce n’était pas le bon moment ! L’appareil nous sera confisqué par les militaires, et nous devrons parlementer longtemps pour le récupérer. Nous apprenons ainsi que l’appareil photo est à utiliser ici avec la plus grande discrétion, et avec parcimonie.",
+     "Les crevaisons finiront par être les plus prévisibles des imprévisibilités. Quotidiennes, elles scandent le voyage, minutieusement réglées, comme le conseillent les panneaux luminescents de nos autoroutes : « pauses toutes les deux heures ». Une crevaison nous octroie deux arrêts : celui du changement de roue, puis celui de la réparation quelques kilomètres plus loin. C’est alors l’occasion d’un coca rafraîchissant (ici élevé au rang de boisson phare) ou de quelques morceaux grillés d’une chèvre fraîchement tuée. Ce fut le cas sur la route goudronnée, jalonnée de garagistes (autoproclamés et hors pair). Mais lorsque deux roues ont successivement crevé au beau milieu du désert de l’Ennedi, puis encore une troisième, alors les Tchadiens, jamais à court de ressources lorsqu’il s’agit de résoudre un problème mécanique, ont pu nous révéler leurs talents cachés."
+    ]
+   },
+   {
+    "t": "titre",
+    "x": "Le droit de grimper"
+   },
+   {
+    "t": "texte",
+    "p": [
+     "Abtouyour, paysage de savane. La route jusqu’à ce petit village de l’est du Tchad est encore en bitume. Déconnectés de nos us et habitudes, nous nous sentons de plus en plus tchadiens. Le temps se ralentit encore, en perdre ou en faire perdre n’a plus d’importance. Ici l’escalade, comme toute autre forme de loisirs, reste une activité inconnue, et même inimaginable. Nous ne voulons pas arriver en terrain conquis, comme ces Italiens venus grimper il y a deux ans, en laissant une piètre impression. Sans considération pour les populations locales, ils ont escaladé les montagnes environnantes et sont repartis presque en tapinois.",
+     "Notre approche veut être différente : nous rencontrons les personnes responsables de ces territoires, nous leur expliquons les motifs de notre venue et proposons de leur régler des « droits de grimper ». C’est une manière pour nous de soutenir leur communauté, que nous voyons vivre dans un certain dénuement. Nous multiplions les échanges avec les chefs traditionnels (chefs de province, chefs de village et chefs des terres), comme avec les représentants de l’État (préfets et gouverneurs). Ces échanges prennent du temps, mais ils donnent l’assise morale à ce voyage : informer de notre dessein, mais aussi et surtout comprendre la relation que les habitants entretiennent avec leur milieu. Nous apprenons ainsi qu’alors que nous associons les rochers à une pratique, ces grands dômes de rocs arrondis sont, pour les habitants de ces lieux, des objets sacrés et protecteurs de leurs terres."
+    ]
+   },
+   {
+    "t": "texte",
+    "p": [
+     "Béréthé. Village sahélien. 40 °C. Herbes folles, hautes et jaunies, sèches et cassantes. Les arbres sont magnifiques, ils semblent se tenir avec une grande dignité. La terre est sauvage et les perspectives équilibrées. La veille s’est tenue tard dans la soirée la réunion avec les villageois. La défense des montagnes sacrées a fini par s’estomper derrière la perspective d’un gain bienvenu pour cette petite communauté vivant là de manière quasi autarcique. À quelques kilomètres de la route de bitume, la vie s’organise sur cette terre aride. L’eau la rend fertile. Les allers-retours au puits, distant de plus de deux kilomètres, scandent la journée des femmes. Cette vie nous semble difficile, mais elle témoigne à l’évidence d’un équilibre trouvé dans l’adaptation de l’homme avec son milieu.",
+     "Avant d’être un terrain de jeu, ce territoire de Béréthé et ses habitants nous donneront une leçon de vie. Ici, nous devons d’abord comprendre comment les gens vivent, alors que l’envie pourrait nous prendre parfois de partir escalader les falaises sans questionnements supplémentaires, comme nous le ferions chez nous."
+    ]
+   },
+   {
+    "t": "titre",
+    "x": "À l’assaut des dômes de granit"
+   },
+   {
+    "t": "texte",
+    "p": [
+     "Le lendemain, nous partons enfin à l’assaut de ces dômes de granit qui nous narguent tant. L’approche, au soleil, est harassante. Il n’y avait pas d’hiver chez nous, ici il y a un vrai été ! La base des falaises atteinte, nous retombons dans l’enfance et notre impatience grandit. Nous nous projetons dans chaque anfractuosité de la roche. Puis vient l’œil du grimpeur averti : ces falaises semblent hostiles, sévères. Les fissures sont souvent très larges, type off-width. Nous trouvons une ligne à notre mesure. Mais sa difficulté nous surprendra. Ici, l’escalade n’est pas à prendre avec désinvolture. Notre isolement accentue la tension nerveuse. Nous ne pouvons compter que sur nous-mêmes, et un éventuel rapatriement serait long et compliqué.",
+     "Le lendemain, nous partons pour un objectif plus ambitieux : une grande fissure rectiligne, large et déversante, qui raye les trois cents mètres de paroi. Avec les chauves-souris, tous nos sens sont en éveil : elles piaillent vigoureusement, leur odeur pénètre nos narines, et leurs fientes rendent la surface de la roche glissante. Mais nous nous souviendrons surtout du goût de l’eau de nos gourdes. Cet élixir de vie nous a fait vivre un véritable calvaire. Stocké dans d’anciens bidons de gasoil, il a maltraité nos estomacs, assurant des lendemains difficiles. Nous baptiserons ainsi cette voie « Ascendant gasoil ». Et c’est encore l’aventure au sommet. Les singes nous y accueillent, apeurés. Ils ont pourtant bien tenté de nous dissuader d’accéder à leur fief. Mais la déferlante de cailloux était trop peu précise pour nous atteindre. Nous avons peut-être eu de la chance cette fois-ci…"
+    ]
+   },
+   {
+    "t": "titre",
+    "x": "Vers l’Ennedi"
+   },
+   {
+    "t": "texte",
+    "p": [
+     "Après quatre jours à Béréthé, il est temps de lever le camp, et de partir en direction du désert de l’Ennedi, au nord-est du pays. Il nous faudra près de trois jours de piste pour l’atteindre, durant lesquels nous faisons halte dans la sensible ville d’Abéché, plaque tournante du commerce avec le Soudan. La porte d’entrée du désert se nomme Fada. Cette petite ville héberge une antenne de l’OTT où nous ferons un arrêt pour passer la nuit. Les chauffeurs refusent de conduire dans l’obscurité du désert, et même si les raisons de ce choix nous semblent peu claires, nous sommes obligés de l’accepter. Il est vrai que nos arguments parviennent rarement à faire entendre raison à nos chauffeurs.",
+     "Au réveil, les premiers dômes de grès orangé surgissent du sable chaud, suscitant notre enthousiasme. Mais il faut d’abord effectuer les démarches administratives habituelles. Nous rencontrons la plupart du temps des hommes politiques incompétents car très souvent installés là par favoritisme. Mais le gouverneur de l’Ennedi tient au contraire un discours réfléchi sur l’avenir de sa région. Il en a compris le potentiel touristique, mais assiste désemparé aux premières manifestations du changement climatique : la région de la Guelta d’Archeï s’assèche, et les arbres dépérissent à vue d’œil, en raison de la raréfaction de l’eau. Ce qui remet en question tout l’art de vie local qui lui est étroitement relié."
+    ]
+   },
+   {
+    "t": "titre",
+    "x": "Les parois de la Guelta d’Archeï"
+   },
+   {
+    "t": "texte",
+    "p": [
+     "Notre arrivée au village d’Archeï est marquante pour tous les membres de l’équipe. En comparaison avec l’abondance de matériel que nous transportons, les gens ici semblent dépourvus de tout. Rien de la modernité ne semble les avoir touchés. Quelques cases, délimitées par des barrières en bois, constituent le cœur du village. Le mode de vie est très divisé entre les hommes et les femmes. Ces dernières effectuent toutes les tâches quotidiennes, les enfants gardent les troupeaux, si bien que je me demandais souvent ce que pouvaient bien faire les hommes pour contribuer à la vie collective. Ils venaient à notre camp pour partager le repas, mais jamais je ne les ai vus faire autre chose et participer à d’autres activités.",
+     "J’aimais bien me lever de bonne heure, juste avant le lever du soleil. Alors que toute l’équipe dormait encore, je profitais de ces rares moments d’inactivité pour me délecter quelques minutes encore de la fraîcheur nocturne du désert. Je me promenais autour du camp, j’assistais à la sortie du troupeau et aux activités des femmes, qui déjà à six heures du matin, alors que le jour se levait à peine, cuisaient le pain, sorte de naan, sur les parois d’un four à bois enterré."
+    ]
+   },
+   {
+    "t": "duo",
+    "p": [
+     "Prendre pied au milieu des murailles de la Guelta ne nous laisse pas indifférents. Les parois verticales, le grès ocre et les très nombreuses fissures nous ébahissent. Nous ne savons plus où fixer le regard tant sont innombrables les possibilités qui s’offrent à nous. Ces rochers n’ont connu que très peu de grimpeurs. Quelques Français, dont Alain Bruzy, avaient exploré la région au début des années 1990, laissant derrière eux quelques nouvelles voies. En 2011, une expédition sponsorisée par une grande marque de l’outdoor s’est rendue dans divers endroits de l’Ennedi, avant tout pour produire de l’image.",
+     "Enfin, une partie de l’équipe présente lors de ce voyage était venue en 2013 avec le même objectif portant sur l’escalade, déjà en partenariat avec l’OTT, et accompagnée d’une équipe de chercheurs, géographes et ethnologues. Ils exploreront les deux régions du Borkou et de l’Ennedi, et identifieront deux massifs prometteurs : la Guelta d’Archeï et les Quarante Portes."
+    ],
+    "photo": {
+     "src": "/photos/tchad-2017/tchad-2017-fissure-dans-le-gres-g.webp",
+     "petit": {
+      "src": "/photos/tchad-2017/tchad-2017-fissure-dans-le-gres-p.webp",
+      "width": 607
+     },
+     "w": 1242,
+     "h": 1638,
+     "alt": "Grimpeur dans une grande fissure de grès orange",
+     "legende": ""
+    },
+    "inverse": false
+   },
+   {
+    "t": "texte",
+    "p": [
+     "Lors de cette nouvelle visite, tout reste à faire. Nous organisons une grande foire aux ouvertures, de toutes difficultés, mais qui seront toujours belles et engagées. Nous devenons boulimiques, et ouvrons plusieurs lignes par jour. Fatigue, douleurs et courbatures ne font à ce moment plus partie de notre répertoire."
+    ]
+   },
+   {
+    "t": "large",
+    "photo": {
+     "src": "/photos/tchad-2017/tchad-2017-ouverture-dans-un-grand-mur-ocre-g.webp",
+     "petit": {
+      "src": "/photos/tchad-2017/tchad-2017-ouverture-dans-un-grand-mur-ocre-p.webp",
+      "width": 800
+     },
+     "w": 1075,
+     "h": 670,
+     "alt": "Un grimpeur dans une fissure verticale, au milieu d’un grand mur ocre",
+     "legende": ""
+    }
+   },
+   {
+    "t": "texte",
+    "p": [
+     "Parmi toutes les nouvelles lignes inaugurées, une m’a véritablement marqué, pour la scène que son ascension a entraînée, et pour la beauté de son tracé. Avec Thomas, nous avions repéré une fissure interrompue en plusieurs points par des dalles, dans la partie la plus impressionnante de la Guelta. Le challenge de cette escalade semblait difficile, mais réalisable. Thomas s’engagea dans la première dalle qui nous barrait l’accès à la fissure : il fallait parcourir une quinzaine de mètres, sans autre possibilité de protection qu’une forte décision, et ténacité mentale. La tension était vive aussi pour moi, pourtant les deux pieds à terre.",
+     "Tout à coup, une vieille femme qui cherchait de l’eau au puits s’approche, me dit quelque chose que je ne comprends pas, s’empare de la corde qui relie Thomas à mon assureur, et commence à donner de grands coups secs vers le bas. Il faut imaginer l’état de panique dans lequel nous étions, impuissants dans cette situation. J’essaye tant bien que mal de faire lâcher prise à cette femme. Puis je la vois s’emparer de blocs de sable, et les lancer sur Thomas, qui tentait déjà péniblement de défier la pesanteur. De longues minutes passèrent, sans que l’on puisse communiquer ou s’expliquer, la barrière de la langue nous empêchant de nous comprendre. Cette scène m’a vraiment heurté, exprimant le choc culturel de nos civilisations si différentes. Si quelqu’un avait tort d’être là, c’était nous. J’ai cependant mis du temps à l’accepter, a posteriori."
+    ]
+   },
+   {
+    "t": "titre",
+    "x": "Tours sculptées et retour mouvementé"
+   },
+   {
+    "t": "duo",
+    "p": [
+     "Nous terminerons notre aventure par l’ascension des tours sculptées des Quarante Portes, dans un massif où nous retrouverons de nombreuses traces de vie ancienne, gravures rupestres et ustensiles de cuisine en pierre, mais également les stigmates de la guerre qui opposa le Tchad et la Libye entre 1978 et 1987.",
+     "Même si nous sommes déjà à ce stade très influencés et conquis par leur culture, les Tchadiens continuent de nous surprendre durant le voyage de retour, par l’inertie de leur organisation, et leur obstination impossible à vaincre lorsque nos positions différentes rivalisent."
+    ],
+    "photo": {
+     "src": "/photos/tchad-2017/tchad-2017-sortie-de-tour-au-dessus-du-sable-g.webp",
+     "petit": {
+      "src": "/photos/tchad-2017/tchad-2017-sortie-de-tour-au-dessus-du-sable-p.webp",
+      "width": 554
+     },
+     "w": 694,
+     "h": 1003,
+     "alt": "Grimpeur à la sortie d’une tour, un 4x4 et des dromadaires sur le sable en dessous",
+     "legende": ""
+    },
+    "inverse": true
+   },
+   {
+    "t": "texte",
+    "p": [
+     "Nous réalisons une nouvelle halte à Fada. Le matin, avant de repartir, Abakar, notre cuistot, rapporte deux énormes sacs d’oignons, et d’autres victuailles. Ces produits sont moins chers ici, et il est d’usage de rapporter des présents à la famille après une telle absence. Les chauffeurs, non prévenus de ce chargement supplémentaire, refuseront de l’embarquer. Nous avons beau dire que nous avons payé pour un service, et que nous acceptons de rapporter ces gros sacs, rien n’y fait, et l’entêtement des deux parties prend une ampleur que nous peinons à mesurer. Plusieurs heures seront nécessaires pour que la situation se décante. Un sac d’oignons restera là. Ni vainqueurs, ni vaincus… mais des orgueils acérés !",
+     "Le Tchad nous a résolument transformés. La pratique de l’escalade n’était peut-être finalement qu’un prétexte pour partir à la rencontre de ce pays et de ses habitants si différents de nous. Cette « immersion » dans une altérité radicale nous a permis d’apercevoir notre image dans le miroir de nos vies confortables, et nous a mis au pied du mur de nos contradictions et de nos paradoxes."
+    ]
+   }
+  ],
+  "galerie": [],
+  "credit": "Texte : Yann Borgnet, écrit pour le magazine Wider, 2018. Photos : collection Yann Borgnet. Étienne Mouret a tiré de ce voyage un film, « Les Voleurs d’écho ».",
+  "citation": "Il n’est pas lointain, il est là.",
+  "suite": {
+   "href": "voyages/jordanie-wadi-rum-2016/",
+   "nom": "Jordanie",
+   "sous": "Le récit du Wadi Rum, 2016"
+  }
  }
 }

@@ -37,6 +37,8 @@ Le site est servi sur https://lesgrandesparois.com/ (Settings > Pages, DNS chez 
 
 Livanos, Alpine Line, Fiz, Glacier Noir, Bonatti et Bornes viennent de `src/data/recits.json` (textes de Yann, orthographe seule corrigée). X-Cassin : `src/data/x-cassin.json` et `x-cassin.photos.json`.
 
+Les récits de voyage Jordanie 2016 et Tchad 2017 (`src/pages/voyages/`) passent par le même composant, avec `rubrique: 'voyages'`, `citation` et `suite` dans `recits.json`.
+
 ## Portfolio
 
 `src/components/Portfolio.astro` ferme les récits, les ouvertures et la Sardaigne : photos entières, jamais recadrées, rangées justifiées. L’ordre de la liste est l’ordre d’affichage ; y mettre une sélection, sans doublon avec le récit.

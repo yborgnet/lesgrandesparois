@@ -64,3 +64,11 @@
 @media (max-width:899px){.xs-hero.xc-hero .hero-photo{object-position:92% 60%}}
 .xs-hero.xsi-hero .hero-photo{object-position:70% 40%}
 @media (min-width:900px){.xs-hero.xsi-hero .hero-photo{object-position:50% 60%}}
+
+/* Tchad : le grimpeur est à gauche, le titre passe à droite et le logo reste sur fond noir. */
+.xr-tchad-ennedi-2017 .hero-photo{top:80px;object-position:9% center}
+@media (min-width:900px){
+.xr-tchad-ennedi-2017 .hero-photo{top:92px;height:calc(100% - 92px);object-position:left center}
+.xr-tchad-ennedi-2017 .hero-texte{left:auto;right:0;margin-left:46%;max-width:54%}
+.xr-tchad-ennedi-2017 .xs-cles{white-space:normal;max-width:560px}
+}
