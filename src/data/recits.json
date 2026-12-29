@@ -1155,20 +1155,42 @@
      "Après une nuit dans une petite chapelle du Haut-Valais (seul abri que l’on ait trouvé !), nous attaquons la journée par la montée à pied du Nufenepass. Quelques heures plus tard, nous sortons les voiles de parapente, pour un simple vol balistique. Nous espérons rallier Airolo, voler le plus possible pour marcher le moins possible. Les conditions sont là, et c’est bientôt un « plaf » à 3 600 m en sellette string / voile montagne ! On posera 80 km plus loin, à deux doigts de se faire lessiver par un énorme cumulonimbus ! Quelques kilomètres à pied, la rencontre de 4 grosses autruches et bientôt une bonne grosse glace dans le petit bar de la place locale de Lodrino, à ressasser les souvenirs d’une journée folle en regardant la pluie tomber !"
     ],
     "photo": {
-     "src": "/photos/alpine-line-2015/alpine-line-2015-decollage-parapente-g.webp",
+     "src": "/photos/alpine-line-2015/alpine-line-2015-nuit-dans-une-chapelle-du-haut-valais-g.webp",
      "petit": {
-      "src": "/photos/alpine-line-2015/alpine-line-2015-decollage-parapente-p.webp",
+      "src": "/photos/alpine-line-2015/alpine-line-2015-nuit-dans-une-chapelle-du-haut-valais-p.webp",
       "width": 800
      },
-     "w": 1490,
-     "h": 1056,
-     "alt": "Décollage en parapente orange, face aux montagnes.",
-     "legende": "Décollage, un autre jour d’Alpine Line."
+     "w": 2048,
+     "h": 1536,
+     "alt": "Duvets et sacs entre les bancs de bois d’une petite chapelle du Haut-Valais, lumière du matin sur le mur blanc",
+     "legende": "La nuit dans la petite chapelle du Haut-Valais."
     },
     "inverse": false
    }
   ],
   "galerie": [
+   {
+    "src": "/photos/alpine-line-2015/alpine-line-2015-supermatita-sass-maor-lumiere-du-soir-g.webp",
+    "petit": {
+     "src": "/photos/alpine-line-2015/alpine-line-2015-supermatita-sass-maor-lumiere-du-soir-p.webp",
+     "width": 800
+    },
+    "w": 2048,
+    "h": 1536,
+    "alt": "Grimpeur dans la partie haute du Sass Maor, lumière du soir et brume sur les Pale di San Martino",
+    "legende": "Supermatita, au Sass Maor, lumière du soir."
+   },
+   {
+    "src": "/photos/alpine-line-2015/alpine-line-2015-alpiniste-sur-le-fil-traversee-bernina-g.webp",
+    "petit": {
+     "src": "/photos/alpine-line-2015/alpine-line-2015-alpiniste-sur-le-fil-traversee-bernina-p.webp",
+     "width": 800
+    },
+    "w": 2048,
+    "h": 1536,
+    "alt": "Alpiniste en veste jaune debout sur le fil d’une arête, traversée Roseg, Scerscen, Bernina",
+    "legende": "Sur le fil, entre le Roseg et la Bernina."
+   },
    {
     "src": "/photos/alpine-line-2015/alpine-line-2015-escalade-paglia-orba-voie-finch-g.webp",
     "petit": {
@@ -1179,6 +1201,39 @@
     "h": 1538,
     "alt": "Yoann Joly grimpe en crampons dans un dièdre enneigé de la voie Finch, à la Paglia Orba",
     "legende": "Yoann, plus haut dans la voie Finch."
+   },
+   {
+    "src": "/photos/alpine-line-2015/alpine-line-2015-monte-pelmo-rose-du-soir-depuis-la-civetta-g.webp",
+    "petit": {
+     "src": "/photos/alpine-line-2015/alpine-line-2015-monte-pelmo-rose-du-soir-depuis-la-civetta-p.webp",
+     "width": 800
+    },
+    "w": 2048,
+    "h": 1536,
+    "alt": "Le Monte Pelmo rose au coucher du soleil, entre deux arêtes de la Civetta, Dolomites",
+    "legende": "Le Pelmo au couchant, en redescendant de la Civetta."
+   },
+   {
+    "src": "/photos/alpine-line-2015/alpine-line-2015-supermatita-sass-maor-au-dessus-des-eboulis-g.webp",
+    "petit": {
+     "src": "/photos/alpine-line-2015/alpine-line-2015-supermatita-sass-maor-au-dessus-des-eboulis-p.webp",
+     "width": 800
+    },
+    "w": 2048,
+    "h": 1536,
+    "alt": "Grimpeur en plein mur au-dessus des grands cônes d’éboulis, face est du Sass Maor",
+    "legende": "Tout ce vide sous Supermatita."
+   },
+   {
+    "src": "/photos/alpine-line-2015/alpine-line-2015-corno-stella-grand-ecart-g.webp",
+    "petit": {
+     "src": "/photos/alpine-line-2015/alpine-line-2015-corno-stella-grand-ecart-p.webp",
+     "width": 800
+    },
+    "w": 2048,
+    "h": 1538,
+    "alt": "Grimpeur en doudoune rouge, en grand écart au-dessus du vide enneigé, au Corno Stella",
+    "legende": "Grand écart au Corno Stella."
    },
    {
     "src": "/photos/alpine-line-2015/alpine-line-2015-sommets-corses-et-mer-depuis-le-monte-cinto-g.webp",
@@ -1192,15 +1247,37 @@
     "legende": ""
    },
    {
-    "src": "/photos/alpine-line-2015/alpine-line-2015-yann-borgnet-paglia-orba-dans-la-brume-g.webp",
+    "src": "/photos/alpine-line-2015/alpine-line-2015-sommet-neigeux-traversee-roseg-bernina-g.webp",
     "petit": {
-     "src": "/photos/alpine-line-2015/alpine-line-2015-yann-borgnet-paglia-orba-dans-la-brume-p.webp",
+     "src": "/photos/alpine-line-2015/alpine-line-2015-sommet-neigeux-traversee-roseg-bernina-p.webp",
      "width": 800
     },
     "w": 2048,
-    "h": 1538,
-    "alt": "Yann Borgnet en tête sur le rocher rouge de la Paglia Orba, dans la brume",
-    "legende": "La Paglia Orba dans la brume."
+    "h": 1536,
+    "alt": "Silhouette au sommet d’une calotte de neige, traversée Roseg, Scerscen, Bernina",
+    "legende": ""
+   },
+   {
+    "src": "/photos/alpine-line-2015/alpine-line-2015-philipp-flamm-civetta-au-dessus-des-vallees-g.webp",
+    "petit": {
+     "src": "/photos/alpine-line-2015/alpine-line-2015-philipp-flamm-civetta-au-dessus-des-vallees-p.webp",
+     "width": 800
+    },
+    "w": 2048,
+    "h": 1536,
+    "alt": "Grimpeur à contre-jour sur un pilier de la Civetta, les Dolomites et les vallées derrière",
+    "legende": ""
+   },
+   {
+    "src": "/photos/alpine-line-2015/alpine-line-2015-supermatita-sass-maor-mur-dans-les-nuages-g.webp",
+    "petit": {
+     "src": "/photos/alpine-line-2015/alpine-line-2015-supermatita-sass-maor-mur-dans-les-nuages-p.webp",
+     "width": 800
+    },
+    "w": 2048,
+    "h": 1536,
+    "alt": "Grimpeur dans un mur orange vertical, les nuages derrière lui, au Sass Maor",
+    "legende": "Le mur dans les nuages."
    },
    {
     "src": "/photos/alpine-line-2015/alpine-line-2015-arete-du-monte-cinto-et-mediterranee-g.webp",
@@ -1212,6 +1289,28 @@
     "h": 1385,
     "alt": "Arête neigeuse et parois du Monte Cinto, la mer à l’horizon",
     "legende": "La montagne, puis la mer."
+   },
+   {
+    "src": "/photos/alpine-line-2015/alpine-line-2015-traversee-roseg-scerscen-bernina-arete-g.webp",
+    "petit": {
+     "src": "/photos/alpine-line-2015/alpine-line-2015-traversee-roseg-scerscen-bernina-arete-p.webp",
+     "width": 800
+    },
+    "w": 2048,
+    "h": 1536,
+    "alt": "Alpiniste sur une arête de neige et de rocher, les Alpes grisonnes à perte de vue",
+    "legende": ""
+   },
+   {
+    "src": "/photos/alpine-line-2015/alpine-line-2015-yann-borgnet-paglia-orba-dans-la-brume-g.webp",
+    "petit": {
+     "src": "/photos/alpine-line-2015/alpine-line-2015-yann-borgnet-paglia-orba-dans-la-brume-p.webp",
+     "width": 800
+    },
+    "w": 2048,
+    "h": 1538,
+    "alt": "Yann Borgnet en tête sur le rocher rouge de la Paglia Orba, dans la brume",
+    "legende": "La Paglia Orba dans la brume."
    },
    {
     "src": "/photos/alpine-line-2015/alpine-line-2015-approche-du-monte-cinto-a-skis-g.webp",
@@ -1256,6 +1355,259 @@
     "h": 1307,
     "alt": "Yann Borgnet skie dans une forêt de pins en Corse, bâtons à la main",
     "legende": "Descente vers la vallée, dans la forêt."
+   },
+   {
+    "src": "/photos/alpine-line-2015/alpine-line-2015-corno-stella-escalade-hivernale-relais-g.webp",
+    "petit": {
+     "src": "/photos/alpine-line-2015/alpine-line-2015-corno-stella-escalade-hivernale-relais-p.webp",
+     "width": 601
+    },
+    "w": 1538,
+    "h": 2048,
+    "alt": "Relais dans le Corno Stella en hiver, un grimpeur en tête sur le rocher aux lichens orange, Mercantour-Argentera",
+    "legende": "Corno Stella, dans l’Argentera, début mars."
+   },
+   {
+    "src": "/photos/alpine-line-2015/alpine-line-2015-corno-stella-materiel-et-second-g.webp",
+    "petit": {
+     "src": "/photos/alpine-line-2015/alpine-line-2015-corno-stella-materiel-et-second-p.webp",
+     "width": 800
+    },
+    "w": 2048,
+    "h": 1538,
+    "alt": "Dégaines et cordes au premier plan, le second loin en dessous dans la paroi du Corno Stella",
+    "legende": ""
+   },
+   {
+    "src": "/photos/alpine-line-2015/alpine-line-2015-decollage-parapente-g.webp",
+    "petit": {
+     "src": "/photos/alpine-line-2015/alpine-line-2015-decollage-parapente-p.webp",
+     "width": 800
+    },
+    "w": 1490,
+    "h": 1056,
+    "alt": "Décollage en parapente orange, face aux montagnes.",
+    "legende": "Décollage au-dessus des vallées."
+   },
+   {
+    "src": "/photos/alpine-line-2015/alpine-line-2015-traversee-roseg-scerscen-bernina-pente-de-neige-g.webp",
+    "petit": {
+     "src": "/photos/alpine-line-2015/alpine-line-2015-traversee-roseg-scerscen-bernina-pente-de-neige-p.webp",
+     "width": 800
+    },
+    "w": 2048,
+    "h": 1536,
+    "alt": "Alpiniste encordé dans une pente de neige, sous les faces du massif de la Bernina",
+    "legende": ""
+   },
+   {
+    "src": "/photos/alpine-line-2015/alpine-line-2015-aretes-du-massif-de-la-bernina-g.webp",
+    "petit": {
+     "src": "/photos/alpine-line-2015/alpine-line-2015-aretes-du-massif-de-la-bernina-p.webp",
+     "width": 800
+    },
+    "w": 2048,
+    "h": 1536,
+    "alt": "Arêtes mixtes du massif de la Bernina sous un ciel chargé",
+    "legende": "Traversée Roseg, Scerscen, Bernina."
+   },
+   {
+    "src": "/photos/alpine-line-2015/alpine-line-2015-lac-et-glaciers-sous-la-bernina-g.webp",
+    "petit": {
+     "src": "/photos/alpine-line-2015/alpine-line-2015-lac-et-glaciers-sous-la-bernina-p.webp",
+     "width": 800
+    },
+    "w": 2048,
+    "h": 1475,
+    "alt": "Lac, vallée et sommets enneigés vus de la traversée de la Bernina",
+    "legende": ""
+   },
+   {
+    "src": "/photos/alpine-line-2015/alpine-line-2015-glacier-crevasse-massif-de-la-bernina-g.webp",
+    "petit": {
+     "src": "/photos/alpine-line-2015/alpine-line-2015-glacier-crevasse-massif-de-la-bernina-p.webp",
+     "width": 800
+    },
+    "w": 2048,
+    "h": 1536,
+    "alt": "Grand glacier crevassé et rochers sombres du massif de la Bernina",
+    "legende": ""
+   },
+   {
+    "src": "/photos/alpine-line-2015/alpine-line-2015-vire-et-couloirs-sous-le-sass-maor-g.webp",
+    "petit": {
+     "src": "/photos/alpine-line-2015/alpine-line-2015-vire-et-couloirs-sous-le-sass-maor-p.webp",
+     "width": 800
+    },
+    "w": 2048,
+    "h": 1536,
+    "alt": "Vue plongeante depuis la face est du Sass Maor sur les couloirs d’éboulis et la forêt",
+    "legende": ""
+   },
+   {
+    "src": "/photos/alpine-line-2015/alpine-line-2015-supermatita-sass-maor-dalles-g.webp",
+    "petit": {
+     "src": "/photos/alpine-line-2015/alpine-line-2015-supermatita-sass-maor-dalles-p.webp",
+     "width": 800
+    },
+    "w": 2048,
+    "h": 1536,
+    "alt": "Grimpeur au casque rouge dans les dalles claires de Supermatita, au Sass Maor",
+    "legende": "Supermatita, au Sass Maor."
+   },
+   {
+    "src": "/photos/alpine-line-2015/alpine-line-2015-supermatita-sass-maor-relais-dans-la-brume-g.webp",
+    "petit": {
+     "src": "/photos/alpine-line-2015/alpine-line-2015-supermatita-sass-maor-relais-dans-la-brume-p.webp",
+     "width": 800
+    },
+    "w": 2048,
+    "h": 1536,
+    "alt": "Grimpeur qui arrive au relais dans la brume, cordes jaunes et violettes, face est du Sass Maor",
+    "legende": ""
+   },
+   {
+    "src": "/photos/alpine-line-2015/alpine-line-2015-supermatita-sass-maor-rocher-a-trous-g.webp",
+    "petit": {
+     "src": "/photos/alpine-line-2015/alpine-line-2015-supermatita-sass-maor-rocher-a-trous-p.webp",
+     "width": 800
+    },
+    "w": 2048,
+    "h": 1536,
+    "alt": "Grimpeur en tête sur le calcaire gris à trous du Sass Maor",
+    "legende": ""
+   },
+   {
+    "src": "/photos/alpine-line-2015/alpine-line-2015-supermatita-sass-maor-traversee-en-surplomb-g.webp",
+    "petit": {
+     "src": "/photos/alpine-line-2015/alpine-line-2015-supermatita-sass-maor-traversee-en-surplomb-p.webp",
+     "width": 800
+    },
+    "w": 2048,
+    "h": 1536,
+    "alt": "Grimpeur en traversée le long d’une fissure en surplomb, au Sass Maor",
+    "legende": ""
+   },
+   {
+    "src": "/photos/alpine-line-2015/alpine-line-2015-supermatita-sass-maor-vue-plongeante-g.webp",
+    "petit": {
+     "src": "/photos/alpine-line-2015/alpine-line-2015-supermatita-sass-maor-vue-plongeante-p.webp",
+     "width": 800
+    },
+    "w": 2048,
+    "h": 1536,
+    "alt": "Grimpeur vu d’en haut dans un mur jaune et raide, vide blanc sous les pieds, au Sass Maor",
+    "legende": ""
+   },
+   {
+    "src": "/photos/alpine-line-2015/alpine-line-2015-supermatita-sass-maor-le-vide-g.webp",
+    "petit": {
+     "src": "/photos/alpine-line-2015/alpine-line-2015-supermatita-sass-maor-le-vide-p.webp",
+     "width": 600
+    },
+    "w": 1536,
+    "h": 2048,
+    "alt": "Grimpeur dans un mur orangé, les éboulis plusieurs centaines de mètres plus bas, Sass Maor",
+    "legende": ""
+   },
+   {
+    "src": "/photos/alpine-line-2015/alpine-line-2015-sommet-du-sass-maor-juillet-2015-g.webp",
+    "petit": {
+     "src": "/photos/alpine-line-2015/alpine-line-2015-sommet-du-sass-maor-juillet-2015-p.webp",
+     "width": 800
+    },
+    "w": 2048,
+    "h": 1460,
+    "alt": "Yann Borgnet et son compagnon de cordée, cordes autour du cou, au sommet du Sass Maor",
+    "legende": "Au sommet du Sass Maor."
+   },
+   {
+    "src": "/photos/alpine-line-2015/alpine-line-2015-philipp-flamm-civetta-premieres-longueurs-g.webp",
+    "petit": {
+     "src": "/photos/alpine-line-2015/alpine-line-2015-philipp-flamm-civetta-premieres-longueurs-p.webp",
+     "width": 800
+    },
+    "w": 2048,
+    "h": 1536,
+    "alt": "Grimpeur minuscule dans les premières longueurs de la voie Philipp-Flamm, face nord-ouest de la Civetta",
+    "legende": ""
+   },
+   {
+    "src": "/photos/alpine-line-2015/alpine-line-2015-philipp-flamm-civetta-au-dessus-du-neve-g.webp",
+    "petit": {
+     "src": "/photos/alpine-line-2015/alpine-line-2015-philipp-flamm-civetta-au-dessus-du-neve-p.webp",
+     "width": 800
+    },
+    "w": 2048,
+    "h": 1536,
+    "alt": "Grimpeur dans un dièdre gris de la voie Philipp-Flamm, un névé loin en dessous, Civetta",
+    "legende": "Philipp-Flamm, à la Civetta."
+   },
+   {
+    "src": "/photos/alpine-line-2015/alpine-line-2015-philipp-flamm-civetta-surplombs-g.webp",
+    "petit": {
+     "src": "/photos/alpine-line-2015/alpine-line-2015-philipp-flamm-civetta-surplombs-p.webp",
+     "width": 800
+    },
+    "w": 2048,
+    "h": 1536,
+    "alt": "Surplombs jaunes et gris de la voie Philipp-Flamm sur fond de ciel",
+    "legende": ""
+   },
+   {
+    "src": "/photos/alpine-line-2015/alpine-line-2015-philipp-flamm-civetta-vue-plongeante-g.webp",
+    "petit": {
+     "src": "/photos/alpine-line-2015/alpine-line-2015-philipp-flamm-civetta-vue-plongeante-p.webp",
+     "width": 800
+    },
+    "w": 2048,
+    "h": 1536,
+    "alt": "Grimpeur vu d’en haut entre deux surplombs de la voie Philipp-Flamm, à la Civetta",
+    "legende": ""
+   },
+   {
+    "src": "/photos/alpine-line-2015/alpine-line-2015-philipp-flamm-civetta-sortie-au-soleil-g.webp",
+    "petit": {
+     "src": "/photos/alpine-line-2015/alpine-line-2015-philipp-flamm-civetta-sortie-au-soleil-p.webp",
+     "width": 800
+    },
+    "w": 2048,
+    "h": 1536,
+    "alt": "Grimpeur au casque rouge dans les longueurs hautes de la Philipp-Flamm, la vallée tout en bas",
+    "legende": ""
+   },
+   {
+    "src": "/photos/alpine-line-2015/alpine-line-2015-grande-paroi-de-la-civetta-g.webp",
+    "petit": {
+     "src": "/photos/alpine-line-2015/alpine-line-2015-grande-paroi-de-la-civetta-p.webp",
+     "width": 800
+    },
+    "w": 2048,
+    "h": 1536,
+    "alt": "Cordée minuscule dans les reliefs dorés de la Civetta",
+    "legende": ""
+   },
+   {
+    "src": "/photos/alpine-line-2015/alpine-line-2015-monte-pelmo-au-couchant-depuis-la-civetta-g.webp",
+    "petit": {
+     "src": "/photos/alpine-line-2015/alpine-line-2015-monte-pelmo-au-couchant-depuis-la-civetta-p.webp",
+     "width": 800
+    },
+    "w": 2048,
+    "h": 1536,
+    "alt": "Le Monte Pelmo dans la dernière lumière, vu de la Civetta",
+    "legende": ""
+   },
+   {
+    "src": "/photos/alpine-line-2015/alpine-line-2015-retour-de-nuit-civetta-lac-g.webp",
+    "petit": {
+     "src": "/photos/alpine-line-2015/alpine-line-2015-retour-de-nuit-civetta-lac-p.webp",
+     "width": 800
+    },
+    "w": 2048,
+    "h": 1536,
+    "alt": "Silhouette qui marche au bord d’un lac à la tombée de la nuit, au retour de la Civetta",
+    "legende": "Retour à la nuit."
    }
   ],
   "credit": "Textes : Yann Borgnet, 2015 et 2016, le récit de Corse ayant été publié par l’ENS Rennes. Photos : Yann Borgnet, Yoann Joly et Anne Delègue."
