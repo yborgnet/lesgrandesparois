@@ -27,6 +27,9 @@ const tortellini = ph("tortellini-au-bivouac", "Préparation des tortellini au b
 const matelas = ph("matelas-au-bivouac", "Gonflage du matelas sur la vire de bivouac, à la lumière du flash");
 const reveil = ph("reveil-au-bivouac", "Réveil dans le duvet sur la vire, le réchaud allumé au premier plan");
 const cafe = ph("cafe-au-bivouac", "Au bivouac, mains autour du réchaud, les cordes lovées sur la vire");
+const nuages = ph("au-dessus-des-nuages-dans-la-face", "Grimpeur vu d’en haut dans une dalle grise, les nuages montent dans la face");
+const cielTraine = ph("mur-orange-sous-le-ciel", "Grimpeur minuscule au sommet d’un grand mur orange, sous un ciel de traîne");
+const abri = ph("abri-castiglioni-au-sommet", "L’abri métallique au sommet du Crozzon di Brenta, un des ouvreurs assis dans les rochers à la tombée du jour");
 const panorama = ph("bivouac-panorama", "Le bivouac sur la grande vire, face aux sommets à l’ouest de la Brenta");
 const petitDej = ph("petit-dejeuner-face-a-la-brenta", "Petit déjeuner sur la vire, assis face aux tours de la Brenta");
 const plongee = ph("dalles-vue-plongeante", "Second de cordée vu d’en haut dans les dalles, le pierrier et la forêt très loin en dessous");
@@ -95,7 +98,7 @@ export const ultimoValzer: VoieTopo = {
     f("Traverser jusqu’à la Cima Tosa, puis suivre sa voie normale. L’ensemble est long, avec des passages d’escalade facile mais délicate."),
     f("Il existe aussi une ligne de rappels équipée sur le versant ouest du Crozzon."),
   ],
-  gallery: [grandEcart, vallee, panorama, plongee, dalle, toits, murTrous, pilier, petitDej, casqueRouge, dalleGrise, traversee, reveil, cafe, tortellini, matelas, fissure, murNoir, duel],
+  gallery: [grandEcart, vallee, panorama, nuages, plongee, abri, cielTraine, dalle, toits, murTrous, pilier, petitDej, casqueRouge, dalleGrise, traversee, reveil, cafe, tortellini, matelas, fissure, murNoir, duel],
   galleryFeatured: 9,
   recit: {
     lang: "fr",
