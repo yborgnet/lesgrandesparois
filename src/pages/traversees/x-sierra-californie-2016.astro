@@ -34,20 +34,23 @@ const parois = [
 type P = (typeof photos)['hulk'];
 ---
 <Page titre="X-Sierra 2016 – Traversée en marche et grimpe | Yann Borgnet" description="Récit d’une traversée estivale de la High Sierra californienne : dix jours hors sentier, grandes voies sur l’Incredible Hulk et le mont Conness, bivouacs et rencontres jusqu’à Yosemite." image="/photos/x-sierra/2016-08-02-roosevelt-lake-coucher-soleil-2048.webp">
-  <div class="nuit">
+  <div class="hero nuit xs-hero">
+    <Photo {...photos.ouverture} zoom={false} class="hero-photo" />
     <EnTete actif="traversees" />
-    <div class="trav-titre xs-titre">
-      <div><p class="sur">RÉCIT</p><h1>{nom}<span class="xs-deux-points"> :</span> <span class="xs-sous">{sousTitre}</span></h1></div>
-      <div><p class="fiche"><b>Une dizaine de jours</b>, été 2016<br />Avec Anaïs Aquioupou</p></div>
-      <div class="xs-dessin">
-        <Dessin nom="traversees/x-sierra" />
-        <ol class="xs-parois">{parois.map((x) => <li><b>{x.nom}</b>{x.voies ? <ul>{x.voies.map((v) => <li><i>{v.n}</i><span>{v.nom}{v.detail && <small>{v.detail}</small>}</span></li>)}</ul> : <p>{x.note}</p>}</li>)}</ol>
-      </div>
+    <div class="hero-texte">
+      <p class="sur">RÉCIT, ÉTÉ 2016</p>
+      <h1>{nom}<span class="xs-deux-points"> :</span> <span class="xs-sous">{sousTitre}</span></h1>
+      <p class="xs-cles">Une dizaine de jours, avec Anaïs Aquioupou</p>
     </div>
-    <figure class="xs-pleine"><Photo {...photos.ouverture} zoom={false} /><figcaption>{photos.ouverture.legende}</figcaption></figure>
   </div>
   <main class="xs">
     <div class="xs-texte"><p class="xs-entree">{p[0]}</p><p>{p[1]}</p></div>
+    <section class="xs-carte nuit" aria-label="La traversée, paroi par paroi">
+      <div>
+        <Dessin nom="traversees/x-sierra" />
+        <ol class="xs-parois">{parois.map((x) => <li><b>{x.nom}</b>{x.voies ? <ul>{x.voies.map((v) => <li><i>{v.n}</i><span>{v.nom}{v.detail && <small>{v.detail}</small>}</span></li>)}</ul> : <p>{x.note}</p>}</li>)}</ol>
+      </div>
+    </section>
     <figure class="xs-large"><Photo {...photos.hulk} sizes="(min-width:1300px) 1200px, 100vw" /><figcaption>{photos.hulk.legende}</figcaption></figure>
     <div class="xs-duo"><p>{p[2]}</p><figure><Photo {...photos.positive} sizes="(min-width:900px) 55vw, 100vw" /><figcaption>{photos.positive.legende}</figcaption></figure></div>
     <div class="xs-texte"><p>{p[3]}</p></div>
@@ -61,7 +64,7 @@ type P = (typeof photos)['hulk'];
       {([photos.flore, photos.conness] as P[]).map((x) => <figure style={`--r:${x.w / x.h}`}><Photo {...x} sizes="(min-width:900px) 50vw, 100vw" /><figcaption>{x.legende}</figcaption></figure>)}
     </div>
     <div class="xs-texte"><p>{p[6]}</p></div>
-    <p class="note xs-credit">Photos : Yann Borgnet.</p>
+    <p class="note xs-credit">Photos : Yann Borgnet. En ouverture, Roosevelt Lake au coucher du soleil.</p>
   </main>
   <footer class="trav-fin nuit">
     <div><p class="citation">D’Incredible Hulk à Tuolumne Meadows, étape par étape.</p></div>
@@ -72,17 +75,16 @@ type P = (typeof photos)['hulk'];
 </Page>
 
 <style is:global>
-.xs-titre h1{line-height:1}
-.xs-titre .xs-sous{display:block;font:italic 400 clamp(26px,3vw,44px)/1.12 Newsreader,serif;letter-spacing:0;margin-top:18px;max-width:18em}
+.xs-hero .xs-sous{display:block;font:italic 400 clamp(26px,3vw,44px)/1.12 Newsreader,serif;letter-spacing:0;margin-top:16px;max-width:20em}
+.xs-hero .xs-cles{font-size:15px;color:var(--papier);opacity:.85}
+.xs-carte{margin-inline:calc(50% - 50vw);padding:44px 20px 48px}
 .xs-deux-points{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
-.xs-pleine{margin:0}.xs-pleine img{display:block;width:100%;height:auto}
 .xs figure{margin:0}.xs .photo,.xs .photo img{display:block;width:100%;height:auto;aspect-ratio:auto}
-.xs figcaption,.xs-pleine figcaption{font-size:14px;line-height:1.45;margin-top:10px;opacity:.72}
-.xs-pleine figcaption{margin:0;padding:12px 24px 20px}
+.xs figcaption{font-size:14px;line-height:1.45;margin-top:10px;opacity:.72}
 .xs{display:grid;gap:56px;padding:56px 24px 72px}
 .xs>*{min-width:0}
-.xs p:not(.note){font:400 19px/1.62 Newsreader,serif;margin:0}
-.xs p.xs-entree:not(.note){font-size:23px;line-height:1.48}
+.xs :is(.xs-texte,.xs-duo) p{font:400 19px/1.62 Newsreader,serif;margin:0}
+.xs .xs-texte .xs-entree{font-size:23px;line-height:1.48}
 .xs-texte,.xs-duo>div{display:grid;gap:1.1em;align-content:start}
 .xs h2{margin:24px 0 -20px}
 .xs-duo,.xs-paire{display:grid;gap:28px}
@@ -97,19 +99,19 @@ type P = (typeof photos)['hulk'];
 .xs-parois small{font:400 14px/1.3 Manrope,sans-serif;color:var(--discret);margin-left:8px;white-space:nowrap}
 .xs-parois p{font-size:14px;color:var(--discret);margin-top:6px}
 @media (min-width:900px){
-.xs-dessin{grid-column:1/-1}
+.xs-carte{padding:88px clamp(40px,5vw,72px) 84px}.xs-carte>div{max-width:1296px;margin:0 auto}
+.xs-hero .hero-photo{object-position:50% 30%}.xs-hero .xs-cles{font-size:17px}
 .xs-parois{grid-template-columns:28.7fr 43.2fr 28.1fr;gap:0;margin-top:20px}
 .xs-parois>li{display:grid;justify-items:center;align-content:start}
 .xs-parois>li:first-child{padding-right:3.4%}.xs-parois>li:last-child{padding-left:3.2%;text-align:center}
 .xs-parois>li>b{font-size:19px}.xs-parois ul span{font-size:22px}
 .xs{gap:104px;padding:112px clamp(40px,5vw,72px) 120px;max-width:1344px;margin:0 auto}
-.xs p:not(.note){font-size:21px}.xs p.xs-entree:not(.note){font-size:29px;line-height:1.42}
+.xs :is(.xs-texte,.xs-duo) p{font-size:21px}.xs .xs-texte .xs-entree{font-size:29px;line-height:1.42}
 .xs-texte{max-width:720px;margin-left:calc((100% - 720px)/2)}
 .xs-large{width:100%}
 .xs-duo{grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(40px,5vw,72px);align-items:start}
 .xs-duo.inverse{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
 .xs-paire{display:flex;gap:24px}.xs-paire figure{flex:var(--r) 1 0}
 .xs h2{margin:0 0 -56px;max-width:none}
-.xs-pleine figcaption{padding:14px clamp(40px,5vw,72px) 24px}
 }
 </style>
