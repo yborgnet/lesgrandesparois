@@ -1,0 +1,101 @@
+---
+/** Récit X-Aste (août 2017). Texte de Yann dans src/data/x-aste.json, à ne pas réécrire ici.
+ *  Photos : src/data/x-aste.photos.json, clé = numéro du fichier d'origine. La photo de groupe avec enfants n'est pas publiée. */
+import Page from '../../layouts/Page.astro';
+import EnTete from '../../components/EnTete.astro';
+import Dessin from '../../components/Dessin.astro';
+import Photo from '../../components/Photo.astro';
+import Visionneuse from '../../components/Visionneuse.astro';
+import { lien } from '../../data/site';
+import '../../styles/recit.css';
+import recit from '../../data/x-aste.json';
+import fichiers from '../../data/x-aste.photos.json';
+
+type F = { src: string; petit: { src: string; width: number }; w: number; h: number; alt: string };
+const ph = (n: string) => (fichiers as Record<string, F>)[n];
+const t = (s: string) => s.replace(/ ([;:?!»])/g, '\u00a0$1');
+const [intro, brenta, civetta, agner] = recit.parties.map((x) => ({ titre: x.intertitre, p: x.paragraphes.map(t) }));
+const [nom, sousTitre] = recit.titre.split(' : ');
+const parois = [
+  { nom: 'Cima d’Ambiez', voie: 'Voie de la Concorde' },
+  { nom: 'Campanile Basso', voie: 'Voie Rovereto', detail: 'jusqu’à l’épaule' },
+  { nom: 'Crozzon di Brenta', voie: 'Dièdre Aste-Navasa' },
+  { nom: 'Civetta', voie: 'Aste-Susatti' },
+  { nom: 'Marmolada', voie: 'Canna d’Organo' },
+  { nom: 'Agner', voie: 'Andrea Oggioni' },
+];
+const L: Record<string, string> = {
+  P1330569: 'Bivouac dans la Brenta.',
+  P1330635: 'À pied, d’une paroi à l’autre.',
+  P1330604: 'Anaïs dans la via della Concordia, à la Cima d’Ambiez.',
+  P1330682: 'La face nord-est du Crozzon di Brenta, et la Cima Tosa à gauche.',
+  P1330668: 'Les brumes, en paroi.',
+  P1330788: 'Le bivouac Castiglioni, au sommet du Crozzon.',
+  P1330819: 'À l’abri, dans une niche.',
+  P1340056: 'Entre deux massifs.',
+  P1340036: 'Les vignes en terrasses, vers le Val Cembra.',
+  P1340041: 'Pause en terrasse.',
+  P1340094: 'La Civetta, la paroi des parois.',
+  P1340119: 'Anaïs à la Civetta.',
+  P1340299: 'Anaïs à la Marmolada.',
+  P1340343: 'Sur le glacier de la Marmolada.',
+  P1340362: 'La descente du glacier, avant la nuit.',
+  P1340409: 'Anaïs à l’Agner.',
+  P1340445: 'Le soir de la dernière ascension.',
+  P1340459: 'Bivouac à la belle étoile.',
+  P1340468: 'Au réveil.',
+  P1340631: 'La route du retour.',
+};
+const reste = Object.keys(fichiers).filter((k) => !L[k] && k !== 'P1330649');
+const large = '(min-width:1300px) 1200px, 100vw', demi = '(min-width:900px) 55vw, 100vw';
+---
+<Page titre="X-Aste 2017 – Vélo et grandes voies dans les Dolomites | Yann Borgnet" description="Sur les traces d’Armando Aste, quinze jours de marche, vélo et escalade : Brenta, Civetta, Marmolada et Agner." image={ph('P1330649').src}>
+  <div class="hero nuit xs-hero xa-hero">
+    <Photo {...ph('P1330649')} zoom={false} class="hero-photo" />
+    <EnTete actif="traversees" />
+    <div class="hero-texte">
+      <p class="sur">RÉCIT, ÉTÉ 2017</p>
+      <h1>{nom}<span class="xs-deux-points"> :</span> <span class="xs-sous">{sousTitre}</span></h1>
+      <p class="xs-cles">Quinze jours à pied et à vélo dans les Dolomites, avec Anaïs Aquioupou</p>
+    </div>
+  </div>
+  <main class="xs">
+    <div class="xs-texte"><p class="xs-entree">{intro.p[0]}</p><p>{intro.p[1]}</p><p>{intro.p[2]}</p></div>
+    <section class="xs-carte nuit" aria-label="La traversée, paroi par paroi">
+      <div>
+        <Dessin nom="traversees/aste" />
+        <ol class="xs-parois mobile-seul">{parois.map((x, i) => <li><ul><li><i>{i + 1}</i><span><b class="xs-nom">{x.nom}</b>{x.voie}{x.detail && <small>{x.detail}</small>}</span></li></ul></li>)}</ol>
+      </div>
+    </section>
+
+    <h2>{brenta.titre}</h2>
+    <div class="xs-duo"><p>{brenta.p[0]}</p><figure><Photo {...ph('P1330604')} sizes={demi} /><figcaption>{L.P1330604}</figcaption></figure></div>
+    <div class="xs-paire">{['P1330569', 'P1330635'].map((k) => <figure style={`--r:${ph(k).w / ph(k).h}`}><Photo {...ph(k)} sizes={demi} /><figcaption>{L[k]}</figcaption></figure>)}</div>
+    <figure class="xs-large"><Photo {...ph('P1330682')} sizes={large} /><figcaption>{L.P1330682}</figcaption></figure>
+    <div class="xs-duo inverse"><p>{brenta.p[1]}</p><figure><Photo {...ph('P1330668')} sizes={demi} /><figcaption>{L.P1330668}</figcaption></figure></div>
+    <div class="xs-paire">{['P1330788', 'P1330819'].map((k) => <figure style={`--r:${ph(k).w / ph(k).h}`}><Photo {...ph(k)} sizes={demi} /><figcaption>{L[k]}</figcaption></figure>)}</div>
+
+    <h2>{civetta.titre}</h2>
+    <div class="xs-duo"><p>{civetta.p[0]}</p><figure><Photo {...ph('P1340056')} sizes={demi} /><figcaption>{L.P1340056}</figcaption></figure></div>
+    <div class="xs-paire">{['P1340036', 'P1340041'].map((k) => <figure style={`--r:${ph(k).w / ph(k).h}`}><Photo {...ph(k)} sizes={demi} /><figcaption>{L[k]}</figcaption></figure>)}</div>
+    <figure class="xs-large"><Photo {...ph('P1340094')} sizes={large} /><figcaption>{L.P1340094}</figcaption></figure>
+    <div class="xs-duo inverse"><p>{civetta.p[1]}</p><figure><Photo {...ph('P1340119')} sizes={demi} /><figcaption>{L.P1340119}</figcaption></figure></div>
+
+    <h2>{agner.titre}</h2>
+    <div class="xs-duo"><p>{agner.p[0]}</p><figure><Photo {...ph('P1340299')} sizes={demi} /><figcaption>{L.P1340299}</figcaption></figure></div>
+    <div class="xs-paire">{['P1340362', 'P1340343'].map((k) => <figure style={`--r:${ph(k).w / ph(k).h}`}><Photo {...ph(k)} sizes={demi} /><figcaption>{L[k]}</figcaption></figure>)}</div>
+    <div class="xs-duo inverse"><p>{agner.p[1]}</p><figure><Photo {...ph('P1340409')} sizes={demi} /><figcaption>{L.P1340409}</figcaption></figure></div>
+    <figure class="xs-large"><Photo {...ph('P1340445')} sizes={large} /><figcaption>{L.P1340445}</figcaption></figure>
+    <div class="xs-paire">{['P1340459', 'P1340468'].map((k) => <figure style={`--r:${ph(k).w / ph(k).h}`}><Photo {...ph(k)} sizes={demi} /><figcaption>{L[k]}</figcaption></figure>)}</div>
+    <div class="xs-duo"><p>{agner.p[2]}</p><figure><Photo {...ph('P1340631')} sizes={demi} /><figcaption>{L.P1340631}</figcaption></figure></div>
+
+    <details class="xs-galerie"><summary>Voir d’autres photos ({reste.length})</summary><div class="galerie">{reste.map((k) => <Photo {...ph(k)} sizes="(min-width:900px) 33vw, 50vw" class={ph(k).h > ph(k).w ? 'haute' : ''} />)}</div></details>
+    <p class="note xs-credit">Photos : Yann Borgnet. En ouverture, les tours de la Brenta.</p>
+  </main>
+  <footer class="trav-fin nuit">
+    <div><p class="citation">De la Brenta à l’Agner, paroi par paroi.</p></div>
+    <nav aria-label="Autres traversées"><a class="suivante" href={lien('traversees/aste/')}>Aste <i>→</i><span>La traversée en dessins</span></a><a href={lien('traversees/')}>Toutes les traversées</a><a href={lien('#contact')}>Me contacter</a></nav>
+    <p class="mention">Silhouettes stylisées et tracés schématiques. Ils ne remplacent pas un topo.</p>
+  </footer>
+  <Visionneuse />
+</Page>
