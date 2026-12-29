@@ -1654,6 +1654,28 @@
     "legende": ""
    },
    {
+    "src": "/photos/alpine-line-2015/alpine-line-2015-arete-de-neige-au-dessus-des-nuages-g.webp",
+    "petit": {
+     "src": "/photos/alpine-line-2015/alpine-line-2015-arete-de-neige-au-dessus-des-nuages-p.webp",
+     "width": 800
+    },
+    "w": 1447,
+    "h": 1087,
+    "alt": "Alpiniste encordé sur une arête de neige, au-dessus des nuages, pendant la traversée Alpine Line",
+    "legende": ""
+   },
+   {
+    "src": "/photos/alpine-line-2015/alpine-line-2015-decollage-en-parapente-g.webp",
+    "petit": {
+     "src": "/photos/alpine-line-2015/alpine-line-2015-decollage-en-parapente-p.webp",
+     "width": 800
+    },
+    "w": 1490,
+    "h": 1056,
+    "alt": "Décollage en parapente orange depuis un alpage, face aux montagnes, pendant la traversée Alpine Line",
+    "legende": "Décollage au-dessus des vallées."
+   },
+   {
     "src": "/photos/alpine-line-2015/alpine-line-2015-sommet-neigeux-traversee-roseg-bernina-g.webp",
     "petit": {
      "src": "/photos/alpine-line-2015/alpine-line-2015-sommet-neigeux-traversee-roseg-bernina-p.webp",

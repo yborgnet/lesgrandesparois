@@ -4,8 +4,8 @@ const YANN = 'Yann Borgnet';
 const regles: [RegExp, string][] = [
   // Mathis Dumas : son logo reste sur l'image, pas de retouche ni de recadrage.
   [/-mathis-dumas-/, 'Mathis Dumas'],
-  [/alpine-line-2015-(approche-paglia-orba|sommet-du-monte-cinto|pentes-enneigees|ski-de-randonnee-corse|bivouac-au-sommet-du-crozzon|yann-borgnet-paglia|descente-a-skis-dans-la-foret|supermaria|tours-de-la-brenta)/, 'Yoann Joly'],
-  [/alpine-line-2015-(vallon-du-refuge|vers-le-refuge|depart-pour-corte)/, 'Anne Delègue'],
+  [/alpine-line-2015-(approche-paglia-orba|sommet-du-monte-cinto|pentes-enneigees|ski-de-randonnee-corse|bivouac-au-sommet-du-crozzon|yann-borgnet-paglia|descente-a-skis-dans-la-foret|supermaria|tours-de-la-brenta|arete-de-neige)/, 'Yoann Joly'],
+  [/alpine-line-2015-(vallon-du-refuge|vers-le-refuge|depart-pour-corte|decollage-en-parapente)/, 'Anne Delègue'],
   [/bornes-2010-.*-p1030\d+/, 'Alain Borgnet'],
   [/\/(bornes-2010|bonatti-2010)\//, 'Yann Borgnet et Christophe Dumarest'],
   [/\/x-cassin\//, 'Yann Borgnet et Anaïs Aquioupou'],
