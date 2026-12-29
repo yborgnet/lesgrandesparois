@@ -479,6 +479,7 @@
       {
         "nom": "Incredible Hulk",
         "dessin": "high-sierra-1",
+        "voie": "Positive Vibration, puis Red Dihedral",
         "detail": "Première étape",
         "texte": "Une paroi réputée pour la beauté de ses lignes.",
         "liaison": {
@@ -491,6 +492,7 @@
       {
         "nom": "Mount Conness",
         "dessin": "high-sierra-2",
+        "voie": "Face sud-ouest",
         "detail": "À mi-chemin",
         "texte": "Un des joyaux de la traversée, sur le granite de l’épine dorsale de la Californie.",
         "liaison": {

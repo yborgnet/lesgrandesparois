@@ -24,6 +24,13 @@ const photos = {
   conness: ph('2016-09-07-conness-lever-soleil', 1365, 'Le soleil apparaît derrière l’arête du mont Conness, au-dessus d’un alpage parsemé de blocs', 'Lever de soleil sur le mont Conness.'),
   halfDome: ph('2016-08-02-yosemite-half-dome-fumees', 1365, 'Grimpeuse en rouge au-dessus d’un grand versant de granite, les montagnes du Yosemite à l’horizon', 'Vue sur le Yosemite et Half Dome, un jour de fumées d’incendie.'),
 };
+/** Voies gravies pendant la traversée, sourcées par les légendes de 2016. Même numérotation que le dessin
+ *  (VOIES_XS dans outils/dessins.py). Le récit en compte six : trois restent à retrouver. */
+const parois = [
+  { nom: 'Incredible Hulk', voies: [{ n: 1, nom: 'Positive Vibration' }, { n: 2, nom: 'Red Dihedral', detail: '5.10b, 350 m' }] },
+  { nom: 'Mont Conness', voies: [{ n: 3, nom: 'Face sud-ouest' }] },
+  { nom: 'Tuolumne Meadows', note: 'L’arrivée, dans le parc du Yosemite' },
+];
 type P = (typeof photos)['hulk'];
 ---
 <Page titre="X-Sierra 2016 – Traversée en marche et grimpe | Yann Borgnet" description="Récit d’une traversée estivale de la High Sierra californienne : dix jours hors sentier, grandes voies sur l’Incredible Hulk et le mont Conness, bivouacs et rencontres jusqu’à Yosemite." image="/photos/x-sierra/2016-08-02-roosevelt-lake-coucher-soleil-2048.webp">
@@ -32,7 +39,10 @@ type P = (typeof photos)['hulk'];
     <div class="trav-titre xs-titre">
       <div><p class="sur">RÉCIT</p><h1>{nom}<span class="xs-deux-points"> :</span> <span class="xs-sous">{sousTitre}</span></h1></div>
       <div><p class="fiche"><b>Une dizaine de jours</b>, été 2016<br />Avec Anaïs Aquioupou</p></div>
-      <Dessin nom="traversees/high-sierra" />
+      <div class="xs-dessin">
+        <Dessin nom="traversees/x-sierra" />
+        <ol class="xs-parois">{parois.map((x) => <li><b>{x.nom}</b>{x.voies ? <ul>{x.voies.map((v) => <li><i>{v.n}</i><span>{v.nom}{v.detail && <small>{v.detail}</small>}</span></li>)}</ul> : <p>{x.note}</p>}</li>)}</ol>
+      </div>
     </div>
     <figure class="xs-pleine"><Photo {...photos.ouverture} zoom={false} /><figcaption>{photos.ouverture.legende}</figcaption></figure>
   </div>
@@ -56,6 +66,7 @@ type P = (typeof photos)['hulk'];
   <footer class="trav-fin nuit">
     <div><p class="citation">D’Incredible Hulk à Tuolumne Meadows, étape par étape.</p></div>
     <nav aria-label="Autres traversées"><a class="suivante" href={lien('traversees/high-sierra/')}>High Sierra <i>→</i><span>La traversée en dessins</span></a><a href={lien('traversees/')}>Toutes les traversées</a><a href={lien('#contact')}>Me contacter</a></nav>
+    <p class="mention">Silhouettes stylisées et tracés schématiques. Ils ne remplacent pas un topo.</p>
   </footer>
   <Visionneuse />
 </Page>
@@ -76,7 +87,21 @@ type P = (typeof photos)['hulk'];
 .xs h2{margin:24px 0 -20px}
 .xs-duo,.xs-paire{display:grid;gap:28px}
 .xs-credit{margin:0}
+.xs-parois,.xs-parois ul{list-style:none;margin:0;padding:0}
+.xs-parois{display:grid;gap:18px;margin-top:22px}
+.xs-parois>li>b{display:block;font-size:17px;font-weight:600}
+.xs-parois ul{display:grid;gap:7px;margin-top:9px}
+.xs-parois ul li{display:flex;gap:10px;align-items:baseline}
+.xs-parois ul i{flex:none;width:20px;height:20px;border-radius:50%;background:var(--accent);color:var(--encre);font:700 12px/20px Manrope,sans-serif;text-align:center}
+.xs-parois ul span{font:italic 400 19px/1.25 Newsreader,serif}
+.xs-parois small{font:400 14px/1.3 Manrope,sans-serif;color:var(--discret);margin-left:8px;white-space:nowrap}
+.xs-parois p{font-size:14px;color:var(--discret);margin-top:6px}
 @media (min-width:900px){
+.xs-dessin{grid-column:1/-1}
+.xs-parois{grid-template-columns:28.7fr 43.2fr 28.1fr;gap:0;margin-top:20px}
+.xs-parois>li{display:grid;justify-items:center;align-content:start}
+.xs-parois>li:first-child{padding-right:3.4%}.xs-parois>li:last-child{padding-left:3.2%;text-align:center}
+.xs-parois>li>b{font-size:19px}.xs-parois ul span{font-size:22px}
 .xs{gap:104px;padding:112px clamp(40px,5vw,72px) 120px;max-width:1344px;margin:0 auto}
 .xs p:not(.note){font-size:21px}.xs p.xs-entree:not(.note){font-size:29px;line-height:1.42}
 .xs-texte{max-width:720px;margin-left:calc((100% - 720px)/2)}

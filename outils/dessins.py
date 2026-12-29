@@ -101,3 +101,36 @@ loin2 = N([(1478,484),(1560,430),(1640,500),(1700,520),(1735,400),(1800,425),(18
 lct = N([(1076,1068),(1096,894),(1150,767),(1128,625),(1110,484),(1095,437),(1073,351),(1057,311),(1074,263),(1073,209)])
 ecrit('voies/last-chance', 900, 530, 'Pointe de la Noire en hachures verticales au-dessus de la pente de neige laissée blanche, avec le tracé de Last chance tourism et ses relais',
       hachures(loin, 6.6, 1.5, 31, (30, 130), .5) + hachures(loin2, 6.6, 1.5, 32, (30, 130), .5) + hachures(noire, 5.6, 2.4, 33, (30, 130)) + ligne(lct, 3.2) + relais(lct[1:], 4.8, 2.8))
+
+# X-Sierra : silhouettes de la traversée High Sierra, une ligne numérotée par voie gravie.
+# Les noms sont en HTML sous le dessin (x-sierra-californie-2016.astro). Pour ajouter une voie :
+# une entrée (numéro, x au pied, x au sommet) dans la paroi, puis son nom dans la page.
+import re
+VOIES_XS = [[(2, .25, .31), (1, .57, .62)], [(3, .50, .47)], []]  # Hulk, Conness, Tuolumne
+def x_sierra(version, sol, ep, r, corps, ht):
+    s = (R / f'traversees/high-sierra-{version}.svg').read_text()
+    larg = float(re.search(r'viewBox="0 \S+ (\S+)', s).group(1)); haut = float(re.search(r'viewBox="0 (\S+)', s).group(1))
+    chemins = re.findall(r'<path d="([^"]+)" fill="none" stroke="#f3f1ec" stroke-width="([\d.]+)"', s)
+    assert len(chemins) == 3
+    out, bornes, h = '', [], random.Random(5)
+    for (d, w), voies in zip(chemins, VOIES_XS):
+        tops = {}
+        for x, y in re.findall(r'M([\d.]+) ([\d.]+)', d): tops[float(x)] = min(float(y), tops.get(float(x), 9999))
+        a, b = min(tops), max(tops); bornes.append((a, b))
+        out += f'<path d="{d}" fill="none" stroke="{PAPIER}" stroke-width="{w}"/>'
+        for n, bas, som in voies:
+            xb, xs = a + bas * (b - a), a + som * (b - a)
+            yh = min(y for x, y in tops.items() if abs(x - xs) < (b - a) * .03) + 2
+            k = 7
+            pts = [(round(xb + (xs - xb) * i / k + (0 if i in (0, k) else h.uniform(-.022, .022) * (b - a)), 1), round(sol - 2 - (sol - 2 - yh) * i / k, 1)) for i in range(k + 1)]
+            q = 'M' + 'L'.join(f'{x} {y}' for x, y in pts)
+            out += f'<path d="{q}" fill="none" stroke="{ENCRE}" stroke-width="{ep*3:.1f}"/><path d="{q}" fill="none" stroke="#ff7a45" stroke-width="{ep}" stroke-linejoin="round"/>'
+            out += f'<g fill="{ENCRE}" stroke="#ff7a45" stroke-width="{ep}">' + ''.join(f'<circle cx="{x}" cy="{y}" r="{r}"/>' for x, y in pts[1:-1]) + '</g>'
+            out += f'<circle cx="{xs:.1f}" cy="{yh - corps:.1f}" r="{corps*.86:.1f}" fill="#ff7a45"/><text x="{xs:.1f}" y="{yh - corps + corps*.36:.1f}" text-anchor="middle" fill="{ENCRE}" font-size="{corps}" font-weight="700" font-family="Manrope, sans-serif">{n}</text>'
+    for (_, b), (a, _) in zip(bornes, bornes[1:]):
+        out += f'<path d="M{b + 8*ep/2.56:.1f} {sol}H{a - 8*ep/2.56:.1f}" stroke="#ff7a45" stroke-width="{ep}" stroke-linecap="round" stroke-dasharray="{ep*.85:.2f} {ep*2.6:.2f}"/>'
+        if version == 'ordi': out += f'<text x="{(a+b)/2:.1f}" y="{sol-9}" text-anchor="middle" fill="#ff7a45" font-size="15" font-family="Newsreader, serif" font-style="italic">à pied</text>'
+    v0 = haut - ht
+    (R / f'traversees/x-sierra-{version}.svg').write_text(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 {v0:g} {larg:g} {sol + 4 - v0:g}" role="img" aria-label="Incredible Hulk avec deux voies, mont Conness avec une voie, puis Tuolumne Meadows, reliés à pied">{out}</svg>')
+x_sierra('ordi', 340, 2.56, 4.2, 20, 26)
+x_sierra('mobile', 150, 1.5, 2.3, 11, 12)
