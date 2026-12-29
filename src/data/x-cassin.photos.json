@@ -1,0 +1,1223 @@
+{
+ "f5": {
+  "src": "/photos/x-cassin/au-dela-du-mur-jaune-g.webp",
+  "petit": {
+   "src": "/photos/x-cassin/au-dela-du-mur-jaune-p.webp",
+   "width": 800
+  },
+  "w": 960,
+  "h": 801,
+  "alt": "Un grimpeur encordé évolue sur une haute dalle de rocher ocre et gris.",
+  "legende": "Après le mur jaune, ce n’est pas fini !"
+ },
+ "f6": {
+  "src": "/photos/x-cassin/au-dessus-d-une-mer-de-nuages-g.webp",
+  "petit": {
+   "src": "/photos/x-cassin/au-dessus-d-une-mer-de-nuages-p.webp",
+   "width": 800
+  },
+  "w": 960,
+  "h": 720,
+  "alt": "Un marcheur en rouge traverse une pente rocheuse face à des aiguilles de montagne au-dessus des nuages.",
+  "legende": "La mer de nuages, depuis les Tre Cime."
+ },
+ "f7": {
+  "src": "/photos/x-cassin/au-pied-des-tre-cime-g.webp",
+  "petit": {
+   "src": "/photos/x-cassin/au-pied-des-tre-cime-p.webp",
+   "width": 720
+  },
+  "w": 720,
+  "h": 960,
+  "alt": "Deux silhouettes posent sur les éboulis au pied de hautes tours dolomitiques.",
+  "legende": ""
+ },
+ "f8": {
+  "src": "/photos/x-cassin/cima-piccolissima-et-cima-piccola-g.webp",
+  "petit": {
+   "src": "/photos/x-cassin/cima-piccolissima-et-cima-piccola-p.webp",
+   "width": 800
+  },
+  "w": 960,
+  "h": 720,
+  "alt": "Deux tours rocheuses des Dolomites se détachent dans un ciel bleu parsemé de nuages.",
+  "legende": "La Cima Piccolissima à droite, la Piccola à gauche."
+ },
+ "f9": {
+  "src": "/photos/x-cassin/cordee-sur-une-paroi-des-tre-cime-g.webp",
+  "petit": {
+   "src": "/photos/x-cassin/cordee-sur-une-paroi-des-tre-cime-p.webp",
+   "width": 800
+  },
+  "w": 960,
+  "h": 720,
+  "alt": "Une grimpeuse au casque vert et à la veste violette se tient en paroi, avec les vallées en contrebas.",
+  "legende": ""
+ },
+ "f10": {
+  "src": "/photos/x-cassin/descente-en-cheminee-dans-les-tre-cime-g.webp",
+  "petit": {
+   "src": "/photos/x-cassin/descente-en-cheminee-dans-les-tre-cime-p.webp",
+   "width": 720
+  },
+  "w": 725,
+  "h": 960,
+  "alt": "Une personne encordée descend une cheminée très profonde, entre deux parois sombres.",
+  "legende": "Descente dans une profonde cheminée !"
+ },
+ "f11": {
+  "src": "/photos/x-cassin/deuxieme-sommet-aux-tre-cime-g.webp",
+  "petit": {
+   "src": "/photos/x-cassin/deuxieme-sommet-aux-tre-cime-p.webp",
+   "width": 800
+  },
+  "w": 960,
+  "h": 720,
+  "alt": "Deux grimpeurs assis sur le rocher lèvent les bras dans la brume.",
+  "legende": "Deuxième sommet !"
+ },
+ "f12": {
+  "src": "/photos/x-cassin/escalade-a-la-cima-piccolissima-g.webp",
+  "petit": {
+   "src": "/photos/x-cassin/escalade-a-la-cima-piccolissima-p.webp",
+   "width": 800
+  },
+  "w": 960,
+  "h": 720,
+  "alt": "Une grimpeuse au casque vert progresse dans des rochers ocre, la corde traversant la fissure.",
+  "legende": "Ambiance dans la Piccolissima !"
+ },
+ "f13": {
+  "src": "/photos/x-cassin/escalade-au-dessus-du-vide-g.webp",
+  "petit": {
+   "src": "/photos/x-cassin/escalade-au-dessus-du-vide-p.webp",
+   "width": 800
+  },
+  "w": 960,
+  "h": 720,
+  "alt": "Une grimpeuse en violet s’accroche à une paroi raide surplombant une importante pente d’éboulis.",
+  "legende": ""
+ },
+ "f14": {
+  "src": "/photos/x-cassin/escalade-dans-la-brume-des-tre-cime-g.webp",
+  "petit": {
+   "src": "/photos/x-cassin/escalade-dans-la-brume-des-tre-cime-p.webp",
+   "width": 800
+  },
+  "w": 960,
+  "h": 720,
+  "alt": "Un grimpeur encordé s’élève sur la roche ocre dans le brouillard.",
+  "legende": ""
+ },
+ "f15": {
+  "src": "/photos/x-cassin/escalade-en-plein-ciel-g.webp",
+  "petit": {
+   "src": "/photos/x-cassin/escalade-en-plein-ciel-p.webp",
+   "width": 800
+  },
+  "w": 960,
+  "h": 720,
+  "alt": "La silhouette d’un grimpeur se détache d’une paroi raide sur fond de ciel bleu et de nuages.",
+  "legende": ""
+ },
+ "f16": {
+  "src": "/photos/x-cassin/face-nord-de-la-cima-ovest-g.webp",
+  "petit": {
+   "src": "/photos/x-cassin/face-nord-de-la-cima-ovest-p.webp",
+   "width": 800
+  },
+  "w": 960,
+  "h": 720,
+  "alt": "La grande masse rocheuse de la Cima Ovest se dresse au-dessus des éboulis, entre d’autres tours alpines.",
+  "legende": "L’impressionnante face nord de la Cima Ovest."
+ },
+ "f17": {
+  "src": "/photos/x-cassin/fleurs-dans-la-paroi-des-tre-cime-g.webp",
+  "petit": {
+   "src": "/photos/x-cassin/fleurs-dans-la-paroi-des-tre-cime-p.webp",
+   "width": 720
+  },
+  "w": 720,
+  "h": 960,
+  "alt": "Un petit bouquet de fleurs violet clair pousse dans une fissure du rocher.",
+  "legende": ""
+ },
+ "f18": {
+  "src": "/photos/x-cassin/fleurs-et-sommets-au-dessus-des-nuages-g.webp",
+  "petit": {
+   "src": "/photos/x-cassin/fleurs-et-sommets-au-dessus-des-nuages-p.webp",
+   "width": 800
+  },
+  "w": 960,
+  "h": 720,
+  "alt": "Des fleurs violettes sur une pente alpine dominent une vallée envahie de nuages.",
+  "legende": ""
+ },
+ "f19": {
+  "src": "/photos/x-cassin/grande-voie-au-dessus-des-dolomites-g.webp",
+  "petit": {
+   "src": "/photos/x-cassin/grande-voie-au-dessus-des-dolomites-p.webp",
+   "width": 800
+  },
+  "w": 960,
+  "h": 720,
+  "alt": "Un grimpeur se tient à gauche contre une paroi verticale, les reliefs alpins s’étendant dans le lointain.",
+  "legende": "Au-dessus des Dolomites."
+ },
+ "f20": {
+  "src": "/photos/x-cassin/grimpeuse-dans-le-brouillard-g.webp",
+  "petit": {
+   "src": "/photos/x-cassin/grimpeuse-dans-le-brouillard-p.webp",
+   "width": 800
+  },
+  "w": 960,
+  "h": 720,
+  "alt": "Une grimpeuse au casque vert et à la veste bleue avance sur le rocher gris en pleine brume.",
+  "legende": ""
+ },
+ "f21": {
+  "src": "/photos/x-cassin/les-tre-cime-dans-les-nuages-g.webp",
+  "petit": {
+   "src": "/photos/x-cassin/les-tre-cime-dans-les-nuages-p.webp",
+   "width": 800
+  },
+  "w": 960,
+  "h": 720,
+  "alt": "Deux personnes lèvent les bras dans les éboulis devant les tours dolomitiques enveloppées de nuages.",
+  "legende": ""
+ },
+ "f22": {
+  "src": "/photos/x-cassin/longueur-cle-assuree-sur-pitons-g.webp",
+  "petit": {
+   "src": "/photos/x-cassin/longueur-cle-assuree-sur-pitons-p.webp",
+   "width": 800
+  },
+  "w": 960,
+  "h": 720,
+  "alt": "Un grimpeur encordé progresse sur une paroi claire, la corde rouge se détachant du rocher.",
+  "legende": "Au départ de la longueur clé, un beau passage de libre assuré sur pitons !"
+ },
+ "f23": {
+  "src": "/photos/x-cassin/pause-gourmande-pendant-la-traversee-g.webp",
+  "petit": {
+   "src": "/photos/x-cassin/pause-gourmande-pendant-la-traversee-p.webp",
+   "width": 720
+  },
+  "w": 720,
+  "h": 960,
+  "alt": "Une femme souriante en veste rose s’apprête à manger devant une assiette.",
+  "legende": ""
+ },
+ "f26": {
+  "src": "/photos/x-cassin/repas-en-refuge-dans-les-dolomites-g.webp",
+  "petit": {
+   "src": "/photos/x-cassin/repas-en-refuge-dans-les-dolomites-p.webp",
+   "width": 720
+  },
+  "w": 720,
+  "h": 960,
+  "alt": "Un homme en veste rouge mange des pâtes à table sous une lumière chaude.",
+  "legende": ""
+ },
+ "f27": {
+  "src": "/photos/x-cassin/traversee-dans-la-roche-ocre-g.webp",
+  "petit": {
+   "src": "/photos/x-cassin/traversee-dans-la-roche-ocre-p.webp",
+   "width": 800
+  },
+  "w": 960,
+  "h": 720,
+  "alt": "Une grimpeuse au casque vert est encordée sur une paroi verticale ocre, corde rouge déployée latéralement.",
+  "legende": ""
+ },
+ "f28": {
+  "src": "/photos/x-cassin/traversee-mythique-de-la-cima-ovest-g.webp",
+  "petit": {
+   "src": "/photos/x-cassin/traversee-mythique-de-la-cima-ovest-p.webp",
+   "width": 800
+  },
+  "w": 960,
+  "h": 720,
+  "alt": "Une grimpeuse encordée traverse une paroi verticale au-dessus du vide.",
+  "legende": "Dans la mythique traversée de 90 m, qui permet d’éviter l’impressionnante barre de surplombs !"
+ },
+ "f30": {
+  "src": "/photos/x-cassin/beau-rocher-de-la-torre-trieste-g.webp",
+  "petit": {
+   "src": "/photos/x-cassin/beau-rocher-de-la-torre-trieste-p.webp",
+   "width": 800
+  },
+  "w": 960,
+  "h": 720,
+  "alt": "Une grimpeuse encordée remonte une paroi raide, très au-dessus d’une forêt.",
+  "legende": "Le beau rocher de la seconde partie !"
+ },
+ "f31": {
+  "src": "/photos/x-cassin/cheminee-rocheuse-a-la-torre-trieste-g.webp",
+  "petit": {
+   "src": "/photos/x-cassin/cheminee-rocheuse-a-la-torre-trieste-p.webp",
+   "width": 800
+  },
+  "w": 960,
+  "h": 720,
+  "alt": "Un alpiniste encordé progresse en opposition entre deux murs rocheux raides.",
+  "legende": ""
+ },
+ "f32": {
+  "src": "/photos/x-cassin/depart-vers-le-passo-fedaia-g.webp",
+  "petit": {
+   "src": "/photos/x-cassin/depart-vers-le-passo-fedaia-p.webp",
+   "width": 800
+  },
+  "w": 960,
+  "h": 720,
+  "alt": "Deux cyclistes chargés de bagages quittent une rue de village sous un ciel gris.",
+  "legende": "Départ vers le Passo Fedaia… Sous la pluie !"
+ },
+ "f33": {
+  "src": "/photos/x-cassin/en-velo-dans-un-paysage-alpin-g.webp",
+  "petit": {
+   "src": "/photos/x-cassin/en-velo-dans-un-paysage-alpin-p.webp",
+   "width": 800
+  },
+  "w": 960,
+  "h": 720,
+  "alt": "Deux cyclistes souriants roulent sur une route de montagne, les sommets enveloppés de nuages.",
+  "legende": "Premier bon col ! Test réussi !"
+ },
+ "f34": {
+  "src": "/photos/x-cassin/escalade-au-dessus-de-la-vallee-g.webp",
+  "petit": {
+   "src": "/photos/x-cassin/escalade-au-dessus-de-la-vallee-p.webp",
+   "width": 800
+  },
+  "w": 960,
+  "h": 720,
+  "alt": "Un grimpeur en veste rose se tient encordé sur une paroi grise surplombant une vallée boisée.",
+  "legende": "Dans la Torre Trieste."
+ },
+ "f35": {
+  "src": "/photos/x-cassin/escalade-au-dessus-des-sentiers-g.webp",
+  "petit": {
+   "src": "/photos/x-cassin/escalade-au-dessus-des-sentiers-p.webp",
+   "width": 800
+  },
+  "w": 960,
+  "h": 720,
+  "alt": "Une grimpeuse au casque vert avance sur une paroi grise au-dessus d’un réseau de sentiers et d’éboulis.",
+  "legende": ""
+ },
+ "f36": {
+  "src": "/photos/x-cassin/grimpe-sur-le-rocher-de-la-torre-trieste-g.webp",
+  "petit": {
+   "src": "/photos/x-cassin/grimpe-sur-le-rocher-de-la-torre-trieste-p.webp",
+   "width": 540
+  },
+  "w": 540,
+  "h": 960,
+  "alt": "Une corde rouge et verte monte vers un grimpeur dans un dièdre sombre.",
+  "legende": ""
+ },
+ "f37": {
+  "src": "/photos/x-cassin/longueurs-communes-avec-la-carlesso-g.webp",
+  "petit": {
+   "src": "/photos/x-cassin/longueurs-communes-avec-la-carlesso-p.webp",
+   "width": 720
+  },
+  "w": 720,
+  "h": 960,
+  "alt": "Un grimpeur assure sa progression sur un mur de rocher gris et brun, corde tendue vers le bas.",
+  "legende": "Les longueurs du bas, communes avec la voie Carlesso. Ça grimpe !"
+ },
+ "f38": {
+  "src": "/photos/x-cassin/passo-falzarego-a-velo-g.webp",
+  "petit": {
+   "src": "/photos/x-cassin/passo-falzarego-a-velo-p.webp",
+   "width": 800
+  },
+  "w": 960,
+  "h": 720,
+  "alt": "Deux cyclistes souriants posent devant le panneau du col Passo Falzarego.",
+  "legende": "Passo Falzarego."
+ },
+ "f39": {
+  "src": "/photos/x-cassin/portrait-de-cordee-a-la-torre-trieste-g.webp",
+  "petit": {
+   "src": "/photos/x-cassin/portrait-de-cordee-a-la-torre-trieste-p.webp",
+   "width": 800
+  },
+  "w": 960,
+  "h": 720,
+  "alt": "Deux alpinistes casqués se serrent l’un contre l’autre dans une ambiance brumeuse.",
+  "legende": ""
+ },
+ "f40": {
+  "src": "/photos/x-cassin/progression-dans-la-paroi-de-la-torre-trieste-g.webp",
+  "petit": {
+   "src": "/photos/x-cassin/progression-dans-la-paroi-de-la-torre-trieste-p.webp",
+   "width": 720
+  },
+  "w": 720,
+  "h": 960,
+  "alt": "Une petite silhouette encordée avance au milieu d’une vaste paroi grise sous le ciel bleu.",
+  "legende": ""
+ },
+ "f41": {
+  "src": "/photos/x-cassin/relais-suspendu-au-dessus-des-dolomites-g.webp",
+  "petit": {
+   "src": "/photos/x-cassin/relais-suspendu-au-dessus-des-dolomites-p.webp",
+   "width": 720
+  },
+  "w": 720,
+  "h": 960,
+  "alt": "Une grimpeuse casquée se tient en appui sur une paroi verticale, avec les montagnes en arrière-plan.",
+  "legende": "Dans la Torre Trieste."
+ },
+ "f44": {
+  "src": "/photos/x-cassin/abri-nocturne-au-passo-fedaia-g.webp",
+  "petit": {
+   "src": "/photos/x-cassin/abri-nocturne-au-passo-fedaia-p.webp",
+   "width": 800
+  },
+  "w": 960,
+  "h": 720,
+  "alt": "Dans l’obscurité, une lampe éclaire le dessous d’un petit pont.",
+  "legende": ""
+ },
+ "f45": {
+  "src": "/photos/x-cassin/arrivee-a-un-col-dans-les-dolomites-g.webp",
+  "petit": {
+   "src": "/photos/x-cassin/arrivee-a-un-col-dans-les-dolomites-p.webp",
+   "width": 800
+  },
+  "w": 960,
+  "h": 720,
+  "alt": "Anaïs souriante avec son vélo et ses sacoches sur une route de col, massif de la Civetta au loin.",
+  "legende": "Enfin au col ! Heureux ! Au fond la Civetta d’où nous venons !"
+ },
+ "f46": {
+  "src": "/photos/x-cassin/arrivee-au-village-de-bondo-g.webp",
+  "petit": {
+   "src": "/photos/x-cassin/arrivee-au-village-de-bondo-p.webp",
+   "width": 720
+  },
+  "w": 720,
+  "h": 960,
+  "alt": "Ruelle pavée bordée de maisons anciennes aux façades blanches, avec la montagne au fond.",
+  "legende": ""
+ },
+ "f47": {
+  "src": "/photos/x-cassin/au-pied-de-la-face-nord-du-piz-badile-g.webp",
+  "petit": {
+   "src": "/photos/x-cassin/au-pied-de-la-face-nord-du-piz-badile-p.webp",
+   "width": 720
+  },
+  "w": 720,
+  "h": 960,
+  "alt": "Les grandes dalles et arêtes rocheuses du Piz Badile se dressent sous les nuages.",
+  "legende": "La fameuse face nord du Piz Badile."
+ },
+ "f48": {
+  "src": "/photos/x-cassin/baignade-au-lac-de-saint-moritz-g.webp",
+  "petit": {
+   "src": "/photos/x-cassin/baignade-au-lac-de-saint-moritz-p.webp",
+   "width": 800
+  },
+  "w": 960,
+  "h": 720,
+  "alt": "Une personne dans le lac de Saint-Moritz, où miroitent les rayons du soleil.",
+  "legende": "Fraîche baignade dans le lac de Saint-Moritz."
+ },
+ "f49": {
+  "src": "/photos/x-cassin/bivouac-dans-les-remparts-de-glorenza-g.webp",
+  "petit": {
+   "src": "/photos/x-cassin/bivouac-dans-les-remparts-de-glorenza-p.webp",
+   "width": 720
+  },
+  "w": 720,
+  "h": 960,
+  "alt": "Sacs, vêtements et réchaud disposés sous un passage couvert des remparts.",
+  "legende": "Bivouac surimprovisé après un bon orage à Glorenza, dans les remparts de la ville !"
+ },
+ "f50": {
+  "src": "/photos/x-cassin/bivouac-improvise-sous-un-toit-g.webp",
+  "petit": {
+   "src": "/photos/x-cassin/bivouac-improvise-sous-un-toit-p.webp",
+   "width": 800
+  },
+  "w": 960,
+  "h": 720,
+  "alt": "Yann en veste rouge, dans un sac de couchage bleu, à côté du matériel de bivouac.",
+  "legende": ""
+ },
+ "f51": {
+  "src": "/photos/x-cassin/bivouac-le-long-de-la-piste-cyclable-g.webp",
+  "petit": {
+   "src": "/photos/x-cassin/bivouac-le-long-de-la-piste-cyclable-p.webp",
+   "width": 800
+  },
+  "w": 960,
+  "h": 720,
+  "alt": "Vélos et matériel de bivouac sous les arbres d’un espace vert, avec des jeux en arrière-plan.",
+  "legende": "Bivouac improvisé le long de la piste cyclable, dans un jardin d’enfants !"
+ },
+ "f53": {
+  "src": "/photos/x-cassin/champs-fauches-des-vallees-alpines-g.webp",
+  "petit": {
+   "src": "/photos/x-cassin/champs-fauches-des-vallees-alpines-p.webp",
+   "width": 800
+  },
+  "w": 960,
+  "h": 720,
+  "alt": "Prairie fauchée, tracteur rouge et montagnes sous un ciel bleu.",
+  "legende": ""
+ },
+ "f54": {
+  "src": "/photos/x-cassin/cycliste-dans-la-vallee-de-bolzano-g.webp",
+  "petit": {
+   "src": "/photos/x-cassin/cycliste-dans-la-vallee-de-bolzano-p.webp",
+   "width": 800
+  },
+  "w": 960,
+  "h": 720,
+  "alt": "Anaïs en vélo équipé de sacoches devant une plaine verdoyante encadrée de montagnes.",
+  "legende": "La belle plaine entre Bolzano et Silandro."
+ },
+ "f55": {
+  "src": "/photos/x-cassin/cycliste-dans-un-col-dolomitique-g.webp",
+  "petit": {
+   "src": "/photos/x-cassin/cycliste-dans-un-col-dolomitique-p.webp",
+   "width": 800
+  },
+  "w": 960,
+  "h": 720,
+  "alt": "Cycliste en bleu avec sacoches sur une route de col, pentes herbeuses et montagne au fond.",
+  "legende": ""
+ },
+ "f56": {
+  "src": "/photos/x-cassin/cycliste-dans-un-village-alpin-g.webp",
+  "petit": {
+   "src": "/photos/x-cassin/cycliste-dans-un-village-alpin-p.webp",
+   "width": 800
+  },
+  "w": 960,
+  "h": 720,
+  "alt": "Cycliste chargé de sacoches dans une rue bordée de maisons blanches à volets.",
+  "legende": ""
+ },
+ "f57": {
+  "src": "/photos/x-cassin/cycliste-dans-une-vallee-verte-g.webp",
+  "petit": {
+   "src": "/photos/x-cassin/cycliste-dans-une-vallee-verte-p.webp",
+   "width": 800
+  },
+  "w": 960,
+  "h": 720,
+  "alt": "Cycliste en rouge sur une piste au milieu des prairies et pentes montagneuses.",
+  "legende": ""
+ },
+ "f58": {
+  "src": "/photos/x-cassin/diner-improvise-a-bolzano-g.webp",
+  "petit": {
+   "src": "/photos/x-cassin/diner-improvise-a-bolzano-p.webp",
+   "width": 800
+  },
+  "w": 960,
+  "h": 720,
+  "alt": "Deux vélos chargés, une personne assise et matériel disposé devant un bâtiment.",
+  "legende": "Squat dîner à Bolzano."
+ },
+ "f59": {
+  "src": "/photos/x-cassin/eglise-au-bord-de-l-eau-dans-les-alpes-suisses-g.webp",
+  "petit": {
+   "src": "/photos/x-cassin/eglise-au-bord-de-l-eau-dans-les-alpes-suisses-p.webp",
+   "width": 800
+  },
+  "w": 960,
+  "h": 720,
+  "alt": "Église à clocher élancé devant un cours d’eau, entourée de prairies et de montagnes.",
+  "legende": ""
+ },
+ "f60": {
+  "src": "/photos/x-cassin/etape-a-silandro-g.webp",
+  "petit": {
+   "src": "/photos/x-cassin/etape-a-silandro-p.webp",
+   "width": 720
+  },
+  "w": 720,
+  "h": 960,
+  "alt": "Une église au clocher pointu et un édifice rouge bordent une place pavée ensoleillée.",
+  "legende": ""
+ },
+ "f61": {
+  "src": "/photos/x-cassin/facade-decoree-en-engadine-g.webp",
+  "petit": {
+   "src": "/photos/x-cassin/facade-decoree-en-engadine-p.webp",
+   "width": 800
+  },
+  "w": 960,
+  "h": 720,
+  "alt": "Façade traditionnelle peinte d’un hôtel de l’Engadine, avec volets et fleurs.",
+  "legende": "Les façades décorées de l’Engadine, toutes plus décorées les unes que les autres, on ne s’en lasse pas !"
+ },
+ "f62": {
+  "src": "/photos/x-cassin/halte-autour-du-jus-de-pomme-et-des-confitures-g.webp",
+  "petit": {
+   "src": "/photos/x-cassin/halte-autour-du-jus-de-pomme-et-des-confitures-p.webp",
+   "width": 800
+  },
+  "w": 960,
+  "h": 720,
+  "alt": "Petite cabane de vente le long de la piste cyclable, avec bouteilles et bocaux.",
+  "legende": "Super surprise le long de la piste cyclable ! Jus de pomme et confiture maison."
+ },
+ "f63": {
+  "src": "/photos/x-cassin/hotels-et-architecture-de-canazei-g.webp",
+  "petit": {
+   "src": "/photos/x-cassin/hotels-et-architecture-de-canazei-p.webp",
+   "width": 800
+  },
+  "w": 960,
+  "h": 720,
+  "alt": "Maisons et hôtels à balcons fleuris dans une rue de Canazei, avec les sacoches du vélo au premier plan.",
+  "legende": "Dans la belle ville de Canazei, dans le Val di Fassa."
+ },
+ "f64": {
+  "src": "/photos/x-cassin/itinerance-a-velo-au-bord-d-un-lac-alpin-g.webp",
+  "petit": {
+   "src": "/photos/x-cassin/itinerance-a-velo-au-bord-d-un-lac-alpin-p.webp",
+   "width": 800
+  },
+  "w": 960,
+  "h": 720,
+  "alt": "Cycliste avec sacoches sur une route longeant un lac bleu et des montagnes.",
+  "legende": ""
+ },
+ "f65": {
+  "src": "/photos/x-cassin/lago-di-carezza-et-latemar-g.webp",
+  "petit": {
+   "src": "/photos/x-cassin/lago-di-carezza-et-latemar-p.webp",
+   "width": 800
+  },
+  "w": 960,
+  "h": 720,
+  "alt": "Eau turquoise du Lago di Carezza, forêt de conifères et sommets calcaires au fond.",
+  "legende": "La même photo que 10…0 touristes, parqués au bord du Lago di Carezza."
+ },
+ "f66": {
+  "src": "/photos/x-cassin/montee-a-velo-au-passo-fedaia-g.webp",
+  "petit": {
+   "src": "/photos/x-cassin/montee-a-velo-au-passo-fedaia-p.webp",
+   "width": 800
+  },
+  "w": 960,
+  "h": 720,
+  "alt": "Un cycliste chargé de bagages et d’une remorque franchit un virage de la route de montagne.",
+  "legende": "Dans les derniers raides virages du Passo Fedaia, nous sommes obligés de faire des virages dans les virages !"
+ },
+ "f67": {
+  "src": "/photos/x-cassin/nuit-improvisee-sous-un-pont-g.webp",
+  "petit": {
+   "src": "/photos/x-cassin/nuit-improvisee-sous-un-pont-p.webp",
+   "width": 800
+  },
+  "w": 960,
+  "h": 720,
+  "alt": "Un train rouge passe sur un pont de pierre au-dessus de vélos posés dans l’herbe.",
+  "legende": "Après une nuit au château, nuit improvisée sous les ponts !"
+ },
+ "f68": {
+  "src": "/photos/x-cassin/pass-dal-fuorn-2149-metres-g.webp",
+  "petit": {
+   "src": "/photos/x-cassin/pass-dal-fuorn-2149-metres-p.webp",
+   "width": 800
+  },
+  "w": 960,
+  "h": 720,
+  "alt": "Yann et Anaïs souriants devant un panneau Pass dal Fuorn à 2149 m.",
+  "legende": "Pass dal Fuorn, 2 149 m."
+ },
+ "f69": {
+  "src": "/photos/x-cassin/pause-dans-la-montee-au-passo-costalunga-g.webp",
+  "petit": {
+   "src": "/photos/x-cassin/pause-dans-la-montee-au-passo-costalunga-p.webp",
+   "width": 800
+  },
+  "w": 960,
+  "h": 720,
+  "alt": "Vélos chargés contre un mur de pierre, une personne se désaltère au bord de la route.",
+  "legende": "Pause boisson dans la chaude montée au Passo Costalunga !"
+ },
+ "f70": {
+  "src": "/photos/x-cassin/pause-eau-dans-la-montee-au-pass-dal-fuorn-g.webp",
+  "petit": {
+   "src": "/photos/x-cassin/pause-eau-dans-la-montee-au-pass-dal-fuorn-p.webp",
+   "width": 720
+  },
+  "w": 720,
+  "h": 960,
+  "alt": "Cycliste au bord d’un passage aménagé au pied d’une paroi et d’un torrent rocheux.",
+  "legende": ""
+ },
+ "f73": {
+  "src": "/photos/x-cassin/toits-et-clocher-de-glorenza-g.webp",
+  "petit": {
+   "src": "/photos/x-cassin/toits-et-clocher-de-glorenza-p.webp",
+   "width": 800
+  },
+  "w": 960,
+  "h": 720,
+  "alt": "Toits de tuiles rouges et clocher du village de Glorenza sous un ciel nuageux.",
+  "legende": "Et avec la vue sur le clocher de Glorenza !"
+ },
+ "f74": {
+  "src": "/photos/x-cassin/velo-charge-dans-une-montee-alpine-g.webp",
+  "petit": {
+   "src": "/photos/x-cassin/velo-charge-dans-une-montee-alpine-p.webp",
+   "width": 800
+  },
+  "w": 960,
+  "h": 720,
+  "alt": "Cycliste pousse un vélo chargé de sacoches et matériel dans une montée rocheuse.",
+  "legende": "Lourd !!!"
+ },
+ "f75": {
+  "src": "/photos/x-cassin/velo-dans-les-vergers-de-la-vallee-de-l-adige-g.webp",
+  "petit": {
+   "src": "/photos/x-cassin/velo-dans-les-vergers-de-la-vallee-de-l-adige-p.webp",
+   "width": 800
+  },
+  "w": 960,
+  "h": 720,
+  "alt": "Cycliste sur une piste longeant des plantations et de grands filets agricoles.",
+  "legende": "La pomme et le raisin occupent toute la vallée de l’Adige !"
+ },
+ "f76": {
+  "src": "/photos/x-cassin/abri-jaune-dans-les-rochers-du-piz-badile-g.webp",
+  "petit": {
+   "src": "/photos/x-cassin/abri-jaune-dans-les-rochers-du-piz-badile-p.webp",
+   "width": 800
+  },
+  "w": 960,
+  "h": 721,
+  "alt": "Un petit abri jaune est installé sur une terrasse rocheuse, près de cordes et de sacs.",
+  "legende": "Le petit bivouac de tôle, au sommet."
+ },
+ "f77": {
+  "src": "/photos/x-cassin/approche-du-badile-avec-le-materiel-g.webp",
+  "petit": {
+   "src": "/photos/x-cassin/approche-du-badile-avec-le-materiel-p.webp",
+   "width": 800
+  },
+  "w": 960,
+  "h": 721,
+  "alt": "Deux personnes au milieu des blocs avec des sacs et la vallée en contrebas.",
+  "legende": "Cordes, matos et 8 l d’eau pour le bivouac… les pauses sont nécessaires !"
+ },
+ "f78": {
+  "src": "/photos/x-cassin/arche-de-neige-en-montagne-g.webp",
+  "petit": {
+   "src": "/photos/x-cassin/arche-de-neige-en-montagne-p.webp",
+   "width": 800
+  },
+  "w": 960,
+  "h": 721,
+  "alt": "Un marcheur franchit des rochers près d’une arche creusée dans une masse de neige ou de glace.",
+  "legende": ""
+ },
+ "f79": {
+  "src": "/photos/x-cassin/arche-de-neige-vers-les-cols-g.webp",
+  "petit": {
+   "src": "/photos/x-cassin/arche-de-neige-vers-les-cols-p.webp",
+   "width": 800
+  },
+  "w": 960,
+  "h": 721,
+  "alt": "Un marcheur en rouge est visible près d’une imposante arche de neige ou de glace sombre.",
+  "legende": "Belle découverte dans l’interminable mais magnifique descente via les passi Porcellizzo et Trubiscana…"
+ },
+ "f81": {
+  "src": "/photos/x-cassin/cordee-dans-les-rochers-du-badile-g.webp",
+  "petit": {
+   "src": "/photos/x-cassin/cordee-dans-les-rochers-du-badile-p.webp",
+   "width": 800
+  },
+  "w": 960,
+  "h": 721,
+  "alt": "Deux alpinistes chargés de sacs posent sur des blocs devant une grande montagne rocheuse.",
+  "legende": ""
+ },
+ "f82": {
+  "src": "/photos/x-cassin/crepuscule-sur-les-montagnes-alpines-g.webp",
+  "petit": {
+   "src": "/photos/x-cassin/crepuscule-sur-les-montagnes-alpines-p.webp",
+   "width": 800
+  },
+  "w": 960,
+  "h": 721,
+  "alt": "Les crêtes sombres se succèdent dans une lumière de crépuscule, en bordure d’une grande paroi.",
+  "legende": "Le soir, depuis la paroi."
+ },
+ "f83": {
+  "src": "/photos/x-cassin/dernieres-longueurs-sous-la-pluie-g.webp",
+  "petit": {
+   "src": "/photos/x-cassin/dernieres-longueurs-sous-la-pluie-p.webp",
+   "width": 800
+  },
+  "w": 960,
+  "h": 721,
+  "alt": "Une grimpeuse au casque vert et à la capuche bleue rassemble des cordes au relais.",
+  "legende": "Pluie et grêle nous accompagneront dans les deux dernières longueurs."
+ },
+ "f84": {
+  "src": "/photos/x-cassin/diedre-rebuffat-piz-badile-g.webp",
+  "petit": {
+   "src": "/photos/x-cassin/diedre-rebuffat-piz-badile-p.webp",
+   "width": 720
+  },
+  "w": 721,
+  "h": 960,
+  "alt": "Grimpeur encordé dans le dièdre d’une grande paroi de granite clair.",
+  "legende": "Le fameux dièdre Rébuffat, qui marque le début des difficultés."
+ },
+ "f85": {
+  "src": "/photos/x-cassin/escalade-a-la-frontale-g.webp",
+  "petit": {
+   "src": "/photos/x-cassin/escalade-a-la-frontale-p.webp",
+   "width": 800
+  },
+  "w": 960,
+  "h": 721,
+  "alt": "Une petite silhouette éclairée grimpe sur une dalle sombre au milieu de la nuit.",
+  "legende": "Quelques longueurs à la frontale avant de trouver un bon bivouac."
+ },
+ "f86": {
+  "src": "/photos/x-cassin/escalade-sur-le-granite-du-badile-g.webp",
+  "petit": {
+   "src": "/photos/x-cassin/escalade-sur-le-granite-du-badile-p.webp",
+   "width": 720
+  },
+  "w": 721,
+  "h": 960,
+  "alt": "Grimpeurs chargés de sacs sur une dalle inclinée en granite au-dessus de la paroi.",
+  "legende": ""
+ },
+ "f87": {
+  "src": "/photos/x-cassin/escalade-sur-les-dalles-ensoleillees-g.webp",
+  "petit": {
+   "src": "/photos/x-cassin/escalade-sur-les-dalles-ensoleillees-p.webp",
+   "width": 800
+  },
+  "w": 960,
+  "h": 721,
+  "alt": "Une grimpeuse au casque vert et à la veste rouge traverse une dalle de granit sous un ciel bleu.",
+  "legende": "Dans les dalles du Badile."
+ },
+ "f88": {
+  "src": "/photos/x-cassin/escalade-sur-les-grandes-dalles-du-badile-g.webp",
+  "petit": {
+   "src": "/photos/x-cassin/escalade-sur-les-grandes-dalles-du-badile-p.webp",
+   "width": 800
+  },
+  "w": 960,
+  "h": 721,
+  "alt": "Deux petites silhouettes encordées progressent sur une dalle inclinée face à une vallée.",
+  "legende": ""
+ },
+ "f89": {
+  "src": "/photos/x-cassin/grande-paroi-au-dessus-du-vallon-g.webp",
+  "petit": {
+   "src": "/photos/x-cassin/grande-paroi-au-dessus-du-vallon-p.webp",
+   "width": 800
+  },
+  "w": 960,
+  "h": 721,
+  "alt": "Une grimpeuse évolue sur une paroi rocheuse verticale au-dessus du fond d’une vallée.",
+  "legende": ""
+ },
+ "f90": {
+  "src": "/photos/x-cassin/grimpeur-dans-un-diedre-de-granit-g.webp",
+  "petit": {
+   "src": "/photos/x-cassin/grimpeur-dans-un-diedre-de-granit-p.webp",
+   "width": 720
+  },
+  "w": 721,
+  "h": 960,
+  "alt": "Un alpiniste encordé progresse dans une rainure entre deux murs rocheux.",
+  "legende": ""
+ },
+ "f91": {
+  "src": "/photos/x-cassin/grimpeuse-au-piz-badile-g.webp",
+  "petit": {
+   "src": "/photos/x-cassin/grimpeuse-au-piz-badile-p.webp",
+   "width": 800
+  },
+  "w": 960,
+  "h": 721,
+  "alt": "Une grimpeuse au casque vert et à la veste rose s’élève sur le granit.",
+  "legende": ""
+ },
+ "f92": {
+  "src": "/photos/x-cassin/halte-nocturne-d-une-grimpeuse-g.webp",
+  "petit": {
+   "src": "/photos/x-cassin/halte-nocturne-d-une-grimpeuse-p.webp",
+   "width": 800
+  },
+  "w": 960,
+  "h": 721,
+  "alt": "Une grimpeuse au casque vert et à la veste bleue s’assoit sur le rocher à la lueur d’une lampe.",
+  "legende": ""
+ },
+ "f93": {
+  "src": "/photos/x-cassin/l-eau-au-relais-g.webp",
+  "petit": {
+   "src": "/photos/x-cassin/l-eau-au-relais-p.webp",
+   "width": 800
+  },
+  "w": 960,
+  "h": 721,
+  "alt": "Un alpiniste penché près d’un sac tient une bouteille sur une dalle rocheuse.",
+  "legende": "L’eau, une denrée rare !"
+ },
+ "f94": {
+  "src": "/photos/x-cassin/pause-a-la-cabane-sasc-fura-g.webp",
+  "petit": {
+   "src": "/photos/x-cassin/pause-a-la-cabane-sasc-fura-p.webp",
+   "width": 800
+  },
+  "w": 960,
+  "h": 721,
+  "alt": "Une femme souriante est assise à table dehors devant une assiette de pâtes.",
+  "legende": "Pause à la cabane Sasc Fura pour une bonne pasta pesto."
+ },
+ "f95": {
+  "src": "/photos/x-cassin/point-culminant-rocheux-sous-les-nuages-g.webp",
+  "petit": {
+   "src": "/photos/x-cassin/point-culminant-rocheux-sous-les-nuages-p.webp",
+   "width": 720
+  },
+  "w": 721,
+  "h": 960,
+  "alt": "Une silhouette lève les bras sur une crête rocheuse dentelée sous un ciel nuageux.",
+  "legende": ""
+ },
+ "f98": {
+  "src": "/photos/x-cassin/progression-sur-une-vire-rocheuse-g.webp",
+  "petit": {
+   "src": "/photos/x-cassin/progression-sur-une-vire-rocheuse-p.webp",
+   "width": 800
+  },
+  "w": 960,
+  "h": 721,
+  "alt": "Une grimpeuse casquée, un sac bleu sur le dos et du matériel au baudrier, s’appuie sur une vire exposée.",
+  "legende": ""
+ },
+ "f99": {
+  "src": "/photos/x-cassin/rappel-sur-une-dalle-de-granit-g.webp",
+  "petit": {
+   "src": "/photos/x-cassin/rappel-sur-une-dalle-de-granit-p.webp",
+   "width": 800
+  },
+  "w": 960,
+  "h": 721,
+  "alt": "Une personne encordée descend une vaste dalle rocheuse, vue du haut de la paroi.",
+  "legende": ""
+ },
+ "f100": {
+  "src": "/photos/x-cassin/sommet-du-piz-badile-g.webp",
+  "petit": {
+   "src": "/photos/x-cassin/sommet-du-piz-badile-p.webp",
+   "width": 800
+  },
+  "w": 960,
+  "h": 721,
+  "alt": "Deux alpinistes souriants aux casques verts prennent un portrait devant les montagnes et les nuages.",
+  "legende": "Sommet !"
+ },
+ "f101": {
+  "src": "/photos/x-cassin/alpiniste-entre-les-blocs-g.webp",
+  "petit": {
+   "src": "/photos/x-cassin/alpiniste-entre-les-blocs-p.webp",
+   "width": 800
+  },
+  "w": 960,
+  "h": 721,
+  "alt": "Un homme en casque blanc sourit, installé dans une cavité entre de gros blocs de rocher.",
+  "legende": ""
+ },
+ "f102": {
+  "src": "/photos/x-cassin/assurage-au-pied-d-une-paroi-g.webp",
+  "petit": {
+   "src": "/photos/x-cassin/assurage-au-pied-d-une-paroi-p.webp",
+   "width": 720
+  },
+  "w": 721,
+  "h": 960,
+  "alt": "Un alpiniste au casque blanc manipule des cordes rouges et vertes devant le rocher.",
+  "legende": ""
+ },
+ "f103": {
+  "src": "/photos/x-cassin/cheminee-d-escalade-etroite-g.webp",
+  "petit": {
+   "src": "/photos/x-cassin/cheminee-d-escalade-etroite-p.webp",
+   "width": 800
+  },
+  "w": 960,
+  "h": 721,
+  "alt": "Un grimpeur et ses cordes se faufilent dans une cavité rocheuse sombre.",
+  "legende": "« Putana, mais c’est pas de l’escalade ça, c’est de la spéléo ! »"
+ },
+ "f104": {
+  "src": "/photos/x-cassin/cordee-dans-le-rocher-g.webp",
+  "petit": {
+   "src": "/photos/x-cassin/cordee-dans-le-rocher-p.webp",
+   "width": 800
+  },
+  "w": 960,
+  "h": 721,
+  "alt": "Trois alpinistes casqués sourient devant la paroi, avec des cordes sur les épaules.",
+  "legende": "Avec Marco Gianola."
+ },
+ "f105": {
+  "src": "/photos/x-cassin/cordee-en-cheminee-g.webp",
+  "petit": {
+   "src": "/photos/x-cassin/cordee-en-cheminee-p.webp",
+   "width": 720
+  },
+  "w": 720,
+  "h": 960,
+  "alt": "Un grimpeur au casque vert et à la veste rouge se tient dans une cheminée de calcaire gris, relié aux cordes.",
+  "legende": ""
+ },
+ "f106": {
+  "src": "/photos/x-cassin/cordes-sous-un-bloc-rocheux-g.webp",
+  "petit": {
+   "src": "/photos/x-cassin/cordes-sous-un-bloc-rocheux-p.webp",
+   "width": 800
+  },
+  "w": 960,
+  "h": 721,
+  "alt": "Un grimpeur se tient sous un surplomb, plusieurs cordes rouges et vertes courant vers son relais.",
+  "legende": ""
+ },
+ "f107": {
+  "src": "/photos/x-cassin/couloir-rocheux-et-cordes-g.webp",
+  "petit": {
+   "src": "/photos/x-cassin/couloir-rocheux-et-cordes-p.webp",
+   "width": 720
+  },
+  "w": 721,
+  "h": 960,
+  "alt": "Des cordes rouges remontent un couloir de rocher gris encaissé.",
+  "legende": ""
+ },
+ "f108": {
+  "src": "/photos/x-cassin/deux-grimpeurs-dans-une-grande-voie-g.webp",
+  "petit": {
+   "src": "/photos/x-cassin/deux-grimpeurs-dans-une-grande-voie-p.webp",
+   "width": 720
+  },
+  "w": 720,
+  "h": 960,
+  "alt": "Deux alpinistes sont espacés dans un couloir rocheux, une corde verte reliant le bas à la paroi.",
+  "legende": ""
+ },
+ "f109": {
+  "src": "/photos/x-cassin/escalade-dans-une-cheminee-sombre-g.webp",
+  "petit": {
+   "src": "/photos/x-cassin/escalade-dans-une-cheminee-sombre-p.webp",
+   "width": 720
+  },
+  "w": 721,
+  "h": 960,
+  "alt": "Un alpiniste encordé progresse entre les parois sombres d’une cheminée.",
+  "legende": ""
+ },
+ "f110": {
+  "src": "/photos/x-cassin/escalade-en-opposition-a-contre-jour-g.webp",
+  "petit": {
+   "src": "/photos/x-cassin/escalade-en-opposition-a-contre-jour-p.webp",
+   "width": 720
+  },
+  "w": 721,
+  "h": 960,
+  "alt": "La silhouette d’un grimpeur fait le pont entre deux parois, les cordes descendant sous lui.",
+  "legende": "À l’ancienne, les cotations annoncées paraissent parfois lunaires."
+ },
+ "f111": {
+  "src": "/photos/x-cassin/escalade-en-opposition-dans-une-fissure-g.webp",
+  "petit": {
+   "src": "/photos/x-cassin/escalade-en-opposition-dans-une-fissure-p.webp",
+   "width": 720
+  },
+  "w": 720,
+  "h": 960,
+  "alt": "Un grimpeur casqué s’appuie entre deux parois rocheuses verticales très rapprochées.",
+  "legende": ""
+ },
+ "f112": {
+  "src": "/photos/x-cassin/escalade-sous-des-blocs-coinces-g.webp",
+  "petit": {
+   "src": "/photos/x-cassin/escalade-sous-des-blocs-coinces-p.webp",
+   "width": 800
+  },
+  "w": 960,
+  "h": 721,
+  "alt": "Un alpiniste au casque vert descend ou grimpe dans une faille rocheuse, une corde rouge à ses côtés.",
+  "legende": ""
+ },
+ "f113": {
+  "src": "/photos/x-cassin/fissure-finale-du-pizzo-d-eghen-g.webp",
+  "petit": {
+   "src": "/photos/x-cassin/fissure-finale-du-pizzo-d-eghen-p.webp",
+   "width": 720
+  },
+  "w": 721,
+  "h": 960,
+  "alt": "Un grimpeur en rouge progresse dans une fissure verticale sur une paroi grise.",
+  "legende": "La dernière longueur de la variante, une fissure digne des belles longueurs chamoniardes, 6a."
+ },
+ "f114": {
+  "src": "/photos/x-cassin/paroi-du-pizzo-d-eghen-g.webp",
+  "petit": {
+   "src": "/photos/x-cassin/paroi-du-pizzo-d-eghen-p.webp",
+   "width": 800
+  },
+  "w": 960,
+  "h": 721,
+  "alt": "Une haute paroi rocheuse grise s’élève au-dessus d’une pente ponctuée de verdure sous un ciel bleu.",
+  "legende": "Pizzo d’Eghen."
+ },
+ "f116": {
+  "src": "/photos/x-cassin/passage-dans-un-amas-rocheux-g.webp",
+  "petit": {
+   "src": "/photos/x-cassin/passage-dans-un-amas-rocheux-p.webp",
+   "width": 720
+  },
+  "w": 721,
+  "h": 960,
+  "alt": "Un casque et une veste rouge apparaissent dans la profondeur d’une étroite cavité entre des blocs.",
+  "legende": ""
+ },
+ "f117": {
+  "src": "/photos/x-cassin/pins-et-montagnes-a-lhorizon-g.webp",
+  "petit": {
+   "src": "/photos/x-cassin/pins-et-montagnes-a-lhorizon-p.webp",
+   "width": 800
+  },
+  "w": 960,
+  "h": 721,
+  "alt": "Des pins occupent le premier plan devant une succession de montagnes bleutées.",
+  "legende": ""
+ },
+ "f118": {
+  "src": "/photos/x-cassin/relais-au-dessus-de-la-foret-g.webp",
+  "petit": {
+   "src": "/photos/x-cassin/relais-au-dessus-de-la-foret-p.webp",
+   "width": 800
+  },
+  "w": 960,
+  "h": 721,
+  "alt": "Un grimpeur casqué se tient au relais entre deux parois au-dessus d’un versant boisé.",
+  "legende": ""
+ },
+ "f119": {
+  "src": "/photos/x-cassin/relais-dans-une-paroi-raide-g.webp",
+  "petit": {
+   "src": "/photos/x-cassin/relais-dans-une-paroi-raide-p.webp",
+   "width": 720
+  },
+  "w": 721,
+  "h": 960,
+  "alt": "Une grimpeuse au casque vert et à la veste rose est installée dans une fissure avec plusieurs cordes.",
+  "legende": ""
+ },
+ "f120": {
+  "src": "/photos/x-cassin/sortie-d-une-cavite-rocheuse-g.webp",
+  "petit": {
+   "src": "/photos/x-cassin/sortie-d-une-cavite-rocheuse-p.webp",
+   "width": 800
+  },
+  "w": 960,
+  "h": 721,
+  "alt": "Une grimpeuse au casque vert et au haut bleu émerge d’une cavité de rocher gris.",
+  "legende": ""
+ },
+ "f121": {
+  "src": "/photos/x-cassin/variante-du-pizzo-d-eghen-en-7a-g.webp",
+  "petit": {
+   "src": "/photos/x-cassin/variante-du-pizzo-d-eghen-en-7a-p.webp",
+   "width": 720
+  },
+  "w": 720,
+  "h": 960,
+  "alt": "Un grimpeur encordé progresse sous un dévers rocheux, vers la lumière.",
+  "legende": "Première longueur de la variante, 7a."
+ },
+ "o3": {
+  "src": "/photos/x-cassin/x-cassin-borgnet-aquioupou-03-g.webp",
+  "petit": {
+   "src": "/photos/x-cassin/x-cassin-borgnet-aquioupou-03-p.webp",
+   "width": 800
+  },
+  "w": 2048,
+  "h": 1538,
+  "alt": "Portrait de Yann et Anaïs au pied d’une croix de sommet dans les nuages.",
+  "legende": "Sommet !"
+ },
+ "o9": {
+  "src": "/photos/x-cassin/x-cassin-borgnet-aquioupou-09-g.webp",
+  "petit": {
+   "src": "/photos/x-cassin/x-cassin-borgnet-aquioupou-09-p.webp",
+   "width": 800
+  },
+  "w": 2048,
+  "h": 1538,
+  "alt": "Anaïs au milieu du matériel de bivouac, les silhouettes de montagnes au crépuscule derrière elle.",
+  "legende": "Notre bivouac dans la face du Badile."
+ },
+ "o12": {
+  "src": "/photos/x-cassin/x-cassin-borgnet-aquioupou-12-g.webp",
+  "petit": {
+   "src": "/photos/x-cassin/x-cassin-borgnet-aquioupou-12-p.webp",
+   "width": 800
+  },
+  "w": 2048,
+  "h": 1538,
+  "alt": "Yann en doudoune noire, sac de couchage bleu et réchaud à côté sur une petite vire.",
+  "legende": "Yann au bivouac."
+ },
+ "o15": {
+  "src": "/photos/x-cassin/x-cassin-borgnet-aquioupou-15-g.webp",
+  "petit": {
+   "src": "/photos/x-cassin/x-cassin-borgnet-aquioupou-15-p.webp",
+   "width": 800
+  },
+  "w": 2048,
+  "h": 1538,
+  "alt": "Anaïs assise dans un petit abri en bois, équipements et couchages autour d’elle.",
+  "legende": "La seconde nuit, dans le petit bivouac du sommet."
+ },
+ "o17": {
+  "src": "/photos/x-cassin/x-cassin-borgnet-aquioupou-17-g.webp",
+  "petit": {
+   "src": "/photos/x-cassin/x-cassin-borgnet-aquioupou-17-p.webp",
+   "width": 800
+  },
+  "w": 2048,
+  "h": 1538,
+  "alt": "Yann et Anaïs souriants, avec pierriers et montagnes dans le fond.",
+  "legende": "Au sommet du Badile, l’orage est passé."
+ },
+ "o18": {
+  "src": "/photos/x-cassin/x-cassin-borgnet-aquioupou-18-g.webp",
+  "petit": {
+   "src": "/photos/x-cassin/x-cassin-borgnet-aquioupou-18-p.webp",
+   "width": 800
+  },
+  "w": 2048,
+  "h": 1538,
+  "alt": "Yann et Anaïs sourient sous la toile de tente, emmitouflés dans leurs sacs de couchage.",
+  "legende": "Sous la tente."
+ }
+}

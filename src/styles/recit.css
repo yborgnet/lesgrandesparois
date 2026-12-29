@@ -46,3 +46,5 @@
 .xs-nom{display:block;font:600 16px/1.3 Manrope,sans-serif}
 .xs-parois.mobile-seul{gap:12px}.xs-parois.mobile-seul ul{margin-top:0}
 @media (min-width:900px){.xa-hero .hero-photo{object-position:100% 30%}}
+@media (min-width:900px){.xc-hero .hero-photo{object-position:50% 45%}}
+.xs-paire{align-items:start}

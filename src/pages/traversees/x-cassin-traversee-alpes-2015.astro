@@ -1,0 +1,104 @@
+---
+/** Récit X-Cassin (été 2015). Textes de Yann dans src/data/x-cassin.json, à ne pas réécrire.
+ *  Photos et légendes de 2015 : src/data/x-cassin.photos.json (f = page X-Cassin, o = sélection haute définition). */
+import Page from '../../layouts/Page.astro';
+import EnTete from '../../components/EnTete.astro';
+import Dessin from '../../components/Dessin.astro';
+import Photo from '../../components/Photo.astro';
+import Visionneuse from '../../components/Visionneuse.astro';
+import { lien } from '../../data/site';
+import '../../styles/recit.css';
+import recit from '../../data/x-cassin.json';
+import fichiers from '../../data/x-cassin.photos.json';
+
+type F = { src: string; petit: { src: string; width: number }; w: number; h: number; alt: string; legende: string };
+const ph = (n: string) => (fichiers as Record<string, F>)[n];
+const t = (x: string) => x.replace(/ ([;:?!»])/g, '\u00a0$1').replace(/« /g, '«\u00a0');
+const s: Record<string, string[]> = Object.fromEntries(recit.parties.map((x) => [x.id, x.paragraphes.map(t)]));
+const titres: Record<string, string | null> = Object.fromEntries(recit.parties.map((x) => [x.id, x.intertitre]));
+const [nom, sousTitre] = recit.titre.split(' : ');
+const parois = [
+  { nom: 'Cima Ovest', voie: 'Cassin-Ratti, 1935' },
+  { nom: 'Piccolissima', voie: 'Cassin-Vitali-Pozzi, 1934' },
+  { nom: 'Torre Trieste', voie: 'Cassin-Ratti, 1935' },
+  { nom: 'Piz Badile', voie: 'Face nord-est, 1937' },
+  { nom: 'Pizzo d’Eghen', voie: 'Cassin-Comi, 1932' },
+  { nom: 'Walker', voie: 'Grandes Jorasses', detail: 'trop de neige' },
+];
+const dansLeTexte = new Set(['f103', 'f104', 'f12', 'f121', 'f16', 'f19', 'f28', 'f30', 'f32', 'f33', 'f34', 'f37', 'f41', 'f45', 'f48', 'f49', 'f51', 'f54', 'f58', 'f6', 'f61', 'f62', 'f63', 'f65', 'f66', 'f67', 'f68', 'f73', 'f77', 'f83', 'f84', 'f87', 'f94', 'o15', 'o17', 'o18', 'o9']);
+const reste = Object.keys(fichiers).filter((k) => !dansLeTexte.has(k));
+const large = '(min-width:1300px) 1200px, 100vw', demi = '(min-width:900px) 55vw, 100vw';
+---
+<Page titre="X-Cassin 2015 – Traversée des Alpes à vélo et en grimpe | Yann Borgnet" description="En 2015, Yann Borgnet et Anaïs Aquioupou rallient cinq grandes voies de Riccardo Cassin à vélo, des Dolomites au Piz Badile et au Pizzo d’Eghen." image={ph('f6').src}>
+  <div class="hero nuit xs-hero xc-hero">
+    <Photo {...ph('f6')} zoom={false} class="hero-photo" />
+    <EnTete actif="traversees" />
+    <div class="hero-texte">
+      <p class="sur">RÉCIT, ÉTÉ 2015</p>
+      <h1>{nom}<span class="xs-deux-points"> :</span> <span class="xs-sous">{sousTitre}</span></h1>
+      <p class="xs-cles">Trois semaines à vélo et en paroi, de Cortina à Annecy, avec Anaïs Aquioupou</p>
+    </div>
+  </div>
+  <main class="xs">
+    <div class="xs-texte"><p class="xs-entree">{s.intro[0]}</p>{s.intro.slice(1).map((x) => <p>{x}</p>)}</div>
+    <section class="xs-carte nuit" aria-label="La traversée, paroi par paroi">
+      <div>
+        <Dessin nom="traversees/cassin" />
+        <ol class="xs-parois mobile-seul">{parois.map((x, i) => <li><ul><li><i>{i + 1}</i><span><b class="xs-nom">{x.nom}</b>{x.voie}{x.detail && <small>{x.detail}</small>}</span></li></ul></li>)}</ol>
+      </div>
+    </section>
+
+    <h2>{titres.cime}</h2>
+    <div class="xs-duo"><div>{s.cime.slice(0, 2).map((x) => <p>{x}</p>)}</div><figure><Photo {...ph('f16')} sizes={demi} /><figcaption>{ph('f16').legende}</figcaption></figure></div>
+    <div class="xs-paire">{['f28', 'f19', 'f12'].map((k) => <figure style={`--r:${ph(k).w / ph(k).h}`}><Photo {...ph(k)} sizes={demi} /><figcaption>{ph(k).legende}</figcaption></figure>)}</div>
+    <div class="xs-texte">{s.cime.slice(2, 4).map((x) => <p>{x}</p>)}</div>
+    <div class="xs-duo inverse"><div>{s.cime.slice(4, 5).map((x) => <p>{x}</p>)}</div><figure><Photo {...ph('f33')} sizes={demi} /><figcaption>{ph('f33').legende}</figcaption></figure></div>
+
+    <h2>{titres.trieste}</h2>
+    <div class="xs-duo"><div>{s.trieste.slice(0, 2).map((x) => <p>{x}</p>)}</div><figure><Photo {...ph('f34')} sizes={demi} /><figcaption>{ph('f34').legende}</figcaption></figure></div>
+    <div class="xs-duo inverse"><div>{s.trieste.slice(2, 4).map((x) => <p>{x}</p>)}</div><figure><Photo {...ph('f37')} sizes={demi} /><figcaption>{ph('f37').legende}</figcaption></figure></div>
+    <div class="xs-paire">{['f30', 'f41'].map((k) => <figure style={`--r:${ph(k).w / ph(k).h}`}><Photo {...ph(k)} sizes={demi} /><figcaption>{ph(k).legende}</figcaption></figure>)}</div>
+    <div class="xs-texte">{s.trieste.slice(4, 7).map((x) => <p>{x}</p>)}</div>
+
+    <h2>{titres.velo}</h2>
+    <div class="xs-duo"><div>{s.velo.slice(0, 2).map((x) => <p>{x}</p>)}</div><figure><Photo {...ph('f32')} sizes={demi} /><figcaption>{ph('f32').legende}</figcaption></figure></div>
+    <div class="xs-duo inverse"><div>{s.velo.slice(2, 3).map((x) => <p>{x}</p>)}</div><figure><Photo {...ph('f66')} sizes={demi} /><figcaption>{ph('f66').legende}</figcaption></figure></div>
+    <div class="xs-paire">{['f45', 'f63'].map((k) => <figure style={`--r:${ph(k).w / ph(k).h}`}><Photo {...ph(k)} sizes={demi} /><figcaption>{ph(k).legende}</figcaption></figure>)}</div>
+    <div class="xs-duo"><div>{s.velo.slice(3, 4).map((x) => <p>{x}</p>)}</div><figure><Photo {...ph('f65')} sizes={demi} /><figcaption>{ph('f65').legende}</figcaption></figure></div>
+    <div class="xs-duo inverse"><div>{s.velo.slice(4, 6).map((x) => <p>{x}</p>)}</div><figure><Photo {...ph('f58')} sizes={demi} /><figcaption>{ph('f58').legende}</figcaption></figure></div>
+    <div class="xs-paire">{['f54', 'f51'].map((k) => <figure style={`--r:${ph(k).w / ph(k).h}`}><Photo {...ph(k)} sizes={demi} /><figcaption>{ph(k).legende}</figcaption></figure>)}</div>
+    <div class="xs-duo"><div>{s.velo.slice(6, 8).map((x) => <p>{x}</p>)}</div><figure><Photo {...ph('f62')} sizes={demi} /><figcaption>{ph('f62').legende}</figcaption></figure></div>
+    <div class="xs-texte">{s.velo.slice(8, 10).map((x) => <p>{x}</p>)}</div>
+    <div class="xs-duo inverse"><div>{s.velo.slice(10, 11).map((x) => <p>{x}</p>)}</div><figure><Photo {...ph('f49')} sizes={demi} /><figcaption>{ph('f49').legende}</figcaption></figure></div>
+    <div class="xs-paire">{['f73', 'f61'].map((k) => <figure style={`--r:${ph(k).w / ph(k).h}`}><Photo {...ph(k)} sizes={demi} /><figcaption>{ph(k).legende}</figcaption></figure>)}</div>
+    <div class="xs-duo"><div>{s.velo.slice(11, 13).map((x) => <p>{x}</p>)}</div><figure><Photo {...ph('f68')} sizes={demi} /><figcaption>{ph('f68').legende}</figcaption></figure></div>
+    <div class="xs-duo inverse"><div>{s.velo.slice(13, 14).map((x) => <p>{x}</p>)}</div><figure><Photo {...ph('f67')} sizes={demi} /><figcaption>{ph('f67').legende}</figcaption></figure></div>
+    <div class="xs-duo"><div>{s.velo.slice(14, 16).map((x) => <p>{x}</p>)}</div><figure><Photo {...ph('f48')} sizes={demi} /><figcaption>{ph('f48').legende}</figcaption></figure></div>
+
+    <h2>{titres.badile}</h2>
+    <div class="xs-duo"><div>{s.badile.slice(0, 2).map((x) => <p>{x}</p>)}</div><figure><Photo {...ph('f77')} sizes={demi} /><figcaption>{ph('f77').legende}</figcaption></figure></div>
+    <div class="xs-paire">{['f94', 'f84', 'f87'].map((k) => <figure style={`--r:${ph(k).w / ph(k).h}`}><Photo {...ph(k)} sizes={demi} /><figcaption>{ph(k).legende}</figcaption></figure>)}</div>
+    <figure class="xs-large"><Photo {...ph('o9')} sizes={large} /><figcaption>{ph('o9').legende}</figcaption></figure>
+    <div class="xs-duo inverse"><div>{s.badile.slice(2, 4).map((x) => <p>{x}</p>)}</div><figure><Photo {...ph('f83')} sizes={demi} /><figcaption>{ph('f83').legende}</figcaption></figure></div>
+    <div class="xs-paire">{['o17', 'o15'].map((k) => <figure style={`--r:${ph(k).w / ph(k).h}`}><Photo {...ph(k)} sizes={demi} /><figcaption>{ph(k).legende}</figcaption></figure>)}</div>
+
+    <h2>{titres.eghen}</h2>
+    <div class="xs-duo"><div>{s.eghen.slice(0, 2).map((x) => <p>{x}</p>)}</div><figure><Photo {...ph('f104')} sizes={demi} /><figcaption>{ph('f104').legende}</figcaption></figure></div>
+    <div class="xs-duo inverse"><div>{s.eghen.slice(2, 3).map((x) => <p>{x}</p>)}</div><figure><Photo {...ph('f103')} sizes={demi} /><figcaption>{ph('f103').legende}</figcaption></figure></div>
+    <div class="xs-duo"><div>{s.eghen.slice(3, 4).map((x) => <p>{x}</p>)}</div><figure><Photo {...ph('f121')} sizes={demi} /><figcaption>{ph('f121').legende}</figcaption></figure></div>
+
+    <h2>{titres.retour}</h2>
+    <div class="xs-texte">{s.retour.slice(0, 4).map((x) => <p>{x}</p>)}</div>
+    <div class="xs-duo"><div>{s.retour.slice(4, 6).map((x) => <p>{x}</p>)}</div><figure><Photo {...ph('o18')} sizes={demi} /><figcaption>{ph('o18').legende}</figcaption></figure></div>
+    <div class="xs-texte">{s.retour.slice(6, 8).map((x) => <p>{x}</p>)}</div>
+
+    <details class="xs-galerie"><summary>Voir d’autres photos ({reste.length})</summary><div class="galerie">{reste.map((k) => <Photo {...ph(k)} sizes="(min-width:900px) 33vw, 50vw" class={ph(k).h > ph(k).w ? 'haute' : ''} />)}</div></details>
+    <p class="note xs-credit">Texte : Yann Borgnet, 2015-2016, en partie paru dans Montagnes Magazine n° 433. Photos : Yann Borgnet et Anaïs Aquioupou.</p>
+  </main>
+  <footer class="trav-fin nuit">
+    <div><p class="citation">De la Cima Ovest à la Walker, paroi par paroi.</p></div>
+    <nav aria-label="Autres traversées"><a class="suivante" href={lien('traversees/cassin/')}>Cassin <i>→</i><span>La traversée en dessins</span></a><a href={lien('traversees/')}>Toutes les traversées</a><a href={lien('#contact')}>Me contacter</a></nav>
+    <p class="mention">Silhouettes stylisées et tracés schématiques. Ils ne remplacent pas un topo.</p>
+  </footer>
+  <Visionneuse />
+</Page>
