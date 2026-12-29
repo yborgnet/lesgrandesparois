@@ -9,10 +9,11 @@
  * Récit : orthographe corrigée, passage sur l'accueil au refuge non repris.
  */
 import type { TopoPhoto, VoieTopo } from "./types";
+import dims from "./ultimo-valzer.dims.json";
 
 const f = (t: string) => ({ fr: t, en: t, it: t });
 const P = "/photos/ultimo-valzer/";
-const ph = (nom: string, alt: string, width = 1600, height = 1068): TopoPhoto => ({ src: `${P}${nom}-1600.jpg`, small: { src: `${P}${nom}-800.jpg`, width: 800 }, alt: f(alt), caption: f("Ultimo Valzer · ouverture, août 2020"), width, height, textLang: "fr" });
+const ph = (nom: keyof typeof dims, alt: string, width = dims[nom][0], height = dims[nom][1]): TopoPhoto => ({ src: `${P}${nom}-1600.jpg`, small: { src: `${P}${nom}-800.jpg`, width: dims[nom][2] }, alt: f(alt), caption: f("Ultimo Valzer · ouverture, août 2020"), width, height, textLang: "fr" });
 
 const grandEcart = ph("grand-ecart-mur-orange", "Grimpeur en grand écart dans un mur orange, le baudrier chargé de friends");
 const vallee = ph("mur-orange-au-dessus-de-la-vallee", "Grimpeur dans un mur orange, la vallée et les forêts très loin en dessous");
@@ -21,17 +22,17 @@ const murNoir = ph("fissure-et-mur-noir", "Grimpeur dans une fissure entre un mu
 const duel = ph("duel-de-baiocchi", "Les deux ouvreurs croisent leurs tubes d’un mètre de biscuits au pied d’une paroi, hilares");
 const casqueRouge = ph("mur-orange-casque-rouge", "Grimpeur en casque rouge sous un ciel chargé, dans un mur orange");
 const dalle = ph("dalle-sous-le-mur-jaune", "Grimpeur au sommet d’une dalle grise, sous le mur jaune déversant et la brume");
-const pilier = ph("fil-du-pilier", "Grimpeur au relais sur le fil du pilier, le vide à gauche", 1066, 1598);
+const pilier = ph("fil-du-pilier", "Grimpeur au relais sur le fil du pilier, le vide à gauche");
 const tortellini = ph("tortellini-au-bivouac", "Préparation des tortellini au bivouac, sous un toit de rocher");
 const matelas = ph("matelas-au-bivouac", "Gonflage du matelas sur la vire de bivouac, à la lumière du flash");
 const reveil = ph("reveil-au-bivouac", "Réveil dans le duvet sur la vire, le réchaud allumé au premier plan");
 const cafe = ph("cafe-au-bivouac", "Au bivouac, mains autour du réchaud, les cordes lovées sur la vire");
-const panorama = ph("bivouac-panorama", "Le bivouac sur la grande vire, face aux sommets à l’ouest de la Brenta", 1600, 774);
+const panorama = ph("bivouac-panorama", "Le bivouac sur la grande vire, face aux sommets à l’ouest de la Brenta");
 const petitDej = ph("petit-dejeuner-face-a-la-brenta", "Petit déjeuner sur la vire, assis face aux tours de la Brenta");
 const plongee = ph("dalles-vue-plongeante", "Second de cordée vu d’en haut dans les dalles, le pierrier et la forêt très loin en dessous");
 const dalleGrise = ph("dalle-grise-en-tete", "Grimpeur en tête dans une dalle grise sculptée, sous le ciel bleu");
 const murTrous = ph("mur-a-trous-en-tete", "Grimpeur en tête au pied d’un grand mur gris et orange");
-const toits = ph("sous-les-toits", "Grimpeur sous une série de toits, un pilier orange derrière lui", 1066, 1598);
+const toits = ph("sous-les-toits", "Grimpeur sous une série de toits, un pilier orange derrière lui");
 const traversee = ph("traversee-sous-les-toits", "Grimpeur minuscule au-delà des toits, en route vers le mur orange");
 
 export const ultimoValzer: VoieTopo = {
@@ -41,9 +42,9 @@ export const ultimoValzer: VoieTopo = {
   origin: "ouverture",
   updated: "2026-12-28",
   photoHero: grandEcart,
-  schema: { ...ph("topo-crozzon-trace-ensemble", "Tracé d’Ultimo Valzer sur la face Nord-Est du Crozzon di Brenta, du pied du pilier au sommet", 2400, 1600) },
+  schema: { ...ph("topo-crozzon-trace-ensemble", "Tracé d’Ultimo Valzer sur la face Nord-Est du Crozzon di Brenta, du pied du pilier au sommet") },
   download: { src: `${P}topo-crozzon-trace-ensemble-1600.jpg`, filename: "topo-ultimo-valzer-crozzon-di-brenta.jpg" },
-  sketch: { photo: ph("topo-crozzon-partie-haute-relais", "Partie haute d’Ultimo Valzer : tracé précis et relais", 2400, 1601), filename: "topo-ultimo-valzer-partie-haute-relais.jpg" },
+  sketch: { photo: ph("topo-crozzon-partie-haute-relais", "Partie haute d’Ultimo Valzer : tracé précis et relais"), filename: "topo-ultimo-valzer-partie-haute-relais.jpg" },
   name: f("Ultimo Valzer"),
   subtitle: f("Une ligne droite en face Nord-Est du Crozzon di Brenta, ouverte sans spit"),
   country: f("Italie"),
