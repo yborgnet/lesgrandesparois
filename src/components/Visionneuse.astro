@@ -10,11 +10,12 @@
   const legende = boite.querySelector('figcaption')!;
   // Une même photo peut figurer dans le récit et dans la galerie : on ne la montre qu'une fois.
   const imgs = [...document.querySelectorAll<HTMLImageElement>('[data-photo] img')];
-  const photos = [...new Map(imgs.map((i) => [i.src, i.alt])).entries()];
+  const photos = [...new Map(imgs.map((i) => [i.src, i.alt + (i.closest<HTMLElement>('[data-photo]')!.dataset.credit ? `  ·  © ${i.closest<HTMLElement>('[data-photo]')!.dataset.credit}` : '')])).entries()];
   let n = 0;
   const montre = (i: number) => {
     n = (i + photos.length) % photos.length;
-    [image.src, image.alt] = photos[n];
+    image.src = photos[n][0];
+    image.alt = photos[n][1].split('  ·  © ')[0];
     legende.textContent = `${photos[n][1]}  ·  ${n + 1} / ${photos.length}`;
   };
   imgs.forEach((i) => i.closest('button')!.addEventListener('click', () => { montre(photos.findIndex((p) => p[0] === i.src)); boite.showModal(); }));

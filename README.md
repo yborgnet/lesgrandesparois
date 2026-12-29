@@ -42,3 +42,5 @@ Les récits de voyage Jordanie 2016 et Tchad 2017 (`src/pages/voyages/`) passent
 ## Portfolio
 
 `src/components/Portfolio.astro` ferme les récits, les ouvertures et la Sardaigne : photos entières, jamais recadrées, rangées justifiées. L’ordre de la liste est l’ordre d’affichage ; y mettre une sélection, sans doublon avec le récit.
+
+Crédits photo : `src/data/credits.ts` donne l’auteur de chaque photo ; le © s’affiche en plein écran et, si la photo n’est pas de Yann, sous l’image.

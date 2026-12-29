@@ -857,7 +857,7 @@
     "legende": ""
    }
   ],
-  "credit": "Textes : Yann Borgnet, 2018-2019. Photos : Yann Borgnet. Film « Un piton de plus » de Bruno Peyronnet, 2018.",
+  "credit": "Textes : Yann Borgnet, 2018-2019. Photos : © Yann Borgnet. Film « Un piton de plus » de Bruno Peyronnet, 2018.",
   "lien_film": "https://www.youtube.com/watch?v=7zlFZ4m5aac",
   "texte_film": "Voir la bande-annonce du film"
  },
@@ -1445,17 +1445,6 @@
     "legende": "L’aube, au-dessus de Durier."
    },
    {
-    "src": "/photos/alpine-line-2015/alpine-line-2015-arete-de-neige-g.webp",
-    "petit": {
-     "src": "/photos/alpine-line-2015/alpine-line-2015-arete-de-neige-p.webp",
-     "width": 800
-    },
-    "w": 1447,
-    "h": 1087,
-    "alt": "Alpiniste encordé sur une arête de neige, au-dessus des nuages.",
-    "legende": ""
-   },
-   {
     "src": "/photos/alpine-line-2015/alpine-line-2015-lever-de-soleil-bassin-de-leschaux-g.webp",
     "petit": {
      "src": "/photos/alpine-line-2015/alpine-line-2015-lever-de-soleil-bassin-de-leschaux-p.webp",
@@ -1520,17 +1509,6 @@
     "h": 1538,
     "alt": "Alpiniste, skis sur le sac, sur une arête de l’Aletschhorn, tout l’Oberland derrière",
     "legende": ""
-   },
-   {
-    "src": "/photos/alpine-line-2015/alpine-line-2015-decollage-parapente-g.webp",
-    "petit": {
-     "src": "/photos/alpine-line-2015/alpine-line-2015-decollage-parapente-p.webp",
-     "width": 800
-    },
-    "w": 1490,
-    "h": 1056,
-    "alt": "Décollage en parapente orange, face aux montagnes.",
-    "legende": "Décollage au-dessus des vallées."
    },
    {
     "src": "/photos/alpine-line-2015/alpine-line-2015-sommet-neigeux-traversee-roseg-bernina-g.webp",
@@ -1808,7 +1786,7 @@
     "legende": "23 juillet, tous ensemble vers le Triglav, dernier sommet."
    }
   ],
-  "credit": "Textes : Yann Borgnet, 2015 et 2016, le récit de Corse ayant été publié par l’ENS Rennes. Photos : Yann Borgnet, Yoann Joly et Anne Delègue."
+  "credit": "Textes : Yann Borgnet, 2015 et 2016, le récit de Corse ayant été publié par l’ENS Rennes. Photos : © Yann Borgnet, Yoann Joly et Anne Delègue."
  },
  "tour-des-fiz-2012": {
   "traversee": "tour-des-fiz",
@@ -2020,7 +1998,7 @@
    }
   ],
   "galerie": [],
-  "credit": "Texte : Yann Borgnet, publié sur son blog My Routes en août 2012."
+  "credit": "Texte : Yann Borgnet, publié sur son blog My Routes en août 2012. Photos : © Coll. Yann Borgnet."
  },
  "glacier-noir-2011": {
   "traversee": "glacier-noir",
@@ -2117,7 +2095,7 @@
    }
   ],
   "galerie": [],
-  "credit": "Texte : Yann Borgnet, publié sur son blog My Routes en juillet 2011."
+  "credit": "Texte : Yann Borgnet, publié sur son blog My Routes en juillet 2011. Photos : © Coll. Yann Borgnet."
  },
  "bonatti-mont-blanc-2010": {
   "traversee": "bonatti",
@@ -2245,7 +2223,7 @@
    }
   ],
   "galerie": [],
-  "credit": "Texte : Yann Borgnet, publié sur son blog My Routes le 15 octobre 2010. « Ce que j’ai ressenti » vient de ses réponses au journal L’Essor."
+  "credit": "Texte : Yann Borgnet, publié sur son blog My Routes le 15 octobre 2010. « Ce que j’ai ressenti » vient de ses réponses au journal L’Essor. Photos : © Yann Borgnet et Christophe Dumarest."
  },
  "bornes-2010": {
   "traversee": null,
@@ -2623,7 +2601,7 @@
    }
   ],
   "galerie": [],
-  "credit": "Texte : Yann Borgnet, publié sur son blog My Routes le 12 juin 2010. Photos du Parmelan : Alain Borgnet. Film « Bornes to be wild » de Bruno Peyronnet."
+  "credit": "Texte : Yann Borgnet, publié sur son blog My Routes le 12 juin 2010. Photos : © Yann Borgnet et Christophe Dumarest, © Alain Borgnet au Parmelan. Film « Bornes to be wild » de Bruno Peyronnet."
  },
  "jordanie-wadi-rum-2016": {
   "traversee": null,

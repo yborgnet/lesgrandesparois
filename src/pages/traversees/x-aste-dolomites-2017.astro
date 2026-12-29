@@ -103,7 +103,7 @@ const large = '(min-width:1300px) 1200px, 100vw', demi = '(min-width:900px) 55vw
     <div class="xs-texte">{agner.p.slice(2, 4).map((x) => <p>{x}</p>)}</div>
     <div class="xs-paire">{['P1340468', 'P1340631'].map((k) => <figure style={`--r:${ph(k).w / ph(k).h}`}><Photo {...ph(k)} sizes={demi} /><figcaption>{L[k]}</figcaption></figure>)}</div>
 
-    <p class="note xs-credit">Texte et photos : Yann Borgnet. Le texte, écrit en 2021, est paru dans Vertical n° 83. En ouverture, les tours de la Brenta.</p>
+    <p class="note xs-credit">Texte et photos : © Yann Borgnet. Le texte, écrit en 2021, est paru dans Vertical n° 83. En ouverture, les tours de la Brenta.</p>
   </main>
   <Portfolio photos={portfolio.map(ph)} note="Été 2017" />
   <footer class="trav-fin nuit">

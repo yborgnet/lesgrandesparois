@@ -1,0 +1,8 @@
+---
+/** Légende d'une photo de récit, suivie du © quand la photo n'est pas de Yann. */
+import { autre } from '../data/credits';
+interface Props { texte?: string; src: string }
+const { texte, src } = Astro.props;
+const c = autre(src);
+---
+{(texte || c) && <figcaption>{texte}{texte && c && ' · '}{c && <span class="auteur">© {c}</span>}</figcaption>}

@@ -1,11 +1,12 @@
 ---
 /** Photo cliquable (ouvre la visionneuse de la page) ou simple image. */
 import { lien } from '../data/site';
+import { credit } from '../data/credits';
 interface Props { src: string; petit?: { src: string; width: number }; alt: string; w: number; h: number; sizes?: string; zoom?: boolean; class?: string }
 const { src, petit, alt, w, h, sizes = '100vw', zoom = true, class: classe } = Astro.props;
 const u = (s: string) => encodeURI(lien(s));
 const srcset = petit ? `${u(petit.src)} ${petit.width}w, ${u(src)} ${w}w` : undefined;
 ---
 {zoom
-  ? <button type="button" class:list={['photo', classe]} data-photo aria-label={`Agrandir : ${alt}`}><img src={u(src)} srcset={srcset} sizes={sizes} alt={alt} style={`--ar:${w}/${h}`} width={w} height={h} loading="lazy" decoding="async" /></button>
+  ? <button type="button" class:list={['photo', classe]} data-photo data-credit={credit(src)} aria-label={`Agrandir : ${alt}`}><img src={u(src)} srcset={srcset} sizes={sizes} alt={alt} style={`--ar:${w}/${h}`} width={w} height={h} loading="lazy" decoding="async" /></button>
   : <img class={classe} src={u(src)} srcset={srcset} sizes={sizes} alt={alt} style={`--ar:${w}/${h}`} width={w} height={h} loading="lazy" decoding="async" />}

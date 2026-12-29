@@ -72,3 +72,6 @@
 .xr-tchad-ennedi-2017 .hero-texte{left:auto;right:0;margin-left:46%;max-width:54%}
 .xr-tchad-ennedi-2017 .xs-cles{white-space:normal;max-width:560px}
 }
+
+/* Auteur de la photo, sous l'image */
+.xs figcaption .auteur{white-space:nowrap}
