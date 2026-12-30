@@ -14,7 +14,7 @@ export function getStaticPaths() {
 const { t, suivante } = Astro.props;
 const etapes = t.etapes as Etape[];
 ---
-<Page titre={`${t.liste.join(' ')}, Les Grandes Parois`} description={`${t.chapeau} ${t.duree}, ${t.date}. ${t.avec}.`}>
+<Page titre={`${t.liste.join(' ').replace('’ ', '’')}, Les Grandes Parois`} description={`${t.chapeau} ${t.duree}, ${t.date}. ${t.avec}.`}>
   <div class="nuit">
     <EnTete actif="traversees" />
     <div class="trav-titre">
@@ -48,7 +48,7 @@ const etapes = t.etapes as Etape[];
   </main>
   <footer class="trav-fin nuit">
     <div><p class="citation">{t.citation}</p><p class="note">{t.citationNote}</p>{'recit' in t && <p class="boutons"><a class="bouton plein" href={lien(t.recit as string)}>Lire le récit</a></p>}</div>
-    <nav aria-label="Autres traversées"><a class="suivante" href={lien(`traversees/${suivante.slug}/`)}>{suivante.liste.join(' ')} <i>→</i><span>Traversée suivante</span></a><a href={lien('traversees/')}>Toutes les traversées</a><a href={lien('#contact')}>Me contacter</a></nav>
+    <nav aria-label="Autres traversées"><a class="suivante" href={lien(`traversees/${suivante.slug}/`)}>{suivante.liste.join(' ').replace('’ ', '’')} <i>→</i><span>Traversée suivante</span></a><a href={lien('traversees/')}>Toutes les traversées</a><a href={lien('#contact')}>Me contacter</a></nav>
     <p class="mention">Silhouettes stylisées et tracés schématiques. Ils ne remplacent pas un topo.</p>
   </footer>
 </Page>

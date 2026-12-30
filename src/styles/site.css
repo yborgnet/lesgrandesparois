@@ -507,3 +507,12 @@ html{overflow-x:clip}
 .trav-titre h1{margin-top:0;font-size:clamp(46px,13vw,84px);line-height:.98}
 .trav-titre h1 span{display:block;font:italic 400 .5em/1.1 Newsreader,serif;letter-spacing:0;margin-bottom:.3em}
 @media (min-width:900px){.trav-titre h1{font-size:clamp(76px,8vw,120px);line-height:.95}.trav-titre h1 span{font-size:.42em}}
+
+/* Ouverture de la liste des traversées */
+.trav-ouverture .chapeau{max-width:24em;color:var(--papier)}
+.trav-ouverture+main .carte:first-child{border-top:0}
+@media (max-width:899px){.hero.trav-ouverture .hero-photo{height:73%;object-position:88% center}}
+@media (min-width:900px){.hero.trav-ouverture{min-height:88svh}.trav-ouverture .hero-photo{object-position:center 45%}.trav-ouverture .chapeau{font-size:27px;line-height:1.35}
+.hero.trav-ouverture::after{background:linear-gradient(90deg,rgba(11,11,10,.55) 0,rgba(11,11,10,.25) 45%,rgba(11,11,10,0) 68%),linear-gradient(180deg,rgba(11,11,10,.5) 0,rgba(11,11,10,0) 24%,rgba(11,11,10,0) 45%,rgba(11,11,10,.72) 100%)}}
+.trav-ouverture .menu-ordi a.actif{color:var(--papier);text-decoration:underline;text-decoration-color:var(--orange);text-decoration-thickness:2px;text-underline-offset:7px}
+@media (min-width:900px){.trav-ouverture .entete{text-shadow:0 0 14px rgba(11,11,10,.55)}}
