@@ -134,3 +134,51 @@ def x_sierra(version, sol, ep, r, corps, ht):
     (R / f'traversees/x-sierra-{version}.svg').write_text(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 {v0:g} {larg:g} {sol + 4 - v0:g}" role="img" aria-label="Incredible Hulk avec deux voies, mont Conness avec une voie, puis Tuolumne Meadows, reliés à pied">{out}</svg>')
 x_sierra('ordi', 340, 2.56, 4.2, 20, 26)
 x_sierra('mobile', 150, 1.5, 2.3, 11, 12)
+
+# Caucase 2019 : Totakhvimi (arête est), tour du Bashiltau (non gravi, hachures légères), Mestiatau (face est).
+# Bashiltau relevé sur la photo prise du Mestiatau, les deux autres stylisés d'après les photos du voyage.
+def caucase():
+    tota = [(0,1),(.10,.80),(.19,.66),(.27,.58),(.33,.40),(.40,.27),(.45,.12),(.50,.03),(.54,0),(.58,.09),(.64,.14),(.70,.30),(.76,.34),(.83,.52),(.90,.66),(1,1)]
+    bash = [(0,1),(.05,.80),(.13,.70),(.20,.60),(.25,.47),(.31,.41),(.35,.30),(.40,.20),(.44,.06),(.47,0),(.51,.05),(.54,.16),(.60,.24),(.65,.38),(.71,.44),(.77,.57),(.84,.60),(.91,.74),(1,1)]
+    mest = [(0,1),(.07,.82),(.15,.62),(.22,.50),(.30,.38),(.38,.22),(.46,.10),(.54,.03),(.62,0),(.70,.05),(.76,.16),(.82,.36),(.88,.55),(.94,.78),(1,1)]
+    sil = [(tota, 0, 205, 96, 1), (bash, 335, 565, 118, .5), (mest, 715, 900, 100, 1)]
+    vt = [(.60,1),(.63,.80),(.55,.62),(.57,.44),(.51,.27),(.535,.08)]
+    vm = [(.42,1),(.45,.80),(.40,.62),(.50,.44),(.53,.26),(.60,.08)]
+    def rendu(k, sol, pas, eh, lt, rr, lab):
+        out = ''
+        for i, (p, a, b, h, op) in enumerate(sil):
+            pts = [((a + x * (b - a)) * k, sol - (1 - y) * h * (k if lab else k * 1.35)) for x, y in p]
+            r = random.Random(40 + i); d = ''; x = a * k + pas / 2
+            while x < b * k:
+                for u, v in coupes(pts, x):
+                    y = u
+                    while y < v:
+                        f = min(v, y + r.uniform(18, 75) * (1 if lab else .6))
+                        if v - f < 6: f = v
+                        if f - y > 1.5: d += f'M{x:.1f} {y:.0f}V{f:.0f}'
+                        y = f + r.uniform(2, 5)
+                x += pas + r.uniform(-.4, .4)
+            out += f'<path d="{d}" fill="none" stroke="{ENCRE}" stroke-width="{eh}" opacity="{op}"/>'
+        def pied(x1, x2): return f'<path d="M{x1*k:.1f} {sol}H{x2*k:.1f}" stroke="{ROUILLE}" stroke-width="{lt}" stroke-linecap="round" stroke-dasharray="{lt*.85:.2f} {lt*2.63:.2f}"/>'
+        for (p, a, b, h, op), v in ((sil[0], vt), (sil[2], vm)):
+            hh = h * (k if lab else k * 1.35)
+            q = [(round((a + x * (b - a)) * k, 1), round(sol - 2 - (1 - y) * (hh - 2), 1)) for x, y in v]
+            m = 'M' + 'L'.join(f'{x} {y}' for x, y in q)
+            out += f'<path d="{m}" fill="none" stroke="{PAPIER}" stroke-width="{lt*3}"/><path d="{m}" fill="none" stroke="{ROUILLE}" stroke-width="{lt}" stroke-linejoin="round"/>'
+            out += f'<g fill="{PAPIER}" stroke="{ROUILLE}" stroke-width="{lt}">' + ''.join(f'<circle cx="{x}" cy="{y}" r="{rr}"/>' for x, y in q[1:-1]) + '</g>'
+        # le tour : la ligne passe au pied du Bashiltau, devant et derrière
+        cx, rx, ry = 450 * k, 132 * k, 13 * k * (1 if lab else 1.3)
+        t = f'M{(450-132)*k:.1f} {sol}A{rx:.1f} {ry:.1f} 0 0 0 {(450+132)*k:.1f} {sol}'
+        out += pied(212, 312) + pied(588, 708)
+        out += f'<path d="{t}" fill="none" stroke="{ROUILLE}" stroke-width="{lt}" stroke-linecap="round" stroke-dasharray="{lt*.85:.2f} {lt*2.63:.2f}"/>'
+        if lab:
+            it = f'fill="{ROUILLE}" font-size="15" font-weight="400" font-family="Newsreader, serif" font-style="italic"'
+            out += f'<text x="262" y="125" text-anchor="middle" {it}>à pied</text><text x="648" y="125" text-anchor="middle" {it}>à pied</text>'
+            for x, anc, nom, sous in ((110, 'middle', 'Totakhvimi', 'Le pèlerinage du Papillon'), (450, 'middle', 'Bashiltau', 'Le tour, par les glaciers'), (820, 'middle', 'Mestiatau', 'Face est')):
+                dy = 8 if nom == 'Bashiltau' else 0
+                out += f'<text x="{x}" y="{158+dy}" text-anchor="{anc}" fill="{ENCRE}" font-size="15" font-weight="600" font-family="Manrope, sans-serif">{nom}</text><text x="{x}" y="{177+dy}" text-anchor="{anc}" fill="#6b675f" font-size="14" font-weight="400" font-family="Newsreader, serif" font-style="italic">{sous}</text>'
+        return out
+    lab = 'Caucase : arête est du Totakhvimi, tour du Bashiltau à pied par les glaciers, puis face est du Mestiatau'
+    (R / 'traversees/caucase-carte-ordi.svg').write_text(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 190" role="img" aria-label="{lab}">{rendu(1, 134, 3.8, 1.3, 1.9, 3.1, True)}</svg>')
+    (R / 'traversees/caucase-carte-mobile.svg').write_text(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 38 350 76" role="img" aria-label="{lab}">{rendu(350/900, 104, 2.6, .93, 1.36, 2.23, False)}</svg>')
+caucase()
