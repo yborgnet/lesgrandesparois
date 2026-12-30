@@ -14,13 +14,13 @@ import traversees from '../../data/traversees.json';
       <p class="chapeau">Itinérer pour itérer. Relier des parois à pied ou à vélo, souvent sur les traces de celui qui les a ouvertes.</p>
       {traversees.map((t) => (
         <a class="carte" href={lien(`traversees/${t.slug}/`)}>
-          <div class="carte-texte"><h2>{t.nom}</h2><p class="fiche"><b>{t.duree}</b><span>, {t.dateCourte}<br />{t.avec}</span></p><p class="resume">{t.resume}</p></div>
+          <div class="carte-texte"><h2><span>{t.liste[0]}</span> {t.liste[1]}</h2><p class="fiche"><b>{t.duree}</b><span>, {t.dateCourte}<br />{t.avec}</span></p><p class="resume">{t.resume}</p></div>
           <Dessin nom={`traversees/${t.slug}-carte`} />
           <p class="noms">{t.parois}</p>
         </a>
       ))}
       <a class="carte" href={lien('traversees/caucase-georgie-2019/')}>
-        <div class="carte-texte"><h2>Caucase</h2><p class="fiche"><b>6 jours</b><span>, mai et juin 2019<br />Avec Iris Dumas</span></p><p class="resume">Deux sommets, 55 km et 5 000 m de dénivelé, improvisés au nord de Mestia.</p></div>
+        <div class="carte-texte"><h2><span>Traversée</span> de la Haute-Svanétie</h2><p class="fiche"><b>6 jours</b><span>, mai et juin 2019<br />Avec Iris Dumas</span></p><p class="resume">Deux sommets, 55 km et 5 000 m de dénivelé, improvisés dans le Caucase géorgien.</p></div>
         <Dessin nom="traversees/caucase-carte" />
         <p class="noms">Totakhvimi · Tour du Bashiltau · Mestiatau</p>
       </a>
@@ -33,7 +33,7 @@ import traversees from '../../data/traversees.json';
         <p class="noms">Civetta <i>Philipp-Flamm</i><br />Marmolada <i>Tempi Moderni</i><br />Sass Maor <i>Change is Life puis Scherzi d’estate</i></p>
       </article>
       <article class="petite">
-        <div><p class="sur">À SUIVRE</p><h2>Detassis</h2><p class="chapeau">La Brenta de refuge en refuge, par les voies de celui qui en fut le roi.</p><p class="fiche">Dolomites de Brenta.</p></div>
+        <div><p class="sur">À SUIVRE</p><h2><span>Sur les traces</span> de Detassis</h2><p class="chapeau">La Brenta de refuge en refuge, par les voies de celui qui en fut le roi.</p><p class="fiche">Dolomites de Brenta.</p></div>
         <Dessin nom="traversees/detassis" />
         <p class="noms">Crozzon di Brenta · Brenta Alta · Croz dell’Altissimo</p>
       </article>

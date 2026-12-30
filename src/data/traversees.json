@@ -3,6 +3,10 @@
     "slug": "bonatti",
     "recit": "traversees/bonatti-mont-blanc-2010/",
     "nom": "Bonatti",
+    "liste": [
+      "Sur les traces",
+      "de Bonatti"
+    ],
     "resume": "Sommet du mont Blanc, puis parapente jusqu’à Chamonix.",
     "parois": "Grandes Jorasses · Grand Capucin · Pilier Rouge du Brouillard",
     "dateCourte": "octobre 2010",
@@ -57,6 +61,10 @@
     "slug": "glacier-noir",
     "recit": "traversees/glacier-noir-2011/",
     "nom": "Glacier Noir",
+    "liste": [
+      "Traversée",
+      "du Glacier Noir"
+    ],
     "resume": "Trois faces nord en trois jours, par les directissimes de Cambon et Francou.",
     "parois": "Pelvoux · Pic Sans Nom · Ailefroide",
     "dateCourte": "juillet 2011",
@@ -111,6 +119,10 @@
     "slug": "tour-des-fiz",
     "recit": "traversees/tour-des-fiz-2012/",
     "nom": "Tour des Fiz",
+    "liste": [
+      "Traversée",
+      "des Fiz"
+    ],
     "resume": "Sept grandes voies et 6,5 km d’arêtes, d’un bout à l’autre de la chaîne.",
     "parois": "Pointe de Sales · Anterne · Ayères · Marteau · Platé · Chapeau Gaspard · Croix de Fer",
     "dateCourte": "juillet 2012",
@@ -216,6 +228,10 @@
   {
     "slug": "vercors",
     "nom": "Vercors",
+    "liste": [
+      "Traversée",
+      "du Vercors"
+    ],
     "resume": "Départ à 5h45 au pied de Glandasse, sortie au Mont Aiguille le soir même.",
     "parois": "Glandasse · Archiane · Mont Aiguille",
     "dateCourte": "août 2012",
@@ -270,7 +286,11 @@
     "slug": "alpine-line",
     "recit": "traversees/alpine-line-2015/",
     "nom": "Alpine Line",
-    "resume": "De la Corse à la Slovénie sans moteur : voile, ski, vélo, kayak, parapente.",
+    "liste": [
+      "Traversée",
+      "des Alpes"
+    ],
+    "resume": "Alpine Line : de la Corse à la Slovénie sans moteur, à la voile, à ski, à vélo, en kayak et en parapente.",
     "parois": "Monte Cinto · Écrins · Mont-Blanc · Bernina · Dolomites · Triglav",
     "dateCourte": "février à juillet 2015",
     "chapeau": "Du point culminant de la Corse à celui de la Slovénie, sans moteur.",
@@ -376,6 +396,10 @@
     "slug": "cassin",
     "recit": "traversees/x-cassin-traversee-alpes-2015/",
     "nom": "Cassin",
+    "liste": [
+      "Sur les traces",
+      "de Cassin"
+    ],
     "resume": "Près de 1 000 km à vélo depuis Cortina. À Chamonix, la Walker était une piste de ski.",
     "parois": "Cima Ovest · Piccolissima · Torre Trieste · Piz Badile · Pizzo d’Eghen · Walker",
     "dateCourte": "août 2015",
@@ -468,6 +492,10 @@
     "slug": "high-sierra",
     "recit": "traversees/x-sierra-californie-2016/",
     "nom": "High Sierra",
+    "liste": [
+      "Traversée",
+      "de la High Sierra"
+    ],
     "resume": "Hors sentier, en autonomie, avec le matériel de grimpe sur le dos.",
     "parois": "Incredible Hulk · Mount Conness · Tuolumne Meadows",
     "dateCourte": "juillet 2016",
@@ -521,6 +549,10 @@
     "slug": "aste",
     "recit": "traversees/x-aste-dolomites-2017/",
     "nom": "Aste",
+    "liste": [
+      "Sur les traces",
+      "d’Aste"
+    ],
     "resume": "À vélo de la Brenta à l’Agner, pour six voies d’un ouvreur méconnu en France.",
     "parois": "Cima d’Ambiez · Campanile Basso · Crozzon · Civetta · Marmolada · Agner",
     "dateCourte": "août 2017",
@@ -614,7 +646,11 @@
     "slug": "livanos",
     "recit": "traversees/livanos-dolomites-2018/",
     "nom": "Livanos",
-    "resume": "Dans la Moiazza et la Civetta, sur les traces du Grec.",
+    "liste": [
+      "Sur les traces",
+      "de Livanos"
+    ],
+    "resume": "Dans la Moiazza et la Civetta, par les voies du Grec.",
     "parois": "Cima dei Tre · Castello della Busazza · Cima delle Mede · Cima Terranova",
     "dateCourte": "septembre 2018",
     "chapeau": "Quatre voies du Grec dans la Moiazza et la Civetta.",

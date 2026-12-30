@@ -502,3 +502,6 @@ html{overflow-x:clip}
 .terres.quatre{grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(28px,3vw,48px)}
 .terres.quatre h3{font-size:38px}
 }
+
+/* Liste des traversées : « Sur les traces / de Bonatti », « Traversée / du Vercors » */
+.carte h2 span,.avenir .petite h2 span{display:block;font:italic 400 .56em/1.15 Newsreader,serif;letter-spacing:0;margin-bottom:.22em}
