@@ -4713,14 +4713,14 @@
   "titre": "Caucase 2019, itinérance en Géorgie, Totakhvimi et Mestiatau | Yann Borgnet",
   "description": "Six jours d’itinérance et d’alpinisme en Svanétie avec Iris Dumas : l’ouverture du Pèlerinage du Papillon au Totakhvimi, le tour du Bashiltau et la face est du Mestiatau, dans le Caucase géorgien.",
   "hero": {
-   "src": "/photos/caucase-2019/caucase-2019-soleil-levant-sur-le-glacier-g.webp",
+   "src": "/photos/caucase-2019/caucase-2019-bashiltau-et-totakhvimi-depuis-le-mestiatau-g.webp",
    "petit": {
-    "src": "/photos/caucase-2019/caucase-2019-soleil-levant-sur-le-glacier-p.webp",
+    "src": "/photos/caucase-2019/caucase-2019-bashiltau-et-totakhvimi-depuis-le-mestiatau-p.webp",
     "width": 800
    },
-   "w": 2560,
-   "h": 1622,
-   "alt": "Alpiniste encordée sur une vague de neige, le soleil se lève derrière une crête du Caucase",
+   "w": 1920,
+   "h": 1192,
+   "alt": "Alpiniste encordée en rouge sur l’arête du Mestiatau, le Bashiltau et les glaciers du Caucase derrière elle",
    "legende": ""
   },
   "blocs": [
@@ -4735,15 +4735,15 @@
    {
     "t": "large",
     "photo": {
-     "src": "/photos/caucase-2019/caucase-2019-bashiltau-et-totakhvimi-depuis-le-mestiatau-g.webp",
+     "src": "/photos/caucase-2019/caucase-2019-soleil-levant-sur-le-glacier-g.webp",
      "petit": {
-      "src": "/photos/caucase-2019/caucase-2019-bashiltau-et-totakhvimi-depuis-le-mestiatau-p.webp",
+      "src": "/photos/caucase-2019/caucase-2019-soleil-levant-sur-le-glacier-p.webp",
       "width": 800
      },
-     "w": 1920,
-     "h": 1192,
-     "alt": "Alpiniste encordée en rouge sur l’arête du Mestiatau, le Bashiltau et les glaciers du Caucase derrière elle",
-     "legende": "Dernier sommet de notre itinérance, le Mestiatau (4036 m). Au fond, le Bashiltau (4148 m), et à droite le Totakhvimi."
+     "w": 2048,
+     "h": 1298,
+     "alt": "Alpiniste encordée sur une vague de neige, le soleil se lève derrière une crête du Caucase",
+     "legende": "29 mai, au lever du jour."
     }
    },
    {
