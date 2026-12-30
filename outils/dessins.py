@@ -2,7 +2,7 @@
 Sogno : silhouette et ligne relevées sur le topo photo des ouvreurs. Sardaigne : silhouettes stylisées."""
 import random, pathlib
 R = pathlib.Path(__file__).resolve().parent.parent / 'src/svg'
-ENCRE, PAPIER, ROUILLE = '#0b0b0a', '#f3f1ec', '#b93a0e'
+ENCRE, PAPIER, ROUILLE = '#0b0b0a', '#f3f1ec', '#9c4407'
 
 def coupes(poly, x):
     ys = []
@@ -124,12 +124,12 @@ def x_sierra(version, sol, ep, r, corps, ht):
             k = 7
             pts = [(round(xb + (xs - xb) * i / k + (0 if i in (0, k) else h.uniform(-.022, .022) * (b - a)), 1), round(sol - 2 - (sol - 2 - yh) * i / k, 1)) for i in range(k + 1)]
             q = 'M' + 'L'.join(f'{x} {y}' for x, y in pts)
-            out += f'<path d="{q}" fill="none" stroke="{ENCRE}" stroke-width="{ep*3:.1f}"/><path d="{q}" fill="none" stroke="#ff7a45" stroke-width="{ep}" stroke-linejoin="round"/>'
-            out += f'<g fill="{ENCRE}" stroke="#ff7a45" stroke-width="{ep}">' + ''.join(f'<circle cx="{x}" cy="{y}" r="{r}"/>' for x, y in pts[1:-1]) + '</g>'
-            out += f'<circle cx="{xs:.1f}" cy="{yh - corps:.1f}" r="{corps*.86:.1f}" fill="#ff7a45"/><text x="{xs:.1f}" y="{yh - corps + corps*.36:.1f}" text-anchor="middle" fill="{ENCRE}" font-size="{corps}" font-weight="700" font-family="Manrope, sans-serif">{n}</text>'
+            out += f'<path d="{q}" fill="none" stroke="{ENCRE}" stroke-width="{ep*3:.1f}"/><path d="{q}" fill="none" stroke="#f58f3c" stroke-width="{ep}" stroke-linejoin="round"/>'
+            out += f'<g fill="{ENCRE}" stroke="#f58f3c" stroke-width="{ep}">' + ''.join(f'<circle cx="{x}" cy="{y}" r="{r}"/>' for x, y in pts[1:-1]) + '</g>'
+            out += f'<circle cx="{xs:.1f}" cy="{yh - corps:.1f}" r="{corps*.86:.1f}" fill="#f58f3c"/><text x="{xs:.1f}" y="{yh - corps + corps*.36:.1f}" text-anchor="middle" fill="{ENCRE}" font-size="{corps}" font-weight="700" font-family="Manrope, sans-serif">{n}</text>'
     for (_, b), (a, _) in zip(bornes, bornes[1:]):
-        out += f'<path d="M{b + 8*ep/2.56:.1f} {sol}H{a - 8*ep/2.56:.1f}" stroke="#ff7a45" stroke-width="{ep}" stroke-linecap="round" stroke-dasharray="{ep*.85:.2f} {ep*2.6:.2f}"/>'
-        if version == 'ordi': out += f'<text x="{(a+b)/2:.1f}" y="{sol-9}" text-anchor="middle" fill="#ff7a45" font-size="15" font-family="Newsreader, serif" font-style="italic">à pied</text>'
+        out += f'<path d="M{b + 8*ep/2.56:.1f} {sol}H{a - 8*ep/2.56:.1f}" stroke="#f58f3c" stroke-width="{ep}" stroke-linecap="round" stroke-dasharray="{ep*.85:.2f} {ep*2.6:.2f}"/>'
+        if version == 'ordi': out += f'<text x="{(a+b)/2:.1f}" y="{sol-9}" text-anchor="middle" fill="#f58f3c" font-size="15" font-family="Newsreader, serif" font-style="italic">à pied</text>'
     v0 = haut - ht
     (R / f'traversees/x-sierra-{version}.svg').write_text(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 {v0:g} {larg:g} {sol + 4 - v0:g}" role="img" aria-label="Incredible Hulk avec deux voies, mont Conness avec une voie, puis Tuolumne Meadows, reliés à pied">{out}</svg>')
 x_sierra('ordi', 340, 2.56, 4.2, 20, 26)
@@ -185,7 +185,7 @@ caucase()
 
 # Prochaine traversée « Sur les traces de Bruno Detassis » : même facture que traversees/prochaine (fond nuit, lignes schématiques)
 def detassis():
-    P, N, O = '#f3f1ec', '#0b0b0a', '#ff7a45'
+    P, N, O = '#f3f1ec', '#0b0b0a', '#f58f3c'
     croz = [(0,1),(.05,.55),(.12,.30),(.24,.10),(.38,0),(.52,.05),(.64,.16),(.78,.22),(.90,.40),(1,.55),(1,1)]
     alta = [(0,1),(.05,.60),(.13,.50),(.20,.23),(.32,.06),(.48,0),(.64,.05),(.74,.25),(.84,.50),(.95,.63),(1,1)]
     alti = [(0,1),(.04,.38),(.12,.16),(.26,.08),(.42,0),(.58,.04),(.74,.14),(.88,.34),(.95,.66),(1,1)]

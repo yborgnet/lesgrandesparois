@@ -4,7 +4,7 @@
 @font-face{font-family:Newsreader;src:url(../fonts/newsreader-latin-wght-normal.woff2) format('woff2');font-weight:200 800;font-display:swap}
 
 /* Mobile d'abord ; la version ordinateur commence à 900 px. */
-:root{--encre:#0b0b0a;--papier:#f3f1ec;--rouille:#b93a0e;--orange:#ff7a45;--gris:#6b675f;--gris-nuit:#a5a19a;--fond:var(--papier);--texte:var(--encre);--accent:var(--rouille);--discret:var(--gris);--filet:rgba(11,11,10,.22);--marge:20px}
+:root{--encre:#0b0b0a;--papier:#f3f1ec;--rouille:#9c4407;--orange:#f58f3c;--gris:#6b675f;--gris-nuit:#a5a19a;--fond:var(--papier);--texte:var(--encre);--accent:var(--rouille);--discret:var(--gris);--filet:rgba(11,11,10,.22);--marge:20px}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--papier);color:var(--encre);font-family:Manrope,sans-serif;font-size:16px;line-height:1.55;overflow-x:hidden}

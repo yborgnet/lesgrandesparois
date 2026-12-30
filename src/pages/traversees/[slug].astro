@@ -38,7 +38,7 @@ const etapes = t.etapes as Etape[];
           </article>
           {e.liaison && (
             <div class="liaison">
-              <svg width="22" height="100%" aria-hidden="true"><line x1="11" y1="0" x2="11" y2="100%" stroke="#b93a0e" stroke-width={e.liaison.rond ? 3.4 : 2.4} stroke-linecap={e.liaison.rond ? 'round' : 'butt'} stroke-dasharray={e.liaison.trait || undefined} /></svg>
+              <svg width="22" height="100%" aria-hidden="true"><line x1="11" y1="0" x2="11" y2="100%" stroke="#9c4407" stroke-width={e.liaison.rond ? 3.4 : 2.4} stroke-linecap={e.liaison.rond ? 'round' : 'butt'} stroke-dasharray={e.liaison.trait || undefined} /></svg>
               <div>{e.liaison.mode && <p class="mode">{e.liaison.mode}</p>}{e.liaison.texte && <p>{e.liaison.texte}</p>}</div>
             </div>
           )}
