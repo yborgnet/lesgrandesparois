@@ -192,7 +192,7 @@ def detassis():
     parois = [(croz, 0, 262, 282, [(.46,1),(.44,.84),(.49,.67),(.42,.50),(.46,.33),(.41,.18),(.42,.06)]),
               (alta, 352, 520, 236, [(.50,1),(.55,.82),(.47,.62),(.52,.42),(.45,.24),(.49,.07)]),
               (alti, 610, 860, 268, [(.40,1),(.43,.82),(.37,.64),(.45,.47),(.41,.30),(.46,.15),(.44,.06)])]
-    noms = [('Crozzon di Brenta', '800 m'), ('Brenta Alta', 'Via delle Guide, 650 m'), ('Croz dell’Altissimo', '800 m')]
+    noms = [('Crozzon di Brenta', 'Via delle Guide, 800 m'), ('Brenta Alta', 'Via Detassis, 650 m'), ('Croz dell’Altissimo', 'Face sud-sud-ouest, 800 m')]
     for v, k, ky, sol, pas, eh, lt, rr, vb in (('ordi', 1, 1, 340, 4.1, 1.49, 2.53, 4.14, '0 51 860 361'), ('mobile', 350/860, .41, 170, 2.85, 1.04, 1.76, 2.88, '0 50 350 128')):
         out = ''
         for i, (p, a, b, h, voie) in enumerate(parois):

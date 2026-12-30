@@ -1,0 +1,197 @@
+---
+/** Sur les traces de Bruno Detassis (Brenta). Voies et refuges : tableau de Yann (« Brenta - Detassis »), dans src/data/detassis.json.
+ *  Textes de Yann : lettre de mai 2021, « Improvisation en alpinisme » (2023), article Caucase (2020), proposition à Vertical (2021), thèse (2024). À ne pas réécrire. */
+import Page from '../../layouts/Page.astro';
+import EnTete from '../../components/EnTete.astro';
+import Dessin from '../../components/Dessin.astro';
+import Photo from '../../components/Photo.astro';
+import Visionneuse from '../../components/Visionneuse.astro';
+import Contact from '../../components/Contact.astro';
+import { lien } from '../../data/site';
+import '../../styles/recit.css';
+import '../../styles/detassis.css';
+import voies from '../../data/detassis.json';
+import fichiers from '../../data/x-aste.photos.json';
+type F = { src: string; petit: { src: string; width: number }; w: number; h: number; alt: string };
+const ph = (n: string) => (fichiers as Record<string, F>)[n];
+const t = (s: string) => s.replace(/ ([;:?!»])/g, '\u00a0$1').replace(/« /g, '«\u00a0');
+const large = '(min-width:1300px) 1200px, 100vw', demi = '(min-width:900px) 55vw, 100vw';
+const DIST = ['', 'proche', 'plus long', 'loin'];
+const departs = ['Vallesinella', 'Tuckett', 'Brentei', 'Alimonta', 'Pedrotti', 'Agostini', 'Croz dell’Altissimo', 'Cacciatore'];
+// Schéma : positions relatives, nord en haut (vue 480 × 560).
+const pts: Record<string, [number, number, 's' | 'e' | 'm' | 'o']> = {
+  'Vallesinella': [62, 92, 's'], 'Casinei': [96, 146, 's'], 'Graffer': [232, 54, 'e'], 'Stoppani': [300, 80, 's'], 'Tuckett': [186, 188, 'e'],
+  'Brentei': [172, 270, 'o'], 'Alimonta': [250, 258, 'e'], 'Bivouac Castiglioni': [150, 338, 'o'], 'Pedrotti': [262, 342, 'm'], 'Selvata': [342, 368, 's'],
+  'Croz dell’Altissimo': [396, 320, 'm'], 'Montanara': [436, 398, 'm'], 'XII Apostoli': [58, 420, 's'], 'Agostini': [190, 446, 's'], 'Cacciatore': [172, 524, 's'],
+};
+const aPied: Record<string, string[]> = {
+  'Vallesinella': ['Casinei', 'Tuckett', 'Brentei'], 'Casinei': ['Tuckett', 'Brentei', 'Vallesinella'], 'Graffer': ['Tuckett', 'Brentei'], 'Stoppani': ['Graffer'],
+  'Tuckett': ['Brentei', 'Alimonta', 'Casinei', 'Graffer'], 'Brentei': ['Alimonta', 'Pedrotti', 'Tuckett', 'Casinei', 'XII Apostoli', 'Agostini'], 'Alimonta': ['Brentei', 'Tuckett'],
+  'Bivouac Castiglioni': ['XII Apostoli', 'Agostini', 'Pedrotti'], 'Pedrotti': ['Brentei', 'Selvata', 'Croz dell’Altissimo', 'Agostini', 'XII Apostoli'], 'Selvata': ['Croz dell’Altissimo', 'Pedrotti'],
+  'Croz dell’Altissimo': ['Selvata', 'Pedrotti'], 'Montanara': [], 'XII Apostoli': ['Brentei', 'Pedrotti'], 'Agostini': ['Pedrotti', 'Brentei', 'Cacciatore'], 'Cacciatore': ['Agostini'],
+};
+const gammes = [
+  { nom: 'Les grandes faces', sous: 'Trois voies à quatre étoiles', pas: [[25, 'Pedrotti'], [31, 'Croz dell’Altissimo'], [32, 'Montanara']] },
+  { nom: 'La boucle', sous: 'Cinq voies du IV au V+', pas: [[10, 'Tuckett'], [15, 'Alimonta'], [23, 'Pedrotti'], [4, 'Brentei'], [18, 'Tuckett']] },
+];
+const etoiles = (n: number) => (n ? '★'.repeat(n) : '');
+---
+<Page titre="Sur les traces de Bruno Detassis, traversée improvisée de la Brenta | Les Grandes Parois" description="Vivre une traversée improvisée, partager les décisions : 33 voies de Bruno Detassis dans les Dolomites de Brenta, de refuge en refuge, pour composer sa propre itinérance en escalade avec un guide." image={ph('P1330682').src}>
+  <div class="hero nuit xs-hero det-hero">
+    <Photo {...ph('P1330682')} alt="Le Crozzon di Brenta et la Cima Tosa au soleil, face au refuge Brentei" zoom={false} class="hero-photo" />
+    <EnTete actif="traversees" />
+    <div class="hero-texte">
+      <p class="sur">SUR LES TRACES DE BRUNO DETASSIS, BRENTA</p>
+      <h1>Vivre une traversée improvisée, partager les décisions</h1>
+      <p class="xs-cles">33 voies, des refuges, et une ligne qui s’écrit jour après jour. Dates à venir.</p>
+      <p class="boutons"><a class="bouton plein" href="#composer">Composer ma traversée</a></p>
+    </div>
+  </div>
+  <main>
+    <div class="xs det-texte">
+      <div class="xs-texte">
+        <p class="xs-entree">Tout est parti d’un livre, acheté par hasard en librairie{'\u00a0'}: <i>Bruno Detassis e le sue vie</i>. L’idée m’est alors venue de lui rendre hommage en organisant une traversée sur ses traces.</p>
+        <p>Bruno Detassis a été un maestro de l’escalade dans les Dolomites. Pendant des décennies gardien du refuge Brentei, il a ouvert plus de 200 voies, dont au moins 70 dans le massif de la Brenta. Marcher et grimper sur ses traces est une invitation à découvrir la vie de cet alpiniste exceptionnel. C’est, dans le même mouvement, le prétexte d’une belle immersion dans le sauvage massif de la Brenta.</p>
+      </div>
+      <h2>Improviser</h2>
+      <div class="xs-texte">
+        <p>{t('Les jazzmen improvisent, et cette faculté consacre leur brio. Paradoxalement, cette improvisation se structure sur la base d’une grande expertise et d’une maîtrise parfaite des gammes.')}</p>
+        <p>{t('Improviser, c’est préparer de multiples options ouvertes et repousser le choix définitif le plus tard possible, afin de lever, entre-temps, la plus grande partie des incertitudes. Improviser, c’est se dégager des marges de manœuvre ouvertes jusqu’en dernière minute. Un bon alpiniste improvisateur ne se retrouve jamais au dépourvu, à court de solution.')}</p>
+      </div>
+      <figure class="xs-large"><Photo {...ph('P1330635')} sizes={large} /><figcaption>À pied, d’une paroi à l’autre.</figcaption></figure>
+      <h2>Partager les décisions</h2>
+      <div class="xs-duo"><div>
+        <p>{t('S’il suffisait de jouer une partition bien apprise, sans incertitude, il manquerait une composante centrale de la pratique : les incertitudes, justement. L’alpinisme est l’art de composer avec elles.')}</p>
+        <p>{t('Gravir un sommet esquisse une ligne verticale, dressée vers un objectif. L’itinérance esquisse une ligne horizontale, et la jalonne d’une myriade de possibilités, pourquoi pas de sommets.')}</p>
+        <p>{t('Au jour le jour, nous composons le programme en fonction des conditions et des attentes de chacun. On ne peut improviser que si tous les membres de la cordée s’accordent sur ce mode d’agir.')}</p>
+      </div><figure><Photo {...ph('P1330788')} sizes={demi} /><figcaption>{t('Le bivouac Castiglioni, au sommet du Crozzon di Brenta.')}</figcaption></figure></div>
+      <h2>Les gammes</h2>
+      <div class="xs-texte">
+        <p>{t('J’ai imaginé ce que pourraient être les gammes de l’alpiniste itinérant, en m’appuyant sur les voies que nous a laissées Detassis. Le répertoire indique, pour chacune, le ou les refuges d’accès, et ceux que l’on peut rejoindre après la descente. Les descentes se déroulent rarement en rappel, souvent sur les voies normales, qui peuvent être sur des versants différents de la montée.')}</p>
+        <p>{t('C’est ce qui permet de composer : on monte d’un refuge, on redescend vers un autre, et la suite reste ouverte.')}</p>
+      </div>
+    </div>
+
+    <section class="det-outil nuit" id="composer" aria-label="Composer sa traversée">
+      <div class="det-large">
+        <h2>Composez</h2>
+        <p class="chapeau">Choisissez un refuge, une voie, puis le refuge du soir. Recommencez le lendemain.</p>
+        <div class="det-grille">
+          <figure class="det-carte">
+            <svg viewBox="-22 20 520 540" role="img" aria-label="Schéma des refuges de la Brenta et de la traversée composée">
+              <g class="reseau">{Object.entries(aPied).flatMap(([a, l]) => l.filter((b) => a < b || !aPied[b].includes(a)).map((b) => <line x1={pts[a][0]} y1={pts[a][1]} x2={pts[b][0]} y2={pts[b][1]} />))}</g>
+              <g id="det-trace"></g>
+              {Object.entries(pts).map(([nom, [x, y, c]]) => (
+                <g class:list={['refuge', { depart: departs.includes(nom) }]} data-refuge={nom}>
+                  <circle class="zone" cx={x} cy={y} r="20" /><circle class="pt" cx={x} cy={y} r="6" />
+                  <text x={c === 'e' ? x + 13 : c === 'o' ? x - 13 : x} y={c === 'e' || c === 'o' ? y + 5 : c === 's' ? y + 23 : y - 14} text-anchor={c === 'e' ? 'start' : c === 'o' ? 'end' : 'middle'}>{nom}</text>
+                </g>
+              ))}
+            </svg>
+            <figcaption>Schéma, sans échelle.</figcaption>
+          </figure>
+          <div class="det-panneau">
+            <ol class="det-jours" id="det-jours" aria-label="Ma traversée"></ol>
+            <div class="det-actions" id="det-actions" hidden>
+              <button type="button" id="det-annuler">Revenir d’un pas</button>
+              <button type="button" id="det-zero">Tout effacer</button>
+            </div>
+            <div id="det-choix" aria-live="polite"><p class="note">L’outil demande JavaScript. Le répertoire complet est juste en dessous.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="det-rep" id="repertoire">
+      <h2>Le répertoire</h2>
+      <p class="chapeau">{voies.length} voies de Bruno Detassis, rangées par refuge de départ.</p>
+      {departs.map((r) => {
+        const l = voies.filter((v) => v.acces[0] === r);
+        return l.length > 0 && <div class="det-groupe"><h3>{r}</h3><ul>{l.map((v) => (
+          <li><p class="quoi"><b>{v.sommet}</b> <i>{v.voie}</i></p><p class="chiffres"><span>{v.cot}</span><span>{v.long}{'\u00a0'}m</span><span class="beau" aria-label={v.beau ? `Intérêt ${v.beau} sur 4` : undefined}>{etoiles(v.beau)}</span></p>
+            <p class="vers">{v.acces.length > 1 && <>Aussi depuis {v.acces.slice(1).join(', ')}. </>}{v.vers.length ? <>Descente vers {v.vers.map(([n, d]) => (d ? `${n} (${DIST[d as number]})` : n)).join(', ')}</> : 'Descente à choisir ensemble'}</p></li>
+        ))}</ul></div>;
+      })}
+      <p class="note">Cotations UIAA. Les étoiles disent l’intérêt de la voie. Ce répertoire sert à composer, il ne remplace pas un topo{'\u00a0'}: le guide vérifie chaque jour les voies, les descentes et l’ouverture des refuges, en général de fin juin à mi-septembre.</p>
+    </section>
+  </main>
+  <footer class="trav-fin nuit">
+    <div><p class="citation">Un kaléidoscope d’options, de possibilités, de combinaisons. Mais chacune d’elles n’est, pour ainsi dire, jamais figée.</p></div>
+    <nav aria-label="Autres pages"><a class="suivante" href={lien('voies-ouvertes/ultimo-valzer/')}>Ultimo Valzer <i>→</i><span>Ma voie au Crozzon di Brenta</span></a><a class="suivante" href={lien('traversees/x-aste-dolomites-2017/')}>Sur les traces d’Armando Aste <i>→</i><span>Le récit de 2017</span></a><a href={lien('traversees/')}>Toutes les traversées</a></nav>
+  </footer>
+  <Contact />
+  <Visionneuse />
+  <script type="application/json" id="det-data" set:html={JSON.stringify({ voies, pts, aPied, departs, gammes })} />
+  <script>
+    import { liens } from '../../data/site';
+    type V = { id: number; sommet: string; voie: string; cot: string; long: number; beau: number; acces: string[]; vers: [string, number][] };
+    type Pas = { v?: V; de: string; a: string };
+    const D = JSON.parse(document.getElementById('det-data')!.textContent!) as { voies: V[]; pts: Record<string, [number, number, string]>; aPied: Record<string, string[]>; departs: string[]; gammes: { nom: string; sous: string; pas: [number, string][] }[] };
+    const $ = (id: string) => document.getElementById(id)!;
+    const DIST = ['', 'proche', 'plus long', 'loin'];
+    const valeur = (c: string) => ({ III: 3, IV: 4, V: 5, VI: 6 } as Record<string, number>)[c.replace(/[+-]/, '')] + (c.endsWith('+') ? 0.3 : c.endsWith('-') ? -0.3 : 0);
+    const niveaux: [string, number][] = [['Jusqu’au IV+', 4.5], ['Jusqu’au V+', 5.5], ['Toutes', 9]];
+    let ici: string | null = null, pas: Pas[] = [], niveau = 9;
+    const el = (tag: string, cls = '', txt = '') => { const e = document.createElement(tag); if (cls) e.className = cls; if (txt) e.textContent = txt; return e; };
+    const bouton = (txt: string, f: () => void, cls = 'puce', sous = '') => { const b = el('button', cls, txt) as HTMLButtonElement; b.type = 'button'; if (sous) b.append(el('small', '', sous)); b.onclick = f; return b; };
+    const aller = (a: string, v?: V) => { pas.push({ v, de: ici!, a }); ici = a; rendre(true); };
+    const debut = (r: string) => { ici = r; pas = []; rendre(true); };
+    const charger = (g: typeof D.gammes[0]) => { pas = []; for (const [id, a] of g.pas) { const v = D.voies.find((x) => x.id === id)!; pas.push({ v, de: pas.length ? pas[pas.length - 1].a : v.acces[0], a }); } ici = pas[pas.length - 1].a; rendre(true); };
+    const phrase = (p: Pas) => p.v ? `${p.v.sommet}, ${p.v.voie} (${p.v.cot}, ${p.v.long} m)` : 'Journée de marche';
+
+    function carte() {
+      const g = $('det-trace'); g.innerHTML = '';
+      const suite = pas.map((p) => [p.de, p.a]);
+      suite.forEach(([a, b], i) => {
+        const [x1, y1] = D.pts[a], [x2, y2] = D.pts[b];
+        const p = document.createElementNS('http://www.w3.org/2000/svg', 'path');
+        const n = Math.hypot(x2 - x1, y2 - y1) || 1, c = pas[i].v ? 16 : 0;
+        p.setAttribute('d', a === b ? `M${x1} ${y1}c-34 -44 34 -44 0 0` : `M${x1} ${y1}Q${(x1 + x2) / 2 - (y2 - y1) / n * c} ${(y1 + y2) / 2 + (x2 - x1) / n * c} ${x2} ${y2}`);
+        p.setAttribute('class', pas[i].v ? 'voie' : 'marche'); g.append(p);
+      });
+      document.querySelectorAll<SVGGElement>('.refuge').forEach((r) => { const n = r.dataset.refuge!; r.classList.toggle('ici', n === ici); r.classList.toggle('passe', pas.some((p) => p.de === n || p.a === n)); r.classList.toggle('cliquable', !ici && D.departs.includes(n)); });
+    }
+    function jours() {
+      const o = $('det-jours'); o.innerHTML = '';
+      pas.forEach((p, i) => { const li = el('li'); li.append(el('b', '', `Jour ${i + 1}`)); const d = el('div'); d.append(el('p', '', p.v ? p.v.sommet : 'Journée de marche')); if (p.v) d.append(el('p', 'fine', `${p.v.voie}, ${p.v.cot}, ${p.v.long} m`)); d.append(el('p', 'ref', p.de === p.a ? `Retour à ${p.a}` : `${p.de} → ${p.a}`)); li.append(d); o.append(li); });
+      $('det-actions').hidden = !ici;
+    }
+    function choix() {
+      const c = $('det-choix'); c.innerHTML = '';
+      if (!ici) {
+        c.append(el('h3', '', 'D’où partez-vous ?'));
+        const d = el('div', 'puces'); D.departs.forEach((r) => d.append(bouton(r, () => debut(r)))); c.append(d);
+        c.append(el('h3', '', 'Ou écoutez d’abord une gamme'));
+        const g = el('div', 'puces'); D.gammes.forEach((x) => g.append(bouton(x.nom, () => charger(x), 'puce haute', x.sous))); c.append(g);
+        return;
+      }
+      if (pas.length) {
+        const total = pas.reduce((s, p) => s + (p.v?.long ?? 0), 0), n = pas.filter((p) => p.v).length;
+        const texte = `Bonjour Yann, voici la traversée que j’ai composée dans la Brenta, sur les traces de Bruno Detassis :\n\n${pas.map((p, i) => `Jour ${i + 1} : ${phrase(p)}, ${p.de} → ${p.a}`).join('\n')}\n\nOn en parle ?`;
+        const b = el('div', 'det-envoi'); b.append(el('p', 'fine', `${n} voie${n > 1 ? 's' : ''}, ${total.toLocaleString('fr-FR')} m d’escalade`));
+        const a = el('a', 'bouton plein', 'Envoyer à Yann') as HTMLAnchorElement; a.href = `${liens.whatsapp}?text=${encodeURIComponent(texte)}`; a.target = '_blank'; a.rel = 'noopener'; b.append(a); c.append(b);
+      }
+      c.append(el('h3', '', `Jour ${pas.length + 1}, au départ ${/^[AEIOU]/.test(ici) ? 'd’' : ici.startsWith('Croz') || ici.startsWith('Bivouac') ? 'du ' : 'de '}${ici}`));
+      const faites = new Set(pas.map((p) => p.v?.id)), ouvertes = D.voies.filter((v) => v.acces.includes(ici!) && !faites.has(v.id));
+      if (ouvertes.length) {
+        const f = el('div', 'puces fines'); niveaux.forEach(([n, m]) => { const b = bouton(n, () => { niveau = m; rendre(); }); b.setAttribute('aria-pressed', String(niveau === m)); f.append(b); }); c.append(f);
+        const l = el('ul', 'det-voies'), vues = ouvertes.filter((v) => valeur(v.cot) <= niveau);
+        vues.forEach((v) => {
+          const li = el('li'), h = el('p', 'quoi'); h.append(el('b', '', v.sommet), ' ', el('i', '', v.voie)); li.append(h);
+          const k = el('p', 'chiffres'); k.append(el('span', '', v.cot), el('span', '', `${v.long} m`)); if (v.beau) k.append(el('span', 'beau', '★'.repeat(v.beau))); li.append(k);
+          const p = el('div', 'puces fines'); (v.vers.length ? v.vers : [[ici!, 0] as [string, number]]).forEach(([a, d]) => p.append(bouton(a === ici ? `Retour à ${a}` : a, () => aller(a, v), 'puce', DIST[d]))); li.append(el('p', 'fine', 'Dormir à'), p); l.append(li);
+        });
+        c.append(vues.length ? l : el('p', 'fine', 'Aucune voie à ce niveau depuis ce refuge.'));
+      } else c.append(el('p', 'fine', ici === 'Montanara' ? 'La ligne s’arrête ici, au-dessus de Molveno.' : 'Pas de voie du répertoire au départ de ce refuge.'));
+      const m = D.aPied[ici]; if (m.length) { c.append(el('h3', 'petit', 'Ou une journée de marche vers')); const p = el('div', 'puces fines'); m.forEach((a) => p.append(bouton(a, () => aller(a)))); c.append(p); }
+    }
+    function rendre(bouger = false) {
+      carte(); jours(); choix();
+      if (bouger && matchMedia('(max-width:899px)').matches) $('composer').querySelector('.det-carte')!.scrollIntoView({ block: 'start', behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth' });
+    }
+    $('det-annuler').onclick = () => { const p = pas.pop(); ici = p ? p.de : null; rendre(true); };
+    $('det-zero').onclick = () => { pas = []; ici = null; rendre(true); };
+    document.querySelectorAll<SVGGElement>('.refuge').forEach((r) => r.addEventListener('click', () => { if (!ici && D.departs.includes(r.dataset.refuge!)) debut(r.dataset.refuge!); }));
+    rendre();
+  </script>
+</Page>

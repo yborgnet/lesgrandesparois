@@ -1,0 +1,749 @@
+[
+ {
+  "id": 1,
+  "sommet": "Cima degli Armi Bassa",
+  "voie": "Arête est",
+  "cot": "III",
+  "long": 220,
+  "beau": 2,
+  "acces": [
+   "Pedrotti"
+  ],
+  "vers": [
+   [
+    "Alimonta",
+    1
+   ],
+   [
+    "Selvata",
+    2
+   ],
+   [
+    "Croz dell’Altissimo",
+    3
+   ],
+   [
+    "Brentei",
+    2
+   ]
+  ]
+ },
+ {
+  "id": 2,
+  "sommet": "Torre Prati",
+  "voie": "Cheminée nord",
+  "cot": "III",
+  "long": 170,
+  "beau": 1,
+  "acces": [
+   "Alimonta"
+  ],
+  "vers": [
+   [
+    "Croz dell’Altissimo",
+    2
+   ],
+   [
+    "Brentei",
+    2
+   ]
+  ]
+ },
+ {
+  "id": 3,
+  "sommet": "Cima Tosa",
+  "voie": "Detassis-Castiglioni, face sud-ouest",
+  "cot": "IV",
+  "long": 300,
+  "beau": 3,
+  "acces": [
+   "Agostini"
+  ],
+  "vers": [
+   [
+    "XII Apostoli",
+    1
+   ],
+   [
+    "Brentei",
+    2
+   ]
+  ]
+ },
+ {
+  "id": 4,
+  "sommet": "Croz del Rifugio",
+  "voie": "Éperon sud-ouest",
+  "cot": "IV",
+  "long": 120,
+  "beau": 3,
+  "acces": [
+   "Pedrotti"
+  ],
+  "vers": [
+   [
+    "Pedrotti",
+    1
+   ],
+   [
+    "Agostini",
+    3
+   ],
+   [
+    "Selvata",
+    1
+   ],
+   [
+    "Croz dell’Altissimo",
+    2
+   ],
+   [
+    "Alimonta",
+    3
+   ],
+   [
+    "Brentei",
+    2
+   ]
+  ]
+ },
+ {
+  "id": 5,
+  "sommet": "Campanile degli Armi",
+  "voie": "Éperon nord-est",
+  "cot": "IV",
+  "long": 200,
+  "beau": 1,
+  "acces": [
+   "Pedrotti"
+  ],
+  "vers": [
+   [
+    "Alimonta",
+    1
+   ],
+   [
+    "Selvata",
+    2
+   ],
+   [
+    "Croz dell’Altissimo",
+    3
+   ],
+   [
+    "Brentei",
+    2
+   ]
+  ]
+ },
+ {
+  "id": 6,
+  "sommet": "Cima Molveno",
+  "voie": "Face sud-ouest",
+  "cot": "IV",
+  "long": 250,
+  "beau": 3,
+  "acces": [
+   "Alimonta"
+  ],
+  "vers": [
+   [
+    "Brentei",
+    1
+   ],
+   [
+    "Pedrotti",
+    2
+   ],
+   [
+    "Selvata",
+    3
+   ],
+   [
+    "Croz dell’Altissimo",
+    3
+   ]
+  ]
+ },
+ {
+  "id": 7,
+  "sommet": "Torrione di Vallesinella",
+  "voie": "Face ouest",
+  "cot": "IV",
+  "long": 160,
+  "beau": 2,
+  "acces": [
+   "Tuckett"
+  ],
+  "vers": [
+   [
+    "Stoppani",
+    2
+   ],
+   [
+    "Graffer",
+    2
+   ],
+   [
+    "Casinei",
+    1
+   ]
+  ]
+ },
+ {
+  "id": 8,
+  "sommet": "Castelletto Basso di Mezzo",
+  "voie": "Face sud",
+  "cot": "IV",
+  "long": 180,
+  "beau": 1,
+  "acces": [
+   "Tuckett"
+  ],
+  "vers": []
+ },
+ {
+  "id": 9,
+  "sommet": "Rocca di Val Perse",
+  "voie": "Arête sud-est",
+  "cot": "IV",
+  "long": 400,
+  "beau": 1,
+  "acces": [
+   "Tuckett"
+  ],
+  "vers": []
+ },
+ {
+  "id": 10,
+  "sommet": "Corna Rossa, 2e tour",
+  "voie": "Éperon sud-est",
+  "cot": "IV",
+  "long": 200,
+  "beau": 3,
+  "acces": [
+   "Vallesinella"
+  ],
+  "vers": [
+   [
+    "Tuckett",
+    0
+   ]
+  ]
+ },
+ {
+  "id": 11,
+  "sommet": "Torre Frisanco",
+  "voie": "Face sud-ouest",
+  "cot": "IV+",
+  "long": 250,
+  "beau": 1,
+  "acces": [
+   "Brentei"
+  ],
+  "vers": []
+ },
+ {
+  "id": 12,
+  "sommet": "Corna Rossa, 3e tour",
+  "voie": "Cheminée de gauche",
+  "cot": "IV+",
+  "long": 200,
+  "beau": 2,
+  "acces": [
+   "Vallesinella"
+  ],
+  "vers": [
+   [
+    "Tuckett",
+    0
+   ]
+  ]
+ },
+ {
+  "id": 13,
+  "sommet": "Cima Margherita",
+  "voie": "Face sud-ouest",
+  "cot": "V",
+  "long": 280,
+  "beau": 3,
+  "acces": [
+   "Pedrotti"
+  ],
+  "vers": [
+   [
+    "Agostini",
+    2
+   ]
+  ]
+ },
+ {
+  "id": 14,
+  "sommet": "Torre di Brenta",
+  "voie": "Face sud-ouest",
+  "cot": "V",
+  "long": 400,
+  "beau": 0,
+  "acces": [
+   "Alimonta"
+  ],
+  "vers": []
+ },
+ {
+  "id": 15,
+  "sommet": "Castelletto di Mezzo",
+  "voie": "Face sud",
+  "cot": "V",
+  "long": 200,
+  "beau": 3,
+  "acces": [
+   "Tuckett"
+  ],
+  "vers": [
+   [
+    "Croz dell’Altissimo",
+    2
+   ],
+   [
+    "Alimonta",
+    3
+   ]
+  ]
+ },
+ {
+  "id": 16,
+  "sommet": "Torre di Brenta",
+  "voie": "Face sud-ouest",
+  "cot": "V",
+  "long": 400,
+  "beau": 4,
+  "acces": [
+   "Alimonta"
+  ],
+  "vers": [
+   [
+    "Brentei",
+    1
+   ],
+   [
+    "Pedrotti",
+    1
+   ],
+   [
+    "Selvata",
+    2
+   ],
+   [
+    "Croz dell’Altissimo",
+    3
+   ]
+  ]
+ },
+ {
+  "id": 17,
+  "sommet": "Cima Mandron",
+  "voie": "Spigolo del Barbacan",
+  "cot": "V",
+  "long": 600,
+  "beau": 3,
+  "acces": [
+   "Brentei"
+  ],
+  "vers": [
+   [
+    "Tuckett",
+    1
+   ],
+   [
+    "Croz dell’Altissimo",
+    3
+   ]
+  ]
+ },
+ {
+  "id": 18,
+  "sommet": "Punta occidentale di Campiglio",
+  "voie": "Via Tre Generazioni, face sud",
+  "cot": "V",
+  "long": 350,
+  "beau": 3,
+  "acces": [
+   "Brentei"
+  ],
+  "vers": [
+   [
+    "Tuckett",
+    1
+   ],
+   [
+    "Croz dell’Altissimo",
+    3
+   ]
+  ]
+ },
+ {
+  "id": 19,
+  "sommet": "Corna Rossa, 1re tour",
+  "voie": "Éperon sud-est",
+  "cot": "V",
+  "long": 200,
+  "beau": 3,
+  "acces": [
+   "Vallesinella"
+  ],
+  "vers": [
+   [
+    "Tuckett",
+    0
+   ]
+  ]
+ },
+ {
+  "id": 20,
+  "sommet": "Campanile dei Brentei",
+  "voie": "Via Mario Bisaccia, face sud-ouest",
+  "cot": "V",
+  "long": 300,
+  "beau": 3,
+  "acces": [
+   "Brentei"
+  ],
+  "vers": [
+   [
+    "Tuckett",
+    2
+   ],
+   [
+    "Croz dell’Altissimo",
+    3
+   ],
+   [
+    "Alimonta",
+    1
+   ],
+   [
+    "Selvata",
+    2
+   ],
+   [
+    "Pedrotti",
+    3
+   ]
+  ]
+ },
+ {
+  "id": 21,
+  "sommet": "Brenta Alta",
+  "voie": "Face sud",
+  "cot": "V-",
+  "long": 120,
+  "beau": 1,
+  "acces": [
+   "Pedrotti"
+  ],
+  "vers": [
+   [
+    "Croz dell’Altissimo",
+    3
+   ],
+   [
+    "Selvata",
+    2
+   ],
+   [
+    "Brentei",
+    2
+   ],
+   [
+    "Alimonta",
+    3
+   ],
+   [
+    "Cacciatore",
+    3
+   ]
+  ]
+ },
+ {
+  "id": 22,
+  "sommet": "Torre Zisa",
+  "voie": "Face sud",
+  "cot": "V-",
+  "long": 160,
+  "beau": 2,
+  "acces": [
+   "Tuckett"
+  ],
+  "vers": [
+   [
+    "Brentei",
+    2
+   ],
+   [
+    "Croz dell’Altissimo",
+    3
+   ]
+  ]
+ },
+ {
+  "id": 23,
+  "sommet": "Cima degli Armi",
+  "voie": "Face sud-sud-ouest",
+  "cot": "V+",
+  "long": 220,
+  "beau": 2,
+  "acces": [
+   "Pedrotti",
+   "Alimonta"
+  ],
+  "vers": [
+   [
+    "Alimonta",
+    1
+   ],
+   [
+    "Pedrotti",
+    1
+   ],
+   [
+    "Brentei",
+    2
+   ],
+   [
+    "Selvata",
+    2
+   ],
+   [
+    "Croz dell’Altissimo",
+    3
+   ]
+  ]
+ },
+ {
+  "id": 24,
+  "sommet": "Torre di Cima Brenta",
+  "voie": "Éperon nord-est",
+  "cot": "V+",
+  "long": 280,
+  "beau": 4,
+  "acces": [
+   "Tuckett"
+  ],
+  "vers": [
+   [
+    "Croz dell’Altissimo",
+    2
+   ],
+   [
+    "Alimonta",
+    3
+   ]
+  ]
+ },
+ {
+  "id": 25,
+  "sommet": "Crozzon di Brenta",
+  "voie": "Via delle Guide, face est-nord-est",
+  "cot": "V+",
+  "long": 800,
+  "beau": 4,
+  "acces": [
+   "Brentei"
+  ],
+  "vers": [
+   [
+    "Bivouac Castiglioni",
+    1
+   ],
+   [
+    "XII Apostoli",
+    2
+   ],
+   [
+    "Agostini",
+    3
+   ],
+   [
+    "Pedrotti",
+    3
+   ]
+  ]
+ },
+ {
+  "id": 26,
+  "sommet": "Torrione Comici",
+  "voie": "Face ouest",
+  "cot": "V+",
+  "long": 250,
+  "beau": 3,
+  "acces": [
+   "Brentei"
+  ],
+  "vers": [
+   [
+    "Pedrotti",
+    1
+   ],
+   [
+    "Selvata",
+    2
+   ],
+   [
+    "Croz dell’Altissimo",
+    0
+   ]
+  ]
+ },
+ {
+  "id": 27,
+  "sommet": "Cima Falkner",
+  "voie": "Face ouest-sud-ouest",
+  "cot": "V+",
+  "long": 350,
+  "beau": 1,
+  "acces": [
+   "Tuckett"
+  ],
+  "vers": []
+ },
+ {
+  "id": 28,
+  "sommet": "Dos di Dalum",
+  "voie": "Castiglioni-Detassis",
+  "cot": "VI",
+  "long": 400,
+  "beau": 3,
+  "acces": [
+   "Agostini",
+   "Cacciatore"
+  ],
+  "vers": [
+   [
+    "Pedrotti",
+    0
+   ]
+  ]
+ },
+ {
+  "id": 29,
+  "sommet": "Cima Brenta",
+  "voie": "Detassis-Stenico, face est",
+  "cot": "VI",
+  "long": 600,
+  "beau": 4,
+  "acces": [
+   "Pedrotti",
+   "Alimonta"
+  ],
+  "vers": [
+   [
+    "Alimonta",
+    1
+   ],
+   [
+    "Croz dell’Altissimo",
+    2
+   ],
+   [
+    "Tuckett",
+    1
+   ]
+  ]
+ },
+ {
+  "id": 30,
+  "sommet": "Torre Lidia",
+  "voie": "Face sud",
+  "cot": "VI",
+  "long": 160,
+  "beau": 3,
+  "acces": [
+   "Tuckett"
+  ],
+  "vers": [
+   [
+    "Brentei",
+    2
+   ],
+   [
+    "Croz dell’Altissimo",
+    3
+   ]
+  ]
+ },
+ {
+  "id": 31,
+  "sommet": "Brenta Alta",
+  "voie": "Via Detassis, face nord-est",
+  "cot": "VI-",
+  "long": 650,
+  "beau": 4,
+  "acces": [
+   "Pedrotti"
+  ],
+  "vers": [
+   [
+    "Croz dell’Altissimo",
+    3
+   ],
+   [
+    "Selvata",
+    2
+   ],
+   [
+    "Brentei",
+    2
+   ],
+   [
+    "Alimonta",
+    3
+   ],
+   [
+    "Cacciatore",
+    3
+   ]
+  ]
+ },
+ {
+  "id": 32,
+  "sommet": "Croz dell’Altissimo",
+  "voie": "Face sud-sud-ouest",
+  "cot": "VI-",
+  "long": 800,
+  "beau": 4,
+  "acces": [
+   "Croz dell’Altissimo"
+  ],
+  "vers": [
+   [
+    "Montanara",
+    2
+   ]
+  ]
+ },
+ {
+  "id": 33,
+  "sommet": "Cima Tosa",
+  "voie": "Detassis-Graffer, face est",
+  "cot": "VI+",
+  "long": 300,
+  "beau": 4,
+  "acces": [
+   "Pedrotti"
+  ],
+  "vers": [
+   [
+    "Agostini",
+    2
+   ],
+   [
+    "Brentei",
+    3
+   ],
+   [
+    "XII Apostoli",
+    2
+   ]
+  ]
+ }
+]
