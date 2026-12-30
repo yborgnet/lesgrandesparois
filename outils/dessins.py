@@ -182,3 +182,40 @@ def caucase():
     (R / 'traversees/caucase-carte-ordi.svg').write_text(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 190" role="img" aria-label="{lab}">{rendu(1, 134, 3.8, 1.3, 1.9, 3.1, True)}</svg>')
     (R / 'traversees/caucase-carte-mobile.svg').write_text(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 38 350 76" role="img" aria-label="{lab}">{rendu(350/900, 104, 2.6, .93, 1.36, 2.23, False)}</svg>')
 caucase()
+
+# Prochaine traversée « Sur les traces de Bruno Detassis » : même facture que traversees/prochaine (fond nuit, lignes schématiques)
+def detassis():
+    P, N, O = '#f3f1ec', '#0b0b0a', '#ff7a45'
+    croz = [(0,1),(.05,.55),(.12,.30),(.24,.10),(.38,0),(.52,.05),(.64,.16),(.78,.22),(.90,.40),(1,.55),(1,1)]
+    alta = [(0,1),(.05,.60),(.13,.50),(.20,.23),(.32,.06),(.48,0),(.64,.05),(.74,.25),(.84,.50),(.95,.63),(1,1)]
+    alti = [(0,1),(.04,.38),(.12,.16),(.26,.08),(.42,0),(.58,.04),(.74,.14),(.88,.34),(.95,.66),(1,1)]
+    parois = [(croz, 0, 262, 282, [(.46,1),(.44,.84),(.49,.67),(.42,.50),(.46,.33),(.41,.18),(.42,.06)]),
+              (alta, 352, 520, 236, [(.50,1),(.55,.82),(.47,.62),(.52,.42),(.45,.24),(.49,.07)]),
+              (alti, 610, 860, 268, [(.40,1),(.43,.82),(.37,.64),(.45,.47),(.41,.30),(.46,.15),(.44,.06)])]
+    noms = [('Crozzon di Brenta', '800 m'), ('Brenta Alta', 'Via delle Guide, 650 m'), ('Croz dell’Altissimo', '800 m')]
+    for v, k, ky, sol, pas, eh, lt, rr, vb in (('ordi', 1, 1, 340, 4.1, 1.49, 2.53, 4.14, '0 51 860 361'), ('mobile', 350/860, .41, 170, 2.85, 1.04, 1.76, 2.88, '0 50 350 128')):
+        out = ''
+        for i, (p, a, b, h, voie) in enumerate(parois):
+            pts = [((a + x*(b-a))*k, sol - (1-y)*h*ky) for x, y in p]; r = random.Random(70 + i); d = ''; x = a*k + pas/2
+            while x < b*k:
+                for u, w in coupes(pts, x):
+                    y = u
+                    while y < w:
+                        f = min(w, y + r.uniform(25, 85) * (1 if k == 1 else .6))
+                        if w - f < 6: f = w
+                        if f - y > 1.5: d += f'M{x:.1f} {y:.0f}V{f:.0f}'
+                        y = f + r.uniform(2, 6)
+                x += pas + r.uniform(-.4, .4)
+            out += f'<path d="{d}" fill="none" stroke="{P}" stroke-width="{eh}"/>'
+            q = [(round((a + x*(b-a))*k, 1), round(sol - 2 - (1-y)*(h*ky - 2), 1)) for x, y in voie]
+            m = 'M' + 'L'.join(f'{x} {y}' for x, y in q)
+            out += f'<path d="{m}" fill="none" stroke="{N}" stroke-width="{lt*3:.1f}"/><path d="{m}" fill="none" stroke="{O}" stroke-width="{lt}" stroke-linejoin="round"/>'
+            out += f'<g fill="{N}" stroke="{O}" stroke-width="{lt}">' + ''.join(f'<circle cx="{x}" cy="{y}" r="{rr}"/>' for x, y in q[1:-1]) + '</g>'
+            if k == 1:
+                c = (a + b) / 2
+                out += f'<text x="{c}" y="364" text-anchor="middle" fill="{P}" font-size="15" font-weight="600" font-family="Manrope, sans-serif">{noms[i][0]}</text><text x="{c}" y="383" text-anchor="middle" fill="#a5a19a" font-size="14" font-family="Newsreader, serif" font-style="italic">{noms[i][1]}</text>'
+        for x1, x2 in ((270, 344), (528, 602)):
+            out += f'<path d="M{x1*k:.1f} {sol}H{x2*k:.1f}" stroke="{O}" stroke-width="{lt*.86:.2f}" stroke-linecap="round" stroke-dasharray="{lt*.72:.2f} {lt*2.27:.2f}"/>'
+            if k == 1: out += f'<text x="{(x1+x2)/2}" y="{sol-9}" text-anchor="middle" fill="{O}" font-size="15" font-family="Newsreader, serif" font-style="italic">à pied</text>'
+        (R / f'traversees/detassis-{v}.svg').write_text(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{vb}" role="img" aria-label="Crozzon di Brenta, Brenta Alta et Croz dell’Altissimo en hachures verticales, reliés à pied, avec un tracé schématique sur chaque paroi">{out}</svg>')
+detassis()

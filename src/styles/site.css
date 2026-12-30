@@ -110,9 +110,9 @@ dt{font-size:17px;font-weight:600}
 .avenir{padding:48px var(--marge) 56px;border-bottom:1px solid var(--filet)}
 .avenir article{display:flex;flex-direction:column;gap:26px}
 .avenir article>div:first-child{display:grid;gap:14px}
-.avenir h2{font-size:44px}
-.avenir .petite{margin-top:44px;padding-top:44px;border-top:1px solid var(--filet)}
-.avenir .petite h2{font-size:34px}
+.avenir h2{font-size:40px}
+.avenir>.sur{margin-bottom:30px}
+.avenir article+article{margin-top:44px;padding-top:44px;border-top:1px solid var(--filet)}
 
 /* Traversée : page */
 .trav-titre{padding:44px var(--marge) 40px;display:grid;gap:22px}
@@ -234,10 +234,9 @@ dt{font-size:20px}
 .avenir{padding-block:88px 72px}
 .avenir article{display:grid;grid-template-columns:minmax(0,372fr) minmax(0,860fr);column-gap:64px;align-items:center}
 .avenir article>div:first-child{gap:20px}
-.avenir h2{font-size:clamp(44px,4.4vw,64px)}
+.avenir h2{font-size:clamp(40px,3.7vw,54px)}
 .avenir .chapeau{font-size:25px}
-.avenir .petite{margin-top:72px;padding-top:72px}
-.avenir .petite h2{font-size:48px}
+.avenir article+article{margin-top:64px;padding-top:64px}
 
 .trav-titre{padding:72px var(--marge) 56px;grid-template-columns:minmax(0,1fr) 400px;column-gap:64px;row-gap:72px;align-items:end}
 .trav-titre h1{font-size:clamp(96px,11.6vw,168px);line-height:.9;letter-spacing:-.06em}
@@ -504,7 +503,7 @@ html{overflow-x:clip}
 }
 
 /* Liste des traversées : « Sur les traces / de Bonatti », « Traversée / du Vercors » */
-.carte h2 span,.avenir .petite h2 span{display:block;font:italic 400 .56em/1.15 Newsreader,serif;letter-spacing:0;margin-bottom:.22em}
+.carte h2 span,.avenir h2 span{display:block;font:italic 400 .56em/1.15 Newsreader,serif;letter-spacing:0;margin-bottom:.22em}
 .trav-titre h1{margin-top:0;font-size:clamp(46px,13vw,84px);line-height:.98}
 .trav-titre h1 span{display:block;font:italic 400 .5em/1.1 Newsreader,serif;letter-spacing:0;margin-bottom:.3em}
 @media (min-width:900px){.trav-titre h1{font-size:clamp(76px,8vw,120px);line-height:.95}.trav-titre h1 span{font-size:.42em}}
