@@ -516,3 +516,60 @@ html{overflow-x:clip}
 .hero.trav-ouverture::after{background:linear-gradient(90deg,rgba(11,11,10,.55) 0,rgba(11,11,10,.25) 45%,rgba(11,11,10,0) 68%),linear-gradient(180deg,rgba(11,11,10,.5) 0,rgba(11,11,10,0) 24%,rgba(11,11,10,0) 45%,rgba(11,11,10,.72) 100%)}}
 .trav-ouverture .menu-ordi a.actif{color:var(--papier);text-decoration:underline;text-decoration-color:var(--orange);text-decoration-thickness:2px;text-underline-offset:7px}
 @media (min-width:900px){.trav-ouverture .entete{text-shadow:0 0 14px rgba(11,11,10,.55)}}
+
+/* Typographie alignée sur Les Grands Raids à Ski (dépôt lgrs-site, global.css et mobile.css).
+   Communs à toutes les pages : logo, menu, surtitres, graisse des titres, liens, pied de page. */
+h1,h2,.hero h1,.trav-titre h1,.cartes h1,.titre h1,.suivante,.bande-photo b{font-weight:700}
+h1.italique,.hero h1.italique,.oltre-titre h1{font-weight:300}
+h2 em{font-family:Newsreader,serif;font-weight:300;font-style:italic;color:var(--accent)}
+.logo b{font-weight:700;font-size:clamp(16px,4.9vw,19px);letter-spacing:.08em}
+.logo i{font-size:13px;letter-spacing:.26em}
+.sur,.hero .sur,.trav-titre .sur{font-size:13px;letter-spacing:.18em;text-transform:uppercase}
+.fleche,.bande-photo i{font-size:14px;font-weight:600}
+.fleche{color:var(--texte);display:inline-block;justify-self:start;align-self:flex-start;border-bottom:1px solid currentColor;padding-bottom:4px}
+a.fleche:hover,a:hover>.fleche{text-decoration:none;color:var(--accent)}
+.contact footer{font-size:12px}
+.bouton{font-size:14px}
+.contact h2{font-size:40px;line-height:.98;letter-spacing:-.05em}
+
+/* Accueil */
+.hero.accueil-photo h1{font-size:clamp(44px,14.1vw,82px);line-height:.84}
+.hero.accueil-photo h1 span{margin-top:.12em;font-size:.74em;line-height:.9;letter-spacing:-.055em;font-weight:400}
+.hero.accueil-photo .sous{font:italic 300 23px/1.18 Newsreader,serif}
+[data-accueil] h2,[data-accueil] .parois-titre h2,[data-accueil] .horizon-photo h2,[data-accueil] .voies h2{font-size:44px;line-height:.95;letter-spacing:-.05em}
+[data-accueil] #niveau h2{font-size:40px;line-height:.98}
+[data-accueil] #guide h2{font-size:clamp(60px,17vw,82px);line-height:.9}
+[data-accueil] .chapeau,[data-accueil] .parois-titre p,[data-accueil] .voies.sans-dessin .voies-intro>p{font:300 19px/1.45 Newsreader,serif}
+[data-accueil] .chapeau.orange{font:italic 300 26px/1.28 Newsreader,serif}
+[data-accueil] .terres h3,[data-accueil] .voies-liste h3,[data-accueil] .bande-photo b{font:700 26px/1.08 Manrope,sans-serif;letter-spacing:-.03em;text-transform:uppercase;color:var(--texte)}
+[data-accueil] .bande-photo b{color:inherit}
+[data-accueil] .terres p:not(.fiche),[data-accueil] .voies-liste p:not(.fiche){font:400 18px/1.5 Newsreader,serif}
+[data-accueil] .fiche{font-size:13px}
+[data-accueil] dt{font-size:16px;font-weight:700}
+[data-accueil] dd{font-size:17px;line-height:1.6}
+[data-accueil] .grand{font:300 35px/.98 Newsreader,serif;letter-spacing:-.04em}
+[data-accueil] .note{font-size:17px;line-height:1.6}
+[data-accueil] .lettre{font:300 30px/1.3 Newsreader,serif}
+[data-accueil] figcaption{font-size:13px}
+@media (min-width:900px){
+.logo b{font-size:22px;letter-spacing:.1em}
+.menu-ordi{gap:clamp(18px,2.6vw,38px);font-size:15px;font-weight:400;letter-spacing:.13em;text-transform:uppercase}
+.contact h2{font-size:clamp(48px,5vw,84px)}
+.hero.accueil-photo .sur{font-size:19px;letter-spacing:.15em}
+.hero.accueil-photo h1{font-size:clamp(58px,8.6vw,138px);line-height:.82}
+.hero.accueil-photo h1 span{margin-top:.08em;font-size:.9em;line-height:.9}
+.hero.accueil-photo .sous{font-size:clamp(19px,2vw,30px);line-height:1.18}
+[data-accueil] h2,[data-accueil] .parois-titre h2,[data-accueil] .horizon-photo h2,[data-accueil] .voies h2{font-size:clamp(56px,5.8vw,92px);line-height:.95}
+[data-accueil] #niveau h2,[data-accueil] #guide h2{font-size:clamp(48px,5vw,84px);line-height:.94}
+[data-accueil] .chapeau,[data-accueil] .parois-titre p,[data-accueil] .voies.sans-dessin .voies-intro>p{font-size:24px;max-width:860px}
+[data-accueil] .chapeau.orange{font-size:30px}
+[data-accueil] .terres h3,[data-accueil] .voies-liste h3,[data-accueil] .bande-photo b{font-size:clamp(28px,2.6vw,42px)}
+[data-accueil] .terres.quatre h3{font-size:clamp(21px,1.9vw,28px)}
+[data-accueil] .terres p:not(.fiche),[data-accueil] .voies-liste p:not(.fiche){font-size:19px}
+[data-accueil] .grand{font-size:clamp(46px,5vw,76px)}
+}
+@media (min-width:900px) and (max-width:1199px){
+.logo b{font-size:18px}.menu-ordi{gap:18px;font-size:12px;letter-spacing:.06em}
+}
+[data-accueil] .sur+h2{margin-top:14px}
+@media (max-width:899px){.contact h2 em{display:block}}
