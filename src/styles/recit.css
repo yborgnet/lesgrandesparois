@@ -76,4 +76,4 @@
 /* Auteur de la photo, sous l'image */
 .xs figcaption .auteur{white-space:nowrap}
 @media (min-width:900px){.xr-caucase-georgie-2019 .hero-texte{left:auto;right:0;margin-left:46%;max-width:54%}.xr-caucase-georgie-2019 .xs-cles{white-space:normal;max-width:560px}}
-@media (max-width:899px){.xr-caucase-georgie-2019 .hero img{object-position:33% 50%}}
+@media (max-width:899px){.xs-hero.xr-caucase-georgie-2019 .hero-photo{top:52px;bottom:auto;height:calc((100% - 330px)/.95);object-position:27% 50%;-webkit-mask-image:linear-gradient(transparent,#000 9%,#000 90%,transparent);mask-image:linear-gradient(transparent,#000 9%,#000 90%,transparent)}}
