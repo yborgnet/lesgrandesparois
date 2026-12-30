@@ -574,6 +574,12 @@ a.fleche:hover,a:hover>.fleche{text-decoration:none;color:var(--accent)}
 [data-accueil] .sur+h2{margin-top:14px}
 @media (max-width:899px){.contact h2 em{display:block}}
 
-/* En-tête avec le bouton ski / grimpe : le nom du site tient sur une ligne. */
-.entete .logo b,.entete .logo i{white-space:nowrap}
-@media (max-width:599px){.entete .logo{gap:9px}.entete .logo svg{width:20px;height:auto}.entete .logo b{font-size:clamp(12.5px,3.85vw,16px);letter-spacing:.05em}.entete .logo i{font-size:11px;letter-spacing:.2em}}
+/* Bloc-titre de l'en-tête : mêmes réglages que .site-brand dans lgrs-site (Header.astro). À modifier dans les deux. */
+.entete .logo{line-height:1}
+.entete .logo b{font-size:clamp(14px,4.55vw,20px);font-weight:700;line-height:1;letter-spacing:.045em;white-space:nowrap}
+.entete .logo i{margin-top:5px;font-size:12px;font-weight:400;line-height:1;letter-spacing:.2em;white-space:nowrap}
+@media (max-width:899px){.entete{padding-block:22px}}
+@media (max-width:599px){.entete .logo{gap:9px}.entete .logo svg{width:20px;height:auto}}
+@media (max-width:374px){.entete .logo b{font-size:4.3vw}}
+@media (min-width:900px){.entete{padding-block:24px}.entete .logo b{font-size:18px}.entete .logo i{font-size:13px}}
+@media (min-width:1200px){.entete .logo b{font-size:22px}}
