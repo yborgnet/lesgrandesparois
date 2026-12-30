@@ -502,4 +502,3 @@ html{overflow-x:clip}
 .terres.quatre{grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(28px,3vw,48px)}
 .terres.quatre h3{font-size:38px}
 }
-@media (min-width:900px){.voies-liste a.en-large{grid-column:1/-1}.voies-liste a.en-large>img{aspect-ratio:21/9;object-position:center 45%}}
