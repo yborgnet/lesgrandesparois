@@ -8,6 +8,11 @@ const regles: [RegExp, string][] = [
   [/alpine-line-2015-(vallon-du-refuge|vers-le-refuge|depart-pour-corte|decollage-en-parapente)/, 'Anne Delègue'],
   [/bornes-2010-.*-p1030\d+/, 'Alain Borgnet'],
   [/\/(bornes-2010|bonatti-2010)\//, 'Yann Borgnet et Christophe Dumarest'],
+  [/chili-2019-.*-lara-amoros-[gp]\./, 'Lara Amoros'],
+  [/chili-2019-.*-bruno-sourzac-[gp]\./, 'Bruno Sourzac'],
+  [/chili-2019-.*-par-lara-ou-bruno-[gp]\./, 'Lara Amoros ou Bruno Sourzac'],
+  [/caucase-2019-.*-iris-dumas-[gp]\./, 'Iris Dumas'],
+  [/\/caucase-2019\//, 'Yann Borgnet et Iris Dumas'],
   [/\/x-cassin\//, 'Yann Borgnet et Anaïs Aquioupou'],
   [/sass-maor-(supermatita-premieres-longueurs|relais-6-marco|dalles-compactes-longueur-8|vire-mediane|longueur-16|longueur-20|refuge-del-velo-bieres)/, 'Marco Gianola'],
 ];

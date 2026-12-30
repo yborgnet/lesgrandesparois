@@ -3,6 +3,7 @@ import Page from '../../layouts/Page.astro';
 import EnTete from '../../components/EnTete.astro';
 import Dessin from '../../components/Dessin.astro';
 import Contact from '../../components/Contact.astro';
+import Photo from '../../components/Photo.astro';
 import { lien } from '../../data/site';
 import traversees from '../../data/traversees.json';
 ---
@@ -19,6 +20,10 @@ import traversees from '../../data/traversees.json';
           <p class="noms">{t.parois}</p>
         </a>
       ))}
+      <a class="bande-photo caucase" href={lien('traversees/caucase-georgie-2019/')}>
+        <Photo src="/photos/caucase-2019/caucase-2019-bashiltau-et-totakhvimi-depuis-le-mestiatau-g.webp" petit={{ src: '/photos/caucase-2019/caucase-2019-bashiltau-et-totakhvimi-depuis-le-mestiatau-p.webp', width: 800 }} alt="Alpiniste en rouge sur l’arête du Mestiatau, les glaciers du Caucase derrière elle" w={1920} h={1192} zoom={false} />
+        <span><b>Caucase</b> Six jours d’itinérance improvisée en Géorgie, printemps 2019 <i>Lire le récit →</i></span>
+      </a>
       <p class="aussi">Et, en 2010, trois parois à pied en une journée au-dessus d’Annecy. <a href={lien('traversees/bornes-2010/')}>Lire le récit des Bornes</a></p>
     </section>
     <section class="avenir nuit">

@@ -3825,7 +3825,7 @@
   "sur": "RÉCIT, AOÛT 2019",
   "nom": "Marmolejo",
   "sous": "Deux ouvertures sur une glace noire",
-  "cles": "Couleur café et Fashion Luis, dans les Andes chiliennes, avec Lara Amoros et Bruno Sourzac",
+  "cles": "Couleur café et Fashion Luis, deux lignes de 400 m en 6 et 6+, avec Lara Amoros et Bruno Sourzac",
   "titre": "Marmolejo, Chili 2019 : Couleur café et Fashion Luis | Yann Borgnet",
   "description": "Avec Lara Amoros et Bruno Sourzac, deux ouvertures en cascade de glace dans les Andes chiliennes, en plein hiver austral, sur les flancs du Marmolejo.",
   "hero": {
@@ -4109,14 +4109,14 @@
    {
     "t": "large",
     "photo": {
-     "src": "/photos/chili-2019/chili-2019-fashion-luis-grimpeur-en-grand-ecart-g.webp",
+     "src": "/photos/chili-2019/chili-2019-fashion-luis-grand-ecart-par-lara-ou-bruno-g.webp",
      "petit": {
-      "src": "/photos/chili-2019/chili-2019-fashion-luis-grimpeur-en-grand-ecart-p.webp",
+      "src": "/photos/chili-2019/chili-2019-fashion-luis-grand-ecart-par-lara-ou-bruno-p.webp",
       "width": 800
      },
      "w": 2048,
      "h": 1366,
-     "alt": "Grimpeur en rouge et bleu en grand écart sur les excroissances de glace sombre de Fashion Luis, Marmolejo",
+     "alt": "Yann Borgnet en rouge et bleu en grand écart sur les excroissances de glace sombre de Fashion Luis, Marmolejo",
      "legende": "Parmi les pieuvres."
     }
    },
@@ -4193,14 +4193,36 @@
   ],
   "galerie": [
    {
-    "src": "/photos/chili-2019/chili-2019-grimpeur-sur-une-colonne-de-glace-sombre-g.webp",
+    "src": "/photos/chili-2019/chili-2019-colonne-de-glace-sombre-par-lara-ou-bruno-g.webp",
     "petit": {
-     "src": "/photos/chili-2019/chili-2019-grimpeur-sur-une-colonne-de-glace-sombre-p.webp",
+     "src": "/photos/chili-2019/chili-2019-colonne-de-glace-sombre-par-lara-ou-bruno-p.webp",
      "width": 534
     },
     "w": 1366,
     "h": 2048,
-    "alt": "Grimpeur en rouge sur une colonne de glace sombre, ciel bleu, Fashion Luis",
+    "alt": "Yann Borgnet en rouge sur une colonne de glace sombre, ciel bleu",
+    "legende": ""
+   },
+   {
+    "src": "/photos/chili-2019/chili-2019-rideau-de-glace-bruno-sourzac-g.webp",
+    "petit": {
+     "src": "/photos/chili-2019/chili-2019-rideau-de-glace-bruno-sourzac-p.webp",
+     "width": 533
+    },
+    "w": 1365,
+    "h": 2048,
+    "alt": "Grimpeur en haut d’un rideau de glace, un assureur au pied, dans l’ombre",
+    "legende": ""
+   },
+   {
+    "src": "/photos/chili-2019/chili-2019-grimpeur-casque-bleu-lara-amoros-g.webp",
+    "petit": {
+     "src": "/photos/chili-2019/chili-2019-grimpeur-casque-bleu-lara-amoros-p.webp",
+     "width": 533
+    },
+    "w": 1365,
+    "h": 2048,
+    "alt": "Grimpeur au casque bleu, piolets dans la glace, pentes de neige en contrebas",
     "legende": ""
    },
    {
@@ -4248,14 +4270,14 @@
     "legende": ""
    },
    {
-    "src": "/photos/chili-2019/chili-2019-installation-du-camp-g.webp",
+    "src": "/photos/chili-2019/chili-2019-installation-du-camp-par-lara-ou-bruno-g.webp",
     "petit": {
-     "src": "/photos/chili-2019/chili-2019-installation-du-camp-p.webp",
+     "src": "/photos/chili-2019/chili-2019-installation-du-camp-par-lara-ou-bruno-p.webp",
      "width": 800
     },
     "w": 2048,
     "h": 1366,
-    "alt": "Alpiniste qui gonfle son matelas près d’une tente bleue, au camp de base",
+    "alt": "Yann Borgnet gonfle son matelas près d’une tente bleue, au camp de base",
     "legende": ""
    },
    {
@@ -4424,6 +4446,28 @@
     "legende": ""
    },
    {
+    "src": "/photos/chili-2019/chili-2019-cascade-et-capuche-bruno-sourzac-g.webp",
+    "petit": {
+     "src": "/photos/chili-2019/chili-2019-cascade-et-capuche-bruno-sourzac-p.webp",
+     "width": 800
+    },
+    "w": 2048,
+    "h": 1365,
+    "alt": "Un grimpeur dans la grande cascade grise, un assureur en doudoune bleue au premier plan",
+    "legende": ""
+   },
+   {
+    "src": "/photos/chili-2019/chili-2019-au-pied-du-rideau-de-glace-bruno-sourzac-g.webp",
+    "petit": {
+     "src": "/photos/chili-2019/chili-2019-au-pied-du-rideau-de-glace-bruno-sourzac-p.webp",
+     "width": 800
+    },
+    "w": 2048,
+    "h": 1365,
+    "alt": "Assureur au pied d’un rideau de glace, les Andes dans la brume",
+    "legende": ""
+   },
+   {
     "src": "/photos/chili-2019/chili-2019-haut-de-la-cascade-grise-g.webp",
     "petit": {
      "src": "/photos/chili-2019/chili-2019-haut-de-la-cascade-grise-p.webp",
@@ -4545,14 +4589,25 @@
     "legende": ""
    },
    {
-    "src": "/photos/chili-2019/chili-2019-cafe-dans-la-tente-g.webp",
+    "src": "/photos/chili-2019/chili-2019-cafe-dans-la-tente-par-lara-ou-bruno-g.webp",
     "petit": {
-     "src": "/photos/chili-2019/chili-2019-cafe-dans-la-tente-p.webp",
+     "src": "/photos/chili-2019/chili-2019-cafe-dans-la-tente-par-lara-ou-bruno-p.webp",
      "width": 800
     },
     "w": 2048,
     "h": 1366,
     "alt": "Yann Borgnet, une tasse à la main, regarde la vallée par l’ouverture de la tente",
+    "legende": ""
+   },
+   {
+    "src": "/photos/chili-2019/chili-2019-trio-au-camp-lara-amoros-g.webp",
+    "petit": {
+     "src": "/photos/chili-2019/chili-2019-trio-au-camp-lara-amoros-p.webp",
+     "width": 800
+    },
+    "w": 2048,
+    "h": 1365,
+    "alt": "Yann Borgnet, Bruno Sourzac et Lara Amoros assis dans les pierres, au camp du Marmolejo",
     "legende": ""
    },
    {
@@ -4644,12 +4699,792 @@
     "legende": ""
    }
   ],
-  "credit": "Texte et photos de Yann Borgnet. Expédition soutenue par Pyrenex, du 26 juillet au 12 août 2019.",
+  "credit": "Texte de Yann Borgnet, photos de Yann Borgnet, Lara Amoros et Bruno Sourzac. Voyage réalisé pour Pyrenex, du 26 juillet au 12 août 2019, pour tester une nouvelle gamme de vêtements techniques.",
   "citation": "Ces instants ne se content pas, au risque d’en trahir le vécu véritable.",
   "suite": {
    "href": "voies-ouvertes/ultimo-valzer/",
    "nom": "Ultimo Valzer",
    "sous": "L’ouverture suivante, au Crozzon di Brenta"
+  }
+ },
+ "caucase-georgie-2019": {
+  "traversee": null,
+  "rubrique": "traversees",
+  "sur": "RÉCIT, MAI ET JUIN 2019",
+  "nom": "Caucase",
+  "sous": "Itinérance et improvisation en Géorgie",
+  "cles": "Six jours, 55 km et 5 000 m de dénivelé au nord de Mestia, avec Iris Dumas",
+  "titre": "Caucase 2019, itinérance en Géorgie, Totakhvimi et Mestiatau | Yann Borgnet",
+  "description": "Six jours d’itinérance et d’alpinisme en Svanétie avec Iris Dumas : l’arête est du Totakhvimi, le tour du Bashiltau et la face est du Mestiatau, dans le Caucase géorgien.",
+  "hero": {
+   "src": "/photos/caucase-2019/caucase-2019-soleil-levant-sur-le-glacier-g.webp",
+   "petit": {
+    "src": "/photos/caucase-2019/caucase-2019-soleil-levant-sur-le-glacier-p.webp",
+    "width": 800
+   },
+   "w": 2560,
+   "h": 1622,
+   "alt": "Alpiniste encordée sur une vague de neige, le soleil se lève derrière une crête du Caucase",
+   "legende": ""
+  },
+  "blocs": [
+   {
+    "t": "texte",
+    "p": [
+     "J’avais déjà visité la Géorgie en 2014. Le pays s’ouvrait doucement au tourisme et, grâce à l’appui d’un réfugié politique géorgien, nous avions logé directement chez l’habitant. Ce voyage n’avait pas d’objectif précis, si ce n’est découvrir le pays et ses montagnes de la chaîne du Caucase avec des parapentes et du matériel d’alpinisme. Nous avions repéré un sommet de loin, que nous avions projeté de gravir. Mais l’imprécision des cartes nous avait induits en erreur. Au bout de quatre jours d’itinérance, nous étions enfin arrivés à son pied, mais nous n’avions plus de vivres, nous contraignant à rentrer dans la vallée. Je me suis toujours dit que j’y reviendrais !",
+     "Lorsque l’équipe R&D de Pyrenex m’a proposé de tester leur nouvelle gamme de vêtements pour la montagne dans des conditions de températures basses, j’ai d’abord réfléchi à une traversée au long cours dans les Alpes. Mais l’envie de voyager dans une autre culture et au cœur de massifs dans lesquels je ne passe pas déjà la moitié de l’année m’a conduit à leur proposer la Géorgie et ses immenses montagnes de la chaîne du Caucase. Ils ont tout de suite été enchantés par le projet.",
+     "Je n’avais pas envie d’organiser une expédition classique, uniquement orientée vers l’ascension d’un seul sommet. Non, je voulais voyager dans le voyage, parcourir la montagne, la traverser en traçant une ligne itinérante. Pas seulement une ligne verticale, projetée vers un point haut."
+    ]
+   },
+   {
+    "t": "large",
+    "photo": {
+     "src": "/photos/caucase-2019/caucase-2019-bashiltau-et-totakhvimi-depuis-le-mestiatau-g.webp",
+     "petit": {
+      "src": "/photos/caucase-2019/caucase-2019-bashiltau-et-totakhvimi-depuis-le-mestiatau-p.webp",
+      "width": 800
+     },
+     "w": 1920,
+     "h": 1192,
+     "alt": "Alpiniste encordée en rouge sur l’arête du Mestiatau, le Bashiltau et les glaciers du Caucase derrière elle",
+     "legende": "Dernier sommet de notre itinérance, le Mestiatau (4036 m). Au fond, le Bashiltau (4148 m), et à droite le Totakhvimi."
+    }
+   },
+   {
+    "t": "titre",
+    "x": "Préludes"
+   },
+   {
+    "t": "texte",
+    "p": [
+     "L’improvisation est souvent affublée de qualificatifs peu valorisants. Elle est synonyme d’impréparation, de négligence, et elle est associée à un facteur chance sur la réussite effective de l’entreprise… Or cette définition de l’improvisation qui place l’aléa au centre cache une autre acception, empruntée à l’univers musical. Les jazzmen improvisent, et cette faculté consacre leur brio. Paradoxalement, cette improvisation se structure sur la base d’une grande expertise et d’une maîtrise parfaite des gammes. L’exercice du bœuf est en cela bien rodé, malgré les apparences. Cette capacité des musiciens à produire une harmonie sans même se connaître m’a toujours fasciné. Et dès lors, je réfléchis beaucoup à cette question : l’alpinisme ne serait-il pas également une pratique improvisée ?",
+     "L’improvisation sur le terrain commence bien en amont de l’aventure, et l’aventure commence bien avant le premier pas. Chaque étape préliminaire vise à réduire les incertitudes in situ. Depuis la France, nous avons défini les massifs, tracé plusieurs lignes possibles sur les images satellites, et préparé déjà les rations de nourriture pour les bivouacs. À Tbilissi, nous avons acheté le gaz des réchauds, trouvé les cartes de la région, et terminé les achats de nourriture. Cette préparation large et minutieuse a aussi permis notre première immersion en culture géorgienne. Car en ce 25 mai, veille de la fête nationale, Tbilissi est en pleine effervescence. Sur la place principale, des régiments répètent leurs parades et morceaux. Cette première journée nous a donné le ton : tout de suite nous nous sommes sentis bien, grâce à un accueil simple et vrai, sincère. « Bazari ar aris », cette expression est répétée à chacune de nos demandes : « il n’y a pas de problème », ici.",
+     "En Géorgie, il est possible de traverser le pays en train de nuit pour 21 laris par personne, soit 7 €. Si nous avons vécu le voyage en avion comme un « trajet-tunnel », le voyage en train, lui, fait partie intégrante du voyage. Nous partageons ce soir l’excitation de passer une mauvaise nuit dans une couchette agitée !"
+    ]
+   },
+   {
+    "t": "duo",
+    "p": [
+     "La vie dans le petit village de Tsvirmi ressemble à celle de nos aïeux dans les campagnes françaises. Mais d’étonnants contrastes nous surprennent. Dans la petite maison où nous sommes accueillis, le poêle à bois sert de cuisinière, où est préparé quotidiennement le fromage. À côté, un large écran plat anime le lieu d’un son strident. Ici vivent trois générations : la grand-mère, qui nous observe d’un air curieux et bienveillant, Bakuri et Shorena, nos hôtes, et leur fils."
+    ],
+    "photo": {
+     "src": "/photos/caucase-2019/caucase-2019-village-de-tsvirmi-svanetie-g.webp",
+     "petit": {
+      "src": "/photos/caucase-2019/caucase-2019-village-de-tsvirmi-svanetie-p.webp",
+      "width": 589
+     },
+     "w": 890,
+     "h": 1209,
+     "alt": "Maisons et tours de pierre du village de Tsvirmi, en Svanétie, au milieu des champs verts, sommets enneigés au fond",
+     "legende": "Le petit village de Tsvirmi, notre camp de base."
+    },
+    "inverse": false
+   },
+   {
+    "t": "titre",
+    "x": "Premier bœuf"
+   },
+   {
+    "t": "texte",
+    "p": [
+     "Ce matin, lourdement chargés, nous traversons le pont de la rivière Tsaneri, dernière œuvre humaine de notre parcours des six prochains jours. La forêt laisse place à de timides alpages, que nous quittons rapidement pour un univers minéral. Nous installons notre premier bivouac non loin de la langue terminale du glacier."
+    ]
+   },
+   {
+    "t": "paire",
+    "photos": [
+     {
+      "src": "/photos/caucase-2019/caucase-2019-azalees-jaunes-et-tour-svane-g.webp",
+      "petit": {
+       "src": "/photos/caucase-2019/caucase-2019-azalees-jaunes-et-tour-svane-p.webp",
+       "width": 800
+      },
+      "w": 2048,
+      "h": 1298,
+      "alt": "Azalées jaunes devant une vieille tour de pierre svane, dans la vallée de Zhabeshi",
+      "legende": "La vallée, le 27 mai."
+     },
+     {
+      "src": "/photos/caucase-2019/caucase-2019-traversee-d-un-torrent-g.webp",
+      "petit": {
+       "src": "/photos/caucase-2019/caucase-2019-traversee-d-un-torrent-p.webp",
+       "width": 800
+      },
+      "w": 2048,
+      "h": 1298,
+      "alt": "Iris Dumas traverse un torrent de fonte, gros sac bleu sur le dos",
+      "legende": "Redoubler d’ingéniosité pour traverser les torrents."
+     }
+    ]
+   },
+   {
+    "t": "texte",
+    "p": [
+     "Les distances sont trompeuses. À chaque intersection de vallée, les possibilités sont nombreuses, faisant apparaître chaque choix comme un renoncement. Je vois des lignes sur toutes les arêtes, tous les éperons et toutes les faiblesses évidentes qui serpentent dans les versants ! Nous laissons la première vallée sur la droite, empruntons la seconde, pour bifurquer presque immédiatement ensuite dans une troisième. Nous atteignons son point haut et décidons de planter notre tente au niveau d’un petit col. Il sépare deux objectifs que nous avions repérés sur les images satellites. À l’ouest, une belle arête neigeuse, cornichée et dentelée rallie un « presque 4000 ». À l’opposé, une arête rocheuse, raide et impressionnante, remonte le versant ouest du Bashiltau. Notre choix se porte sur l’arête est et neigeuse du Totakhvimi."
+    ]
+   },
+   {
+    "t": "large",
+    "photo": {
+     "src": "/photos/caucase-2019/caucase-2019-bivouac-au-col-devant-l-arete-est-du-totakhvimi-iris-dumas-g.webp",
+     "petit": {
+      "src": "/photos/caucase-2019/caucase-2019-bivouac-au-col-devant-l-arete-est-du-totakhvimi-iris-dumas-p.webp",
+      "width": 800
+     },
+     "w": 2048,
+     "h": 1298,
+     "alt": "Tente bleue montée sur la neige au col, une arête neigeuse et rocheuse au-dessus",
+     "legende": "28 mai, le camp au petit col."
+    }
+   },
+   {
+    "t": "texte",
+    "p": [
+     "L’aube nous tire de la tente. L’arête est déjà éclairée des premières lueurs. Nous sommes en retard, le décalage horaire nous a joué des tours… Sans tarder, nous rejoignons l’attaque de la voie. Un doute subsiste encore, la descente n’apparaît pas évidente. Depuis hier, j’imagine les possibilités en traçant des lignes, mais aucune option ne me satisfait. Cette arête, avec ses ressauts se déroulant face à nos yeux, est l’image d’Épinal d’une ligne parfaite. Je jubile, mais déchante aussitôt que mes pieds s’enfoncent jusqu’aux genoux, dans une neige inconsistante. Je m’étonne de sortir de ma zone de confort pour surmonter des passages de mixte difficiles et exposés."
+    ]
+   },
+   {
+    "t": "large",
+    "photo": {
+     "src": "/photos/caucase-2019/caucase-2019-arete-est-du-totakhvimi-g.webp",
+     "petit": {
+      "src": "/photos/caucase-2019/caucase-2019-arete-est-du-totakhvimi-p.webp",
+      "width": 800
+     },
+     "w": 2048,
+     "h": 1298,
+     "alt": "Alpiniste minuscule sur une arête de neige et de rocher, ciel bleu profond, Totakhvimi, Caucase",
+     "legende": "L’arête est du Totakhvimi (3954 m)."
+    }
+   },
+   {
+    "t": "texte",
+    "p": [
+     "Je porte sur mes épaules l’isolement du lieu. Il pilote le moindre de mes mouvements, orientant chaque geste, s’immisçant dans les prises de décisions jusqu’aux plus insignifiantes. Je ressens l’engagement de cette course, pourtant connu d’avance, anticipé et recherché. La question de la descente pèse davantage à mesure que nous progressons."
+    ]
+   },
+   {
+    "t": "paire",
+    "photos": [
+     {
+      "src": "/photos/caucase-2019/caucase-2019-champignon-de-neige-sur-l-arete-g.webp",
+      "petit": {
+       "src": "/photos/caucase-2019/caucase-2019-champignon-de-neige-sur-l-arete-p.webp",
+       "width": 800
+      },
+      "w": 2048,
+      "h": 1298,
+      "alt": "Alpiniste casquée de bleu sous un champignon de neige, sur l’arête est du Totakhvimi",
+      "legende": "Les champignons de neige me rappellent l’élégance des aquarelles épurées de Samivel."
+     },
+     {
+      "src": "/photos/caucase-2019/caucase-2019-sur-l-arete-de-neige-glaciers-du-caucase-g.webp",
+      "petit": {
+       "src": "/photos/caucase-2019/caucase-2019-sur-l-arete-de-neige-glaciers-du-caucase-p.webp",
+       "width": 800
+      },
+      "w": 2048,
+      "h": 1298,
+      "alt": "Alpiniste en rouge dans la neige, glaciers et sommets du Caucase derrière elle",
+      "legende": ""
+     }
+    ]
+   },
+   {
+    "t": "texte",
+    "p": [
+     "Nous sommes au sommet avec le crépuscule. Il faut fuir rapidement. Iris, qui a peu d’expérience en montagne, me suggère de passer par l’autre versant. Celui-ci est éclairé des dernières lueurs du soleil et nous est parfaitement inconnu. Je me demande d’où vient sa suggestion : pure intuition, ou attirance pour un versant ensoleillé, moins austère que celui que nous venons de quitter ? Descendre de quelques mètres me permet de voir un couloir plongeant sur quelques dizaines de mètres, puis se perdant dans l’immensité. Il m’est impossible de voir la suite. L’inconnu m’attire, et nous posons un premier rappel.",
+     "L’Escaper est un outil formidable. Il permet de descendre avec une corde en simple, tout en la récupérant. Nous faisons ainsi l’économie d’une seconde corde. Mais je ne l’ai jamais utilisé pour de longs rappels. À mesure que je descends le long de la fine corde, l’évaluation du relief me dissuade d’envisager une remontée si le système ne se débrayait pas. La tension est à son comble au moment de rappeler la corde. Il s’agit de donner une dizaine d’à-coups, pour libérer progressivement la corde d’une tresse, autobloquante lorsqu’elle est en tension. Chaque à-coup est compté, mais il ne s’est rien passé au dixième. Le doute survient, toujours dans un calme surprenant. Je semble vouloir garder une maîtrise totale quoi qu’il puisse advenir, comme si le temps n’était plus ni comptable ni compté. Lors d’un énième à-coup, la corde serpente sur elle-même, rebondit, passe à notre niveau et file jusqu’à se tendre en dessous de nos pieds. Une sensation de soulagement nous envahit. Les rappels s’enchaînent, chacun d’entre eux nous dégageant d’une tension imposée consciemment. Peut-être est-elle même recherchée ? Il est minuit passé quand nous nous effondrons dans nos duvets. Quelle journée !"
+    ]
+   },
+   {
+    "t": "titre",
+    "x": "Second bœuf"
+   },
+   {
+    "t": "texte",
+    "p": [
+     "Après cette ascension « prométhéenne » traçant une ligne verticale, nous étions davantage attirés par une ligne horizontale. Autrement dit, par quelques jours d’itinérance au cœur de ce vaste massif frontalier. Les choix étaient d’autant plus ouverts qu’existent d’innombrables cols permettant de basculer d’un versant à l’autre, d’une vallée à une autre. En examinant à nouveau les cartes et les images satellites, le tour du Bashiltau, ce sommet dont nous avions initialement projeté une ascension, nous paraît être une belle option."
+    ]
+   },
+   {
+    "t": "large",
+    "photo": {
+     "src": "/photos/caucase-2019/caucase-2019-traversee-du-plateau-glaciaire-g.webp",
+     "petit": {
+      "src": "/photos/caucase-2019/caucase-2019-traversee-du-plateau-glaciaire-p.webp",
+      "width": 800
+     },
+     "w": 2048,
+     "h": 1298,
+     "alt": "Silhouette encordée au milieu d’un immense plateau glaciaire, au pied de sommets sombres du Caucase",
+     "legende": "Le tour du Bashiltau."
+    }
+   },
+   {
+    "t": "texte",
+    "p": [
+     "Nous repartons donc en traversant un vaste plateau glaciaire. Les oiseaux continuent de chanter, si haut, pourtant le silence semble absolu ici. C’est un silence « social ». Au fait de ne plus se sentir observé ni déterminé. Jouir d’une parfaite liberté. L’indétermination de notre errance sur les hauts plateaux glaciaires caucasiens nous porte bientôt sur un petit îlot de rocs et de terre, perdu au milieu des glaciers. Nous n’avons rien fait aujourd’hui, parcouru une distance ridicule, mais qu’importe. Tout l’après-midi, nous scrutons l’immensité pour percevoir d’où vient ce chant si caractéristique. Un chant long, qui s’époumone dans les aigus. Un chant aussi puissant qu’invisible, qui accompagne le silence d’autres êtres dont on ne perçoit que les traces."
+    ]
+   },
+   {
+    "t": "large",
+    "photo": {
+     "src": "/photos/caucase-2019/caucase-2019-ilot-de-rocs-au-milieu-des-glaciers-iris-dumas-g.webp",
+     "petit": {
+      "src": "/photos/caucase-2019/caucase-2019-ilot-de-rocs-au-milieu-des-glaciers-iris-dumas-p.webp",
+      "width": 800
+     },
+     "w": 2048,
+     "h": 1298,
+     "alt": "Yann Borgnet assis dans les pierres près d’une tente bleue, les glaciers et les sommets tout autour",
+     "legende": "Un petit îlot de rocs et de terre, le 30 mai."
+    }
+   },
+   {
+    "t": "texte",
+    "p": [
+     "Les traces que nous laissons sont éphémères. Nous en croisons bien d’autres, qui nous impressionnent. Comment ces mammifères parviennent-ils à vivre ici, dans ce monde austère et minéral ? L’une d’entre elles retient particulièrement notre attention par sa taille et sa forme. Nul doute, ça ne peut qu’être un gros spécimen. L’idée traverse simultanément nos esprits : un ours.",
+     "Ce soir, nous dormons en Russie. Acte anecdotique car la ligne de frontière est à quelques encablures, mais non moins symbolique lorsqu’on connaît les relations tumultueuses entre les deux pays. Notre tente est posée sur un promontoire ouvrant sur un panorama qui laisse rêveur. Nous avons repéré une voie d’ascension inspirante pour le lendemain : la face est du Mestiatau. Elle n’était pas prévue, mais elle nous a sauté aux yeux !"
+    ]
+   },
+   {
+    "t": "paire",
+    "photos": [
+     {
+      "src": "/photos/caucase-2019/caucase-2019-lecture-de-carte-au-bivouac-iris-dumas-g.webp",
+      "petit": {
+       "src": "/photos/caucase-2019/caucase-2019-lecture-de-carte-au-bivouac-iris-dumas-p.webp",
+       "width": 800
+      },
+      "w": 2048,
+      "h": 1298,
+      "alt": "Yann Borgnet lit une carte au bivouac",
+      "legende": "31 mai."
+     },
+     {
+      "src": "/photos/caucase-2019/caucase-2019-cuisine-au-bivouac-sur-le-glacier-g.webp",
+      "petit": {
+       "src": "/photos/caucase-2019/caucase-2019-cuisine-au-bivouac-sur-le-glacier-p.webp",
+       "width": 800
+      },
+      "w": 2048,
+      "h": 1298,
+      "alt": "Iris Dumas cuisine à l’entrée d’une tente bleue, sur la neige",
+      "legende": ""
+     }
+    ]
+   },
+   {
+    "t": "texte",
+    "p": [
+     "Il s’agit d’un couloir de neige, prolongé d’une belle arête. Nous ne sommes plus là pour la difficulté de la voie, mais seulement pour l’esthétique de la ligne horizontale et la vue qui s’offrira à nous sur ce « tout juste 4000 ». Encore à l’ombre, le couloir est vite remonté. L’ascension de la petite facette qui le domine est bien plus difficile que ce que la vue d’en bas laissait présager. La neige déjà ramollie ne porte pas, la progression est rendue harassante. L’arête ouvre les perspectives. Nous nous élevons enfin sur la cime, avec l’impérieux désir que le temps puisse rester suspendu, que dure encore ce silence. Je ne sais si je redoute le retour à la civilisation, ou plutôt la longueur de la descente à faire dans la journée. Une bonne vingtaine de kilomètres avec nos lourds sacs à dos. À la plénitude du sommet se mêle déjà la nostalgie de cette parenthèse enchantée."
+    ]
+   },
+   {
+    "t": "large",
+    "photo": {
+     "src": "/photos/caucase-2019/caucase-2019-arrivee-au-sommet-du-mestiatau-g.webp",
+     "petit": {
+      "src": "/photos/caucase-2019/caucase-2019-arrivee-au-sommet-du-mestiatau-p.webp",
+      "width": 800
+     },
+     "w": 2048,
+     "h": 1298,
+     "alt": "Alpiniste encordé sur un dôme de neige, les sommets du Caucase à l’horizon",
+     "legende": "1er juin, le Mestiatau."
+    }
+   },
+   {
+    "t": "texte",
+    "p": [
+     "Nous descendons les premières centaines de mètres sur un vaste glacier. La neige est encore dure et le cheminement libre. Nul besoin de se concentrer, l’esprit peut divaguer, s’imprégnant de cette ambiance si particulière : le silence toujours, les lumières douces, ces montagnes immenses, les glaciers. Ces glaciers, gras et joufflus en haut, mourant en dessous de leur ligne d’équilibre. Nous garderons cette image finale : la langue glaciaire terminale, s’écroulant régulièrement, et laissant place à un chaos. Un chaos qu’il nous a fallu traverser."
+    ]
+   },
+   {
+    "t": "large",
+    "photo": {
+     "src": "/photos/caucase-2019/caucase-2019-seracs-de-la-langue-glaciaire-g.webp",
+     "petit": {
+      "src": "/photos/caucase-2019/caucase-2019-seracs-de-la-langue-glaciaire-p.webp",
+      "width": 800
+     },
+     "w": 2048,
+     "h": 1298,
+     "alt": "Séracs gris et bleutés d’une langue glaciaire du Caucase",
+     "legende": "La langue glaciaire, avant le chaos."
+    }
+   },
+   {
+    "t": "titre",
+    "x": "Puis le Samegrelo"
+   },
+   {
+    "t": "texte",
+    "p": [
+     "La seconde itinérance, de cinq jours, se déroule dans un massif intérieur. La météo instable nous pousse à faire ce choix plus sûr, et nous nous rendons dans la chaîne du Samegrelo. La végétation est luxuriante. L’ambiance est étrange lorsque nous partons à pied de la vallée, entre cette verdure et cette chaleur humide et étouffante, dont nous sommes peu coutumiers en haute montagne. Là-haut, été et hiver se confrontent. Nous devons nous résoudre à bivouaquer dans la neige, mais le rocher est déjà à température idéale pour grimper, et suivre des lignes que personne auparavant n’avait empruntées. Le retour en vallée est interminable, mais ponctué de rencontres fortuites !"
+    ]
+   }
+  ],
+  "galerie": [
+   {
+    "src": "/photos/caucase-2019/caucase-2019-lever-de-soleil-sur-la-crete-g.webp",
+    "petit": {
+     "src": "/photos/caucase-2019/caucase-2019-lever-de-soleil-sur-la-crete-p.webp",
+     "width": 800
+    },
+    "w": 2048,
+    "h": 1298,
+    "alt": "Rayons du soleil levant au-dessus d’une crête rocheuse, une silhouette sur la neige",
+    "legende": ""
+   },
+   {
+    "src": "/photos/caucase-2019/caucase-2019-corniche-de-l-arete-est-g.webp",
+    "petit": {
+     "src": "/photos/caucase-2019/caucase-2019-corniche-de-l-arete-est-p.webp",
+     "width": 562
+    },
+    "w": 1438,
+    "h": 2048,
+    "alt": "Alpiniste sur une arête de neige, énorme corniche au-dessus",
+    "legende": ""
+   },
+   {
+    "src": "/photos/caucase-2019/caucase-2019-corde-lovee-devant-les-sommets-g.webp",
+    "petit": {
+     "src": "/photos/caucase-2019/caucase-2019-corde-lovee-devant-les-sommets-p.webp",
+     "width": 800
+    },
+    "w": 2048,
+    "h": 1298,
+    "alt": "Alpiniste encordé devant une ligne de sommets enneigés",
+    "legende": ""
+   },
+   {
+    "src": "/photos/caucase-2019/caucase-2019-sentier-et-azalees-jaunes-g.webp",
+    "petit": {
+     "src": "/photos/caucase-2019/caucase-2019-sentier-et-azalees-jaunes-p.webp",
+     "width": 800
+    },
+    "w": 2048,
+    "h": 1298,
+    "alt": "Marcheuse au sac bleu sur un sentier bordé d’azalées jaunes",
+    "legende": ""
+   },
+   {
+    "src": "/photos/caucase-2019/caucase-2019-grange-de-bois-au-fond-de-la-vallee-g.webp",
+    "petit": {
+     "src": "/photos/caucase-2019/caucase-2019-grange-de-bois-au-fond-de-la-vallee-p.webp",
+     "width": 800
+    },
+    "w": 2048,
+    "h": 1298,
+    "alt": "Marcheuse près d’une vieille grange en bois, montagnes au fond de la vallée",
+    "legende": ""
+   },
+   {
+    "src": "/photos/caucase-2019/caucase-2019-depart-a-l-arriere-du-pick-up-g.webp",
+    "petit": {
+     "src": "/photos/caucase-2019/caucase-2019-depart-a-l-arriere-du-pick-up-p.webp",
+     "width": 562
+    },
+    "w": 1438,
+    "h": 2048,
+    "alt": "Iris Dumas et les sacs bleus à l’arrière d’un pick-up",
+    "legende": ""
+   },
+   {
+    "src": "/photos/caucase-2019/caucase-2019-maisons-abandonnees-g.webp",
+    "petit": {
+     "src": "/photos/caucase-2019/caucase-2019-maisons-abandonnees-p.webp",
+     "width": 800
+    },
+    "w": 2048,
+    "h": 1298,
+    "alt": "Marcheuse le long de bâtisses abandonnées, un reste de neige au sol",
+    "legende": ""
+   },
+   {
+    "src": "/photos/caucase-2019/caucase-2019-gue-dans-le-torrent-g.webp",
+    "petit": {
+     "src": "/photos/caucase-2019/caucase-2019-gue-dans-le-torrent-p.webp",
+     "width": 800
+    },
+    "w": 2048,
+    "h": 1298,
+    "alt": "Marcheuse au milieu d’un torrent bouillonnant",
+    "legende": ""
+   },
+   {
+    "src": "/photos/caucase-2019/caucase-2019-premier-bivouac-tente-bleue-g.webp",
+    "petit": {
+     "src": "/photos/caucase-2019/caucase-2019-premier-bivouac-tente-bleue-p.webp",
+     "width": 800
+    },
+    "w": 2048,
+    "h": 1298,
+    "alt": "Montage de la tente bleue au premier bivouac",
+    "legende": ""
+   },
+   {
+    "src": "/photos/caucase-2019/caucase-2019-soupe-du-soir-g.webp",
+    "petit": {
+     "src": "/photos/caucase-2019/caucase-2019-soupe-du-soir-p.webp",
+     "width": 800
+    },
+    "w": 2048,
+    "h": 1298,
+    "alt": "Alpiniste au bonnet jaune, une tasse à la main, dans la tente",
+    "legende": ""
+   },
+   {
+    "src": "/photos/caucase-2019/caucase-2019-clairiere-au-pied-du-glacier-iris-dumas-g.webp",
+    "petit": {
+     "src": "/photos/caucase-2019/caucase-2019-clairiere-au-pied-du-glacier-iris-dumas-p.webp",
+     "width": 800
+    },
+    "w": 2048,
+    "h": 1298,
+    "alt": "Yann Borgnet dans une clairière, le glacier et les sommets au fond",
+    "legende": ""
+   },
+   {
+    "src": "/photos/caucase-2019/caucase-2019-moraine-du-glacier-g.webp",
+    "petit": {
+     "src": "/photos/caucase-2019/caucase-2019-moraine-du-glacier-p.webp",
+     "width": 800
+    },
+    "w": 2048,
+    "h": 1298,
+    "alt": "Marcheuse sur la moraine, sous le glacier",
+    "legende": ""
+   },
+   {
+    "src": "/photos/caucase-2019/caucase-2019-montage-de-la-tente-au-col-iris-dumas-g.webp",
+    "petit": {
+     "src": "/photos/caucase-2019/caucase-2019-montage-de-la-tente-au-col-iris-dumas-p.webp",
+     "width": 800
+    },
+    "w": 1944,
+    "h": 1232,
+    "alt": "Yann Borgnet monte la tente au col, dans la neige",
+    "legende": ""
+   },
+   {
+    "src": "/photos/caucase-2019/caucase-2019-repas-au-col-iris-dumas-g.webp",
+    "petit": {
+     "src": "/photos/caucase-2019/caucase-2019-repas-au-col-iris-dumas-p.webp",
+     "width": 800
+    },
+    "w": 2048,
+    "h": 1298,
+    "alt": "Yann Borgnet prépare le repas au col, une paroi enneigée derrière lui",
+    "legende": ""
+   },
+   {
+    "src": "/photos/caucase-2019/caucase-2019-the-au-soleil-g.webp",
+    "petit": {
+     "src": "/photos/caucase-2019/caucase-2019-the-au-soleil-p.webp",
+     "width": 800
+    },
+    "w": 2048,
+    "h": 1298,
+    "alt": "Alpiniste en doudoune, un bol à la main, contre un rocher",
+    "legende": ""
+   },
+   {
+    "src": "/photos/caucase-2019/caucase-2019-cordee-a-l-aube-g.webp",
+    "petit": {
+     "src": "/photos/caucase-2019/caucase-2019-cordee-a-l-aube-p.webp",
+     "width": 800
+    },
+    "w": 2048,
+    "h": 1298,
+    "alt": "Yann Borgnet et Iris Dumas encordés dans la neige, à l’aube",
+    "legende": ""
+   },
+   {
+    "src": "/photos/caucase-2019/caucase-2019-vagues-de-neige-g.webp",
+    "petit": {
+     "src": "/photos/caucase-2019/caucase-2019-vagues-de-neige-p.webp",
+     "width": 800
+    },
+    "w": 2048,
+    "h": 1298,
+    "alt": "Silhouette encordée au milieu de vagues de neige",
+    "legende": ""
+   },
+   {
+    "src": "/photos/caucase-2019/caucase-2019-silhouette-sur-la-creme-de-neige-g.webp",
+    "petit": {
+     "src": "/photos/caucase-2019/caucase-2019-silhouette-sur-la-creme-de-neige-p.webp",
+     "width": 800
+    },
+    "w": 2048,
+    "h": 1298,
+    "alt": "Silhouette sur une crête de neige, paroi rocheuse derrière",
+    "legende": ""
+   },
+   {
+    "src": "/photos/caucase-2019/caucase-2019-sortie-entre-les-corniches-g.webp",
+    "petit": {
+     "src": "/photos/caucase-2019/caucase-2019-sortie-entre-les-corniches-p.webp",
+     "width": 800
+    },
+    "w": 2048,
+    "h": 1298,
+    "alt": "Alpiniste au casque bleu entre deux corniches",
+    "legende": ""
+   },
+   {
+    "src": "/photos/caucase-2019/caucase-2019-vue-plongeante-sur-l-arete-g.webp",
+    "petit": {
+     "src": "/photos/caucase-2019/caucase-2019-vue-plongeante-sur-l-arete-p.webp",
+     "width": 562
+    },
+    "w": 1438,
+    "h": 2048,
+    "alt": "L’arête de neige vue d’en haut",
+    "legende": ""
+   },
+   {
+    "src": "/photos/caucase-2019/caucase-2019-passage-rocheux-g.webp",
+    "petit": {
+     "src": "/photos/caucase-2019/caucase-2019-passage-rocheux-p.webp",
+     "width": 800
+    },
+    "w": 2048,
+    "h": 1298,
+    "alt": "Alpiniste au gros sac bleu dans un passage rocheux, crampons aux pieds",
+    "legende": ""
+   },
+   {
+    "src": "/photos/caucase-2019/caucase-2019-sommet-du-totakhvimi-g.webp",
+    "petit": {
+     "src": "/photos/caucase-2019/caucase-2019-sommet-du-totakhvimi-p.webp",
+     "width": 800
+    },
+    "w": 2048,
+    "h": 1298,
+    "alt": "L’arête et le sommet enneigé du Totakhvimi sous un ciel bleu profond",
+    "legende": ""
+   },
+   {
+    "src": "/photos/caucase-2019/caucase-2019-chaine-du-caucase-g.webp",
+    "petit": {
+     "src": "/photos/caucase-2019/caucase-2019-chaine-du-caucase-p.webp",
+     "width": 800
+    },
+    "w": 2048,
+    "h": 1298,
+    "alt": "Silhouette sur un éperon, toute la chaîne du Caucase derrière",
+    "legende": ""
+   },
+   {
+    "src": "/photos/caucase-2019/caucase-2019-neige-et-rocher-sur-l-arete-g.webp",
+    "petit": {
+     "src": "/photos/caucase-2019/caucase-2019-neige-et-rocher-sur-l-arete-p.webp",
+     "width": 800
+    },
+    "w": 2048,
+    "h": 1298,
+    "alt": "Alpiniste minuscule entre les flûtes de neige et le rocher",
+    "legende": ""
+   },
+   {
+    "src": "/photos/caucase-2019/caucase-2019-corniche-suspendue-g.webp",
+    "petit": {
+     "src": "/photos/caucase-2019/caucase-2019-corniche-suspendue-p.webp",
+     "width": 800
+    },
+    "w": 2048,
+    "h": 1298,
+    "alt": "Grande corniche suspendue au bord de l’arête",
+    "legende": ""
+   },
+   {
+    "src": "/photos/caucase-2019/caucase-2019-seule-sur-le-plateau-glaciaire-g.webp",
+    "petit": {
+     "src": "/photos/caucase-2019/caucase-2019-seule-sur-le-plateau-glaciaire-p.webp",
+     "width": 800
+    },
+    "w": 2048,
+    "h": 1298,
+    "alt": "Une silhouette seule sur un plateau glaciaire",
+    "legende": ""
+   },
+   {
+    "src": "/photos/caucase-2019/caucase-2019-montee-au-col-g.webp",
+    "petit": {
+     "src": "/photos/caucase-2019/caucase-2019-montee-au-col-p.webp",
+     "width": 800
+    },
+    "w": 2048,
+    "h": 1298,
+    "alt": "Alpiniste chargée dans une pente de neige, piolet et bâtons",
+    "legende": ""
+   },
+   {
+    "src": "/photos/caucase-2019/caucase-2019-pause-dans-les-pierres-iris-dumas-g.webp",
+    "petit": {
+     "src": "/photos/caucase-2019/caucase-2019-pause-dans-les-pierres-iris-dumas-p.webp",
+     "width": 800
+    },
+    "w": 2048,
+    "h": 1298,
+    "alt": "Yann Borgnet assis dans les pierres, au bivouac",
+    "legende": ""
+   },
+   {
+    "src": "/photos/caucase-2019/caucase-2019-ilot-de-pierres-iris-dumas-g.webp",
+    "petit": {
+     "src": "/photos/caucase-2019/caucase-2019-ilot-de-pierres-iris-dumas-p.webp",
+     "width": 800
+    },
+    "w": 2048,
+    "h": 1298,
+    "alt": "Yann Borgnet sur un îlot de pierres rousses, au milieu de la neige",
+    "legende": ""
+   },
+   {
+    "src": "/photos/caucase-2019/caucase-2019-aube-sur-le-glacier-g.webp",
+    "petit": {
+     "src": "/photos/caucase-2019/caucase-2019-aube-sur-le-glacier-p.webp",
+     "width": 800
+    },
+    "w": 2048,
+    "h": 1298,
+    "alt": "Alpiniste sur la neige à l’aube, premiers rayons sur une pente",
+    "legende": ""
+   },
+   {
+    "src": "/photos/caucase-2019/caucase-2019-descente-du-col-a-contre-jour-g.webp",
+    "petit": {
+     "src": "/photos/caucase-2019/caucase-2019-descente-du-col-a-contre-jour-p.webp",
+     "width": 800
+    },
+    "w": 2048,
+    "h": 1298,
+    "alt": "Alpiniste en veste blanche dans une pente raide, à contre-jour",
+    "legende": ""
+   },
+   {
+    "src": "/photos/caucase-2019/caucase-2019-pente-de-neige-sac-bleu-g.webp",
+    "petit": {
+     "src": "/photos/caucase-2019/caucase-2019-pente-de-neige-sac-bleu-p.webp",
+     "width": 800
+    },
+    "w": 2048,
+    "h": 1298,
+    "alt": "Alpiniste au sac bleu dans une pente de neige ridée",
+    "legende": ""
+   },
+   {
+    "src": "/photos/caucase-2019/caucase-2019-crete-de-terre-et-de-neige-g.webp",
+    "petit": {
+     "src": "/photos/caucase-2019/caucase-2019-crete-de-terre-et-de-neige-p.webp",
+     "width": 800
+    },
+    "w": 2048,
+    "h": 1298,
+    "alt": "Alpiniste sur une crête entre terre noire et neige",
+    "legende": ""
+   },
+   {
+    "src": "/photos/caucase-2019/caucase-2019-traversee-de-glacier-g.webp",
+    "petit": {
+     "src": "/photos/caucase-2019/caucase-2019-traversee-de-glacier-p.webp",
+     "width": 800
+    },
+    "w": 2048,
+    "h": 1298,
+    "alt": "Silhouette au milieu d’un glacier, sommets en enfilade",
+    "legende": ""
+   },
+   {
+    "src": "/photos/caucase-2019/caucase-2019-carnet-de-voyage-iris-dumas-g.webp",
+    "petit": {
+     "src": "/photos/caucase-2019/caucase-2019-carnet-de-voyage-iris-dumas-p.webp",
+     "width": 800
+    },
+    "w": 2048,
+    "h": 1298,
+    "alt": "Yann Borgnet écrit dans son carnet, face au glacier",
+    "legende": ""
+   },
+   {
+    "src": "/photos/caucase-2019/caucase-2019-nuages-sur-une-pyramide-du-caucase-g.webp",
+    "petit": {
+     "src": "/photos/caucase-2019/caucase-2019-nuages-sur-une-pyramide-du-caucase-p.webp",
+     "width": 800
+    },
+    "w": 2048,
+    "h": 1298,
+    "alt": "Pyramide enneigée sous un ciel de nuages, le soir",
+    "legende": ""
+   },
+   {
+    "src": "/photos/caucase-2019/caucase-2019-face-du-bashiltau-g.webp",
+    "petit": {
+     "src": "/photos/caucase-2019/caucase-2019-face-du-bashiltau-p.webp",
+     "width": 800
+    },
+    "w": 2048,
+    "h": 1298,
+    "alt": "Grande face mixte au crépuscule, Caucase",
+    "legende": ""
+   },
+   {
+    "src": "/photos/caucase-2019/caucase-2019-arete-du-mestiatau-g.webp",
+    "petit": {
+     "src": "/photos/caucase-2019/caucase-2019-arete-du-mestiatau-p.webp",
+     "width": 800
+    },
+    "w": 2048,
+    "h": 1298,
+    "alt": "Alpiniste en rouge sur une arête de neige, aiguilles rocheuses en contrebas",
+    "legende": ""
+   },
+   {
+    "src": "/photos/caucase-2019/caucase-2019-grand-glacier-et-face-nord-g.webp",
+    "petit": {
+     "src": "/photos/caucase-2019/caucase-2019-grand-glacier-et-face-nord-p.webp",
+     "width": 800
+    },
+    "w": 2048,
+    "h": 1298,
+    "alt": "Silhouette sur un vaste glacier, face à une paroi de neige et de rocher",
+    "legende": ""
+   },
+   {
+    "src": "/photos/caucase-2019/caucase-2019-pyramide-au-dessus-du-glacier-g.webp",
+    "petit": {
+     "src": "/photos/caucase-2019/caucase-2019-pyramide-au-dessus-du-glacier-p.webp",
+     "width": 800
+    },
+    "w": 2048,
+    "h": 1298,
+    "alt": "Sommet pyramidal au-dessus d’un glacier ridé",
+    "legende": ""
+   },
+   {
+    "src": "/photos/caucase-2019/caucase-2019-crevasses-g.webp",
+    "petit": {
+     "src": "/photos/caucase-2019/caucase-2019-crevasses-p.webp",
+     "width": 800
+    },
+    "w": 2048,
+    "h": 1298,
+    "alt": "Crevasses ouvertes dans la neige grise",
+    "legende": ""
+   }
+  ],
+  "credit": "Texte de Yann Borgnet, dont une version est parue dans Montagnes du Monde en 2020. Photos de Yann Borgnet et Iris Dumas. Voyage réalisé pour Pyrenex, du 25 mai au 10 juin 2019, pour tester une nouvelle gamme de vêtements de montagne.",
+  "citation": "Je voulais voyager dans le voyage.",
+  "suite": {
+   "href": "voies-ouvertes/chili-2019-ouvertures-marmolejo/",
+   "nom": "Marmolejo",
+   "sous": "Deux mois plus tard, le Chili, encore pour Pyrenex"
   }
  }
 }

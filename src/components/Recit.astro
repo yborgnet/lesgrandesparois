@@ -14,7 +14,7 @@ import traversees from '../data/traversees.json';
 
 type F = { src: string; petit: { src: string; width: number }; w: number; h: number; alt: string; legende: string };
 type Bloc = { t: string; p?: string[]; x?: string; photo?: F; photos?: F[]; inverse?: boolean };
-interface R { traversee: string | null; sur: string; nom: string; sous: string; cles: string; titre: string; description: string; hero: F | null; ogimage?: string; parois?: string[][]; blocs: Bloc[]; galerie: F[]; credit: string; lien_film?: string; texte_film?: string; rubrique?: 'voyages' | 'voies'; citation?: string; suite?: { href: string; nom: string; sous: string } }
+interface R { traversee: string | null; sur: string; nom: string; sous: string; cles: string; titre: string; description: string; hero: F | null; ogimage?: string; parois?: string[][]; blocs: Bloc[]; galerie: F[]; credit: string; lien_film?: string; texte_film?: string; rubrique?: 'voyages' | 'voies' | 'traversees'; citation?: string; suite?: { href: string; nom: string; sous: string } }
 interface Props { slug: string }
 const r = (recits as unknown as Record<string, R>)[Astro.props.slug];
 const t = (x: string) => x.replace(/"([^"]+)"/g, '« $1 »').replace(/^- /, '– ').replace(/ ([;:?!»%])/g, '\u00a0$1').replace(/« /g, '«\u00a0').replace(/(\d) (m|h|km)\b/g, '$1\u00a0$2');

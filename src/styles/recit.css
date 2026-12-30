@@ -75,3 +75,4 @@
 
 /* Auteur de la photo, sous l'image */
 .xs figcaption .auteur{white-space:nowrap}
+@media (min-width:900px){.xr-caucase-georgie-2019 .hero-texte{left:auto;right:0;margin-left:46%;max-width:54%}.xr-caucase-georgie-2019 .xs-cles{white-space:normal;max-width:560px}}
