@@ -3,48 +3,74 @@
  *  Au-delà de quelques rangées, la suite s'affiche avec un bouton. */
 import Photo from './Photo.astro';
 type F = { src: string; petit?: { src: string; width: number }; w: number; h: number; alt: string };
-interface Props { photos: F[]; note?: string }
-const { photos, note } = Astro.props;
+interface Jour { date: string; titre: string; photos: F[] }
+interface Partie { titre: string; dates: string; jours: Jour[] }
+/** photos : une seule galerie. parties : un voyage raconté en chapitres, puis jour par jour. */
+interface Props { photos?: F[]; note?: string; parties?: Partie[] }
+const { photos = [], note, parties } = Astro.props;
 const rap = (f: F) => f.w / f.h;
+const total = parties ? parties.reduce((s, p) => s + p.jours.reduce((x, j) => x + j.photos.length, 0), 0) : photos.length;
 // Rangées ordinateur : on alterne grandes et petites, en cherchant le découpage le plus régulier (dernière rangée comprise).
 const cible = (n: number) => (n % 2 ? 4.3 : 3);
-const memo = new Map<string, { cout: number; fins: number[] }>();
-const coupe = (i: number, pair: number): { cout: number; fins: number[] } => {
-  if (i === photos.length) return { cout: 0, fins: [] };
-  const cle = `${i}-${pair}`;
-  if (memo.has(cle)) return memo.get(cle)!;
-  let mieux = { cout: Infinity, fins: [] as number[] };
-  for (let j = i + 1, s = 0; j <= Math.min(photos.length, i + 6); j++) {
-    s += rap(photos[j - 1]);
-    const suite = coupe(j, 1 - pair);
-    const cout = (s / cible(pair) - 1) ** 2 + suite.cout;
-    if (cout < mieux.cout) mieux = { cout, fins: [j, ...suite.fins] };
-  }
-  memo.set(cle, mieux);
-  return mieux;
+const enRangees = (photos: F[]) => {
+  const memo = new Map<string, { cout: number; fins: number[] }>();
+  const coupe = (i: number, pair: number): { cout: number; fins: number[] } => {
+    if (i === photos.length) return { cout: 0, fins: [] };
+    const cle = `${i}-${pair}`;
+    if (memo.has(cle)) return memo.get(cle)!;
+    let mieux = { cout: Infinity, fins: [] as number[] };
+    for (let j = i + 1, s = 0; j <= Math.min(photos.length, i + 6); j++) {
+      s += rap(photos[j - 1]);
+      const suite = coupe(j, 1 - pair);
+      const cout = (s / cible(pair) - 1) ** 2 + suite.cout;
+      if (cout < mieux.cout) mieux = { cout, fins: [j, ...suite.fins] };
+    }
+    memo.set(cle, mieux);
+    return mieux;
+  };
+  const { fins } = coupe(0, 0);
+  return fins.map((f, n) => photos.slice(n ? fins[n - 1] : 0, f));
 };
-const { fins } = coupe(0, 0);
-const rangees = fins.map((f, n) => photos.slice(n ? fins[n - 1] : 0, f));
-const visibles = rangees.length > 6 ? 4 : rangees.length;
+const compte = (p: Partie) => p.jours.reduce((x, j) => x + j.photos.length, 0);
+// Chaque chapitre ouvre sur ses premières journées (4 rangées environ), le reste s'affiche avec son bouton.
+const lots = parties
+  ? parties.map((p) => {
+      let vues = 0;
+      const jours = p.jours.map((j) => { const rangees = enRangees(j.photos); const reste = Math.max(0, 4 - vues); vues += rangees.length; return { ...j, rangees, visibles: reste }; });
+      return { ...p, jours, cache: vues > 4 };
+    })
+  : (() => { const rangees = enRangees(photos); const visibles = rangees.length > 6 ? 4 : rangees.length;
+      return [{ titre: '', dates: '', jours: [{ date: '', titre: '', photos, rangees, visibles }], cache: visibles < rangees.length }]; })();
+const somme = (r: F[]) => r.reduce((s, x) => s + rap(x), 0);
 ---
-{photos.length > 0 && (
+{total > 0 && (
   <section class="portfolio nuit" id="portfolio" aria-label="Portfolio">
     <div class="portfolio-corps">
-      <header><h2>Portfolio</h2><p>{note && <>{note}, </>}{photos.length} photos</p></header>
-      <div class="portfolio-rangees">
-        {rangees.map((r, n) => (
-          <div class="portfolio-rangee" hidden={n >= visibles}>
-            {r.map((f) => <div style={`--r:${rap(f)}`}><Photo {...f} sizes={`(min-width:900px) ${Math.round((rap(f) / r.reduce((s, x) => s + rap(x), 0)) * 100)}vw, 50vw`} /></div>)}
-          </div>
-        ))}
-      </div>
-      {visibles < rangees.length && <button type="button" class="bouton portfolio-suite">Voir tout le portfolio</button>}
+      <header><h2>Portfolio</h2><p>{note && <>{note}, </>}{total} photos</p></header>
+      {lots.map((p) => (
+        <div class="portfolio-lot">
+          {p.titre && <div class="portfolio-partie"><h3>{p.titre}</h3><p>{p.dates}</p></div>}
+          {p.jours.map((j) => (
+            <div class="portfolio-jour" hidden={j.visibles === 0}>
+              {j.date && <h4><span>{j.date}</span> {j.titre}</h4>}
+              <div class="portfolio-rangees">
+                {j.rangees.map((r, n) => (
+                  <div class="portfolio-rangee" hidden={n >= j.visibles} style={somme(r) < 1.95 ? `--l:${(somme(r) / 1.95) * 100}%` : undefined}>
+                    {r.map((f) => <div class:list={{ pano: rap(f) > 2 }} style={`--r:${rap(f)}`}><Photo {...f} sizes={`(min-width:900px) ${Math.round((rap(f) / Math.max(1.95, somme(r))) * 100)}vw, ${rap(f) > 2 ? 100 : 50}vw`} /></div>)}
+                  </div>
+                ))}
+              </div>
+            </div>
+          ))}
+          {p.cache && <button type="button" class="bouton portfolio-suite">{p.titre ? `Voir les ${compte(p as unknown as Partie)} photos` : 'Voir tout le portfolio'}{p.titre && <span class="lecteur"> : {p.titre}</span>}</button>}
+        </div>
+      ))}
     </div>
   </section>
 )}
 <script>
   document.querySelectorAll<HTMLButtonElement>('.portfolio-suite').forEach((b) => b.addEventListener('click', () => {
-    const suite = b.parentElement!.querySelectorAll<HTMLElement>('.portfolio-rangee[hidden]');
+    const suite = b.parentElement!.querySelectorAll<HTMLElement>('.portfolio-rangee[hidden], .portfolio-jour[hidden]');
     suite.forEach((r) => (r.hidden = false));
     b.remove();
     suite[0]?.querySelector('button')?.focus({ preventScroll: true });
@@ -55,10 +81,21 @@ const visibles = rangees.length > 6 ? 4 : rangees.length;
   .portfolio-corps{max-width:1560px;margin:0 auto;display:grid;gap:32px}
   header{display:grid;gap:10px}
   header p{font-family:Newsreader,serif;font-style:italic;font-size:19px;line-height:1.35;color:var(--discret)}
+  .portfolio-lot{display:grid;gap:32px}
+  .portfolio-lot+.portfolio-lot{margin-top:56px}
+  .portfolio-partie{display:grid;gap:6px;padding-top:28px;border-top:1px solid rgba(255,255,255,.18)}
+  .portfolio-partie h3{font-size:34px;line-height:1.08}
+  .portfolio-partie p{color:var(--accent);font-size:16px}
+  .portfolio-jour{display:grid;gap:14px}
+  .portfolio-jour[hidden]{display:none}
+  h4{margin:0;font-family:Newsreader,serif;font-weight:400;font-style:italic;font-size:20px;line-height:1.3}
+  h4 span{display:block;font-family:Manrope,sans-serif;font-style:normal;font-size:14px;color:var(--discret)}
+  .lecteur{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
   .portfolio-rangees{columns:2;column-gap:8px}
   .portfolio-rangee{display:contents}
   .portfolio-rangee[hidden]{display:none}
   .portfolio-rangee>div{break-inside:avoid;margin-bottom:8px}
+  .portfolio-rangee>.pano{column-span:all}
   .portfolio :global(.photo){display:block;width:100%;aspect-ratio:var(--r);padding:0;border:0;overflow:hidden;background:#0b0b0a;cursor:zoom-in}
   .portfolio :global(.photo img){display:block;width:100%;height:100%;object-fit:cover;transition:opacity .25s}
   .portfolio :global(.photo:hover img){opacity:.82}
@@ -70,8 +107,16 @@ const visibles = rangees.length > 6 ? 4 : rangees.length;
     header{grid-template-columns:1fr auto;align-items:end}
     header h2{font-size:72px}
     header p{font-size:22px;padding-bottom:6px}
+    .portfolio-lot{gap:52px}
+    .portfolio-lot+.portfolio-lot{margin-top:72px}
+    .portfolio-partie{grid-template-columns:1fr auto;align-items:end;padding-top:40px}
+    .portfolio-partie h3{font-size:52px}
+    .portfolio-partie p{font-size:18px;padding-bottom:6px}
+    .portfolio-jour{gap:20px}
+    h4{font-size:26px}
+    h4 span{display:inline;font-size:16px;margin-right:14px}
     .portfolio-rangees{columns:auto;display:grid;gap:14px}
-    .portfolio-rangee{display:flex;gap:14px}
+    .portfolio-rangee{display:flex;gap:14px;max-width:var(--l,none)}
     .portfolio-rangee>div{flex:var(--r) 1 0;min-width:0;margin:0}
   }
   @media (prefers-reduced-motion:reduce){.portfolio :global(.photo img){transition:none}}

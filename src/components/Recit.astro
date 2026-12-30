@@ -14,7 +14,7 @@ import traversees from '../data/traversees.json';
 
 type F = { src: string; petit: { src: string; width: number }; w: number; h: number; alt: string; legende: string };
 type Bloc = { t: string; p?: string[]; x?: string; photo?: F; photos?: F[]; inverse?: boolean };
-interface R { traversee: string | null; sur: string; nom: string; sous: string; cles: string; titre: string; description: string; hero: F | null; ogimage?: string; parois?: string[][]; blocs: Bloc[]; galerie: F[]; credit: string; lien_film?: string; texte_film?: string; rubrique?: 'voyages' | 'voies' | 'traversees'; citation?: string; suite?: { href: string; nom: string; sous: string } }
+interface R { traversee: string | null; sur: string; nom: string; sous: string; cles: string; titre: string; description: string; hero: F | null; ogimage?: string; parois?: string[][]; blocs: Bloc[]; galerie: F[]; parties?: { titre: string; dates: string; jours: { date: string; titre: string; photos: F[] }[] }[]; credit: string; lien_film?: string; texte_film?: string; rubrique?: 'voyages' | 'voies' | 'traversees'; citation?: string; suite?: { href: string; nom: string; sous: string } }
 interface Props { slug: string }
 const r = (recits as unknown as Record<string, R>)[Astro.props.slug];
 const t = (x: string) => x.replace(/"([^"]+)"/g, '« $1 »').replace(/^- /, '– ').replace(/ ([;:?!»%])/g, '\u00a0$1').replace(/« /g, '«\u00a0').replace(/(\d) (m|h|km)\b/g, '$1\u00a0$2');
@@ -51,7 +51,7 @@ const large = '(min-width:1300px) 1200px, 100vw', demi = '(min-width:900px) 55vw
     ))}
     <p class="note xs-credit">{t(r.credit)}{r.lien_film && <> <a href={r.lien_film}>{r.texte_film}</a></>}</p>
   </main>
-  {r.galerie.length > 0 && <Portfolio photos={r.galerie} note={r.sur.split(', ')[1].toLowerCase().replace(/^./, (c) => c.toUpperCase())} />}
+  {(r.galerie.length > 0 || r.parties) && <Portfolio photos={r.galerie} parties={r.parties} note={r.sur.split(', ')[1].toLowerCase().replace(/^./, (c) => c.toUpperCase())} />}
   <footer class="trav-fin nuit">
     <div><p class="citation">{r.citation ?? fiche?.citation ?? 'Relier des parois, à pied ou à vélo.'}</p></div>
     <nav aria-label="Autres récits">{r.suite && <a class="suivante" href={lien(r.suite.href)}>{r.suite.nom} <i>→</i><span>{r.suite.sous}</span></a>}{fiche && <a class="suivante" href={lien(`traversees/${fiche.slug}/`)}>{fiche.nom} <i>→</i><span>La traversée en dessins</span></a>}{r.rubrique === 'voyages' ? <a href={lien('#voyages')}>Tous les voyages</a> : r.rubrique === 'voies' ? <a href={lien('#voies-ouvertes')}>Toutes les ouvertures</a> : <a href={lien('traversees/')}>Toutes les traversées</a>}<a href={lien('#contact')}>Me contacter</a></nav>

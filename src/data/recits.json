@@ -3433,14 +3433,14 @@
   "titre": "Tchad 2017, escalade dans le désert de l’Ennedi | Yann Borgnet",
   "description": "Récit d’un voyage d’escalade au Tchad en 2017 : les dômes de granit de Béréthé, la Guelta d’Archeï et les tours des Quarante Portes, dans le désert de l’Ennedi.",
   "hero": {
-   "src": "/photos/tchad-2017/tchad-2017-grimpeur-face-a-l-ennedi-g.webp",
+   "src": "/photos/tchad-ennedi-2017/tchad-2017-sommet-au-dessus-du-canyon-d-archei-g.webp",
    "petit": {
-    "src": "/photos/tchad-2017/tchad-2017-grimpeur-face-a-l-ennedi-p.webp",
+    "src": "/photos/tchad-ennedi-2017/tchad-2017-sommet-au-dessus-du-canyon-d-archei-p.webp",
     "width": 800
    },
    "w": 2048,
-   "h": 1108,
-   "alt": "Grimpeur au sommet d’une tour de grès, face aux parois de l’Ennedi",
+   "h": 1365,
+   "alt": "Grimpeur au sommet, face au canyon de la Guelta d’Archeï, Ennedi, Tchad",
    "legende": ""
   },
   "blocs": [
@@ -3454,14 +3454,14 @@
    {
     "t": "large",
     "photo": {
-     "src": "/photos/tchad-2017/tchad-2017-guelta-d-archei-vue-d-en-haut-g.webp",
+     "src": "/photos/tchad-ennedi-2017/tchad-2017-guelta-d-archei-dromadaires-et-anes-ennedi-g.webp",
      "petit": {
-      "src": "/photos/tchad-2017/tchad-2017-guelta-d-archei-vue-d-en-haut-p.webp",
+      "src": "/photos/tchad-ennedi-2017/tchad-2017-guelta-d-archei-dromadaires-et-anes-ennedi-p.webp",
       "width": 800
      },
-     "w": 1075,
-     "h": 675,
-     "alt": "Le fond de la Guelta d’Archeï vu d’en haut, des troupeaux près de l’eau",
+     "w": 2048,
+     "h": 1365,
+     "alt": "Dromadaires et ânes au bord de l’eau, Guelta d’Archeï, Ennedi, Tchad",
      "legende": "La Guelta d’Archeï."
     }
    },
@@ -3475,6 +3475,33 @@
      "L’atterrissage sur le macadam de N’Djamena ne se déroule donc pas sans une certaine excitation pour les membres de l’équipe. Nous quittons le triste hiver parisien pour l’air troublé par la chaleur et la poussière de la capitale tchadienne. Le Tchad a beau avoir été une colonie française, le genre de vie (pour reprendre l’expression du géographe Vidal de La Blache) n’a rien à voir avec le nôtre. Cette première journée de planification du voyage avec nos amis tchadiens prendra l’allure d’une merveilleuse « organisation désorganisée ». Certains membres de l’équipe (française) ont un certain tropisme pour ce mode, auquel ils se conforment donc sans effort : tout le monde part de son côté réaliser une tâche collective dont personne n’est vraiment informé.",
      "Mais l’individualisme me rattrape, car il devient urgent de me décharger de ma parure hivernale. Je me fais donc conduire chez un coiffeur. J’affectionne particulièrement visiter à l’étranger ces endroits que je fuis en France. Chance ! J’ai l’honneur de me faire couper la tignasse à côté d’un éminent membre de la famille présidentielle, à l’appartenance de laquelle s’associe une grande prospérité dans ce pays. Intrigué par la blancheur de ma peau, il s’enquit des raisons de ma présence ici. Je lui expliquai donc l’objet de notre voyage : « nous sommes invités par l’OTT (Office du Tourisme Tchadien) pour développer l’activité touristique autour de l’escalade. Nous partons à la découverte des falaises du Sahel, autour d’Abtouyour, puis dans le désert de l’Ennedi, non loin de Fada ». L’éminent personnage ne se montra pas si intéressé. N’ayant pas d’intérêt propre dans cette affaire, il s’en alla comme il était arrivé, avec prestance.",
      "Je n’avais pas fait avancer l’œuvre collective, mais au moins ne l’avais-je pas ralentie."
+    ]
+   },
+   {
+    "t": "paire",
+    "photos": [
+     {
+      "src": "/photos/tchad-ennedi-2017/tchad-2017-coiffeur-n-djamena-g.webp",
+      "petit": {
+       "src": "/photos/tchad-ennedi-2017/tchad-2017-coiffeur-n-djamena-p.webp",
+       "width": 800
+      },
+      "w": 2048,
+      "h": 1365,
+      "alt": "Chez le coiffeur, le premier jour à N’Djamena, Tchad",
+      "legende": ""
+     },
+     {
+      "src": "/photos/tchad-ennedi-2017/tchad-2017-marche-n-djamena-g.webp",
+      "petit": {
+       "src": "/photos/tchad-ennedi-2017/tchad-2017-marche-n-djamena-p.webp",
+       "width": 800
+      },
+      "w": 2048,
+      "h": 1365,
+      "alt": "Marché sous les parasols à N’Djamena, Tchad",
+      "legende": ""
+     }
     ]
    },
    {
@@ -3494,14 +3521,14 @@
      "Tous les Français habitués à vilipender la SNCF (à peu près l’ensemble des usagers du train) devraient suivre le rite initiatique d’un trajet tchadien. Car cette expérience permettrait sûrement d’apaiser douleurs et sentiments. L’heure approximative de départ est déjà impossible à prévoir, il apparaît rapidement illusoire de vouloir programmer quoi que ce soit. Étonnamment, nous accueillons avec sérénité les heures de retard sur un planning occidental bien trop millimétré. Il s’agit de toute évidence d’une bonne cure de désintoxication de nos temps trop réglés et trop remplis."
     ],
     "photo": {
-     "src": "/photos/tchad-2017/tchad-2017-acacia-dans-la-plaine-g.webp",
+     "src": "/photos/tchad-ennedi-2017/tchad-2017-pick-up-charge-montagnes-du-guera-g.webp",
      "petit": {
-      "src": "/photos/tchad-2017/tchad-2017-acacia-dans-la-plaine-p.webp",
-      "width": 707
+      "src": "/photos/tchad-ennedi-2017/tchad-2017-pick-up-charge-montagnes-du-guera-p.webp",
+      "width": 800
      },
-     "w": 707,
-     "h": 451,
-     "alt": "Acacia penché dans une plaine d’herbes jaunes",
+     "w": 2048,
+     "h": 1365,
+     "alt": "Pick-up chargé de passagers devant les montagnes du Guéra, Tchad",
      "legende": ""
     },
     "inverse": false
@@ -3514,6 +3541,33 @@
     ]
    },
    {
+    "t": "paire",
+    "photos": [
+     {
+      "src": "/photos/tchad-ennedi-2017/tchad-2017-crevaison-sur-la-route-du-guera-g.webp",
+      "petit": {
+       "src": "/photos/tchad-ennedi-2017/tchad-2017-crevaison-sur-la-route-du-guera-p.webp",
+       "width": 800
+      },
+      "w": 2048,
+      "h": 1365,
+      "alt": "Changement de roue sur la route du Guéra, Tchad",
+      "legende": ""
+     },
+     {
+      "src": "/photos/tchad-ennedi-2017/tchad-2017-anes-au-bord-de-la-route-guera-g.webp",
+      "petit": {
+       "src": "/photos/tchad-ennedi-2017/tchad-2017-anes-au-bord-de-la-route-guera-p.webp",
+       "width": 800
+      },
+      "w": 2048,
+      "h": 1365,
+      "alt": "Voyageurs à dos d’âne au bord de la route, dans le Guéra, Tchad",
+      "legende": ""
+     }
+    ]
+   },
+   {
     "t": "titre",
     "x": "Le droit de grimper"
    },
@@ -3523,6 +3577,20 @@
      "Abtouyour, paysage de savane. La route jusqu’à ce petit village de l’est du Tchad est encore en bitume. Déconnectés de nos us et habitudes, nous nous sentons de plus en plus tchadiens. Le temps se ralentit encore, en perdre ou en faire perdre n’a plus d’importance. Ici l’escalade, comme toute autre forme de loisirs, reste une activité inconnue, et même inimaginable. Nous ne voulons pas arriver en terrain conquis, comme ces Italiens venus grimper il y a deux ans, en laissant une piètre impression. Sans considération pour les populations locales, ils ont escaladé les montagnes environnantes et sont repartis presque en tapinois.",
      "Notre approche veut être différente : nous rencontrons les personnes responsables de ces territoires, nous leur expliquons les motifs de notre venue et proposons de leur régler des « droits de grimper ». C’est une manière pour nous de soutenir leur communauté, que nous voyons vivre dans un certain dénuement. Nous multiplions les échanges avec les chefs traditionnels (chefs de province, chefs de village et chefs des terres), comme avec les représentants de l’État (préfets et gouverneurs). Ces échanges prennent du temps, mais ils donnent l’assise morale à ce voyage : informer de notre dessein, mais aussi et surtout comprendre la relation que les habitants entretiennent avec leur milieu. Nous apprenons ainsi qu’alors que nous associons les rochers à une pratique, ces grands dômes de rocs arrondis sont, pour les habitants de ces lieux, des objets sacrés et protecteurs de leurs terres."
     ]
+   },
+   {
+    "t": "large",
+    "photo": {
+     "src": "/photos/tchad-ennedi-2017/tchad-2017-discussion-au-village-de-berethe-g.webp",
+     "petit": {
+      "src": "/photos/tchad-ennedi-2017/tchad-2017-discussion-au-village-de-berethe-p.webp",
+      "width": 800
+     },
+     "w": 2048,
+     "h": 1365,
+     "alt": "Longue discussion avec les hommes du village, Béréthé, Tchad",
+     "legende": ""
+    }
    },
    {
     "t": "texte",
@@ -3538,14 +3606,14 @@
    {
     "t": "large",
     "photo": {
-     "src": "/photos/tchad-2017/tchad-2017-domes-de-granit-de-berethe-g.webp",
+     "src": "/photos/tchad-ennedi-2017/tchad-2017-deux-domes-de-granit-berethe-g.webp",
      "petit": {
-      "src": "/photos/tchad-2017/tchad-2017-domes-de-granit-de-berethe-p.webp",
+      "src": "/photos/tchad-ennedi-2017/tchad-2017-deux-domes-de-granit-berethe-p.webp",
       "width": 800
      },
      "w": 2048,
-     "h": 1368,
-     "alt": "Deux dômes de granit au-dessus de la savane, dans le Guéra",
+     "h": 1365,
+     "alt": "Deux dômes de granit fissurés au-dessus de Béréthé, Tchad",
      "legende": ""
     }
    },
@@ -3561,17 +3629,31 @@
      "Le lendemain, nous partons pour un objectif plus ambitieux : une grande fissure rectiligne, large et déversante, qui raye les trois cents mètres de paroi. Avec les chauves-souris, tous nos sens sont en éveil : elles piaillent vigoureusement, leur odeur pénètre nos narines, et leurs fientes rendent la surface de la roche glissante. Mais nous nous souviendrons surtout du goût de l’eau de nos gourdes. Cet élixir de vie nous a fait vivre un véritable calvaire. Stocké dans d’anciens bidons de gasoil, il a maltraité nos estomacs, assurant des lendemains difficiles. Nous baptiserons ainsi cette voie « Ascendant gasoil ». Et c’est encore l’aventure au sommet. Les singes nous y accueillent, apeurés. Ils ont pourtant bien tenté de nous dissuader d’accéder à leur fief. Mais la déferlante de cailloux était trop peu précise pour nous atteindre. Nous avons peut-être eu de la chance cette fois-ci…"
     ],
     "photo": {
-     "src": "/photos/tchad-2017/tchad-2017-grande-fissure-de-granit-g.webp",
+     "src": "/photos/tchad-ennedi-2017/tchad-2017-fissure-large-de-granit-berethe-g.webp",
      "petit": {
-      "src": "/photos/tchad-2017/tchad-2017-grande-fissure-de-granit-p.webp",
-      "width": 800
+      "src": "/photos/tchad-ennedi-2017/tchad-2017-fissure-large-de-granit-berethe-p.webp",
+      "width": 533
      },
-     "w": 2048,
-     "h": 1368,
-     "alt": "Grimpeur casqué d’orange, mains gantées dans une large fissure de granit",
+     "w": 1365,
+     "h": 2048,
+     "alt": "Grimpeur en orange dans une fissure large, vu du relais, Béréthé, Tchad",
      "legende": ""
     },
     "inverse": false
+   },
+   {
+    "t": "large",
+    "photo": {
+     "src": "/photos/tchad-ennedi-2017/tchad-2017-dome-de-granit-et-savane-du-guera-au-couchant-g.webp",
+     "petit": {
+      "src": "/photos/tchad-ennedi-2017/tchad-2017-dome-de-granit-et-savane-du-guera-au-couchant-p.webp",
+      "width": 800
+     },
+     "w": 2048,
+     "h": 970,
+     "alt": "Grand dôme de granit au-dessus de la savane, au coucher du soleil, Guéra, Tchad",
+     "legende": ""
+    }
    },
    {
     "t": "titre",
@@ -3586,14 +3668,14 @@
    {
     "t": "large",
     "photo": {
-     "src": "/photos/tchad-2017/tchad-2017-plaine-et-acacias-de-l-ennedi-g.webp",
+     "src": "/photos/tchad-ennedi-2017/tchad-2017-dune-ridee-et-plaine-d-acacias-ennedi-g.webp",
      "petit": {
-      "src": "/photos/tchad-2017/tchad-2017-plaine-et-acacias-de-l-ennedi-p.webp",
+      "src": "/photos/tchad-ennedi-2017/tchad-2017-dune-ridee-et-plaine-d-acacias-ennedi-p.webp",
       "width": 800
      },
      "w": 2048,
      "h": 1152,
-     "alt": "Dune ridée au premier plan, plaine d’acacias et falaises de l’Ennedi à l’horizon",
+     "alt": "Dune ridée au premier plan, plaine d’acacias et falaises de l’Ennedi à l’horizon, Tchad",
      "legende": ""
     }
    },
@@ -3602,6 +3684,20 @@
     "p": [
      "Au réveil, les premiers dômes de grès orangé surgissent du sable chaud, suscitant notre enthousiasme. Mais il faut d’abord effectuer les démarches administratives habituelles. Nous rencontrons la plupart du temps des hommes politiques incompétents car très souvent installés là par favoritisme. Mais le gouverneur de l’Ennedi tient au contraire un discours réfléchi sur l’avenir de sa région. Il en a compris le potentiel touristique, mais assiste désemparé aux premières manifestations du changement climatique : la région de la Guelta d’Archeï s’assèche, et les arbres dépérissent à vue d’œil, en raison de la raréfaction de l’eau. Ce qui remet en question tout l’art de vie local qui lui est étroitement relié."
     ]
+   },
+   {
+    "t": "large",
+    "photo": {
+     "src": "/photos/tchad-ennedi-2017/tchad-2017-arrivee-a-la-guelta-d-archei-ennedi-g.webp",
+     "petit": {
+      "src": "/photos/tchad-ennedi-2017/tchad-2017-arrivee-a-la-guelta-d-archei-ennedi-p.webp",
+      "width": 800
+     },
+     "w": 2048,
+     "h": 1365,
+     "alt": "La grande paroi de la Guelta d’Archeï, à l’arrivée, Ennedi, Tchad",
+     "legende": ""
+    }
    },
    {
     "t": "titre",
@@ -3615,20 +3711,34 @@
     ]
    },
    {
+    "t": "large",
+    "photo": {
+     "src": "/photos/tchad-ennedi-2017/tchad-2017-sortie-du-troupeau-au-lever-du-soleil-g.webp",
+     "petit": {
+      "src": "/photos/tchad-ennedi-2017/tchad-2017-sortie-du-troupeau-au-lever-du-soleil-p.webp",
+      "width": 800
+     },
+     "w": 2048,
+     "h": 1365,
+     "alt": "La sortie du troupeau entre les acacias, au lever du soleil, Ennedi, Tchad",
+     "legende": ""
+    }
+   },
+   {
     "t": "duo",
     "p": [
      "Prendre pied au milieu des murailles de la Guelta ne nous laisse pas indifférents. Les parois verticales, le grès ocre et les très nombreuses fissures nous ébahissent. Nous ne savons plus où fixer le regard tant sont innombrables les possibilités qui s’offrent à nous. Ces rochers n’ont connu que très peu de grimpeurs. Quelques Français, dont Alain Bruzy, avaient exploré la région au début des années 1990, laissant derrière eux quelques nouvelles voies. En 2011, une expédition sponsorisée par une grande marque de l’outdoor s’est rendue dans divers endroits de l’Ennedi, avant tout pour produire de l’image.",
      "Enfin, une partie de l’équipe présente lors de ce voyage était venue en 2013 avec le même objectif portant sur l’escalade, déjà en partenariat avec l’OTT, et accompagnée d’une équipe de chercheurs, géographes et ethnologues. Ils exploreront les deux régions du Borkou et de l’Ennedi, et identifieront deux massifs prometteurs : la Guelta d’Archeï et les Quarante Portes."
     ],
     "photo": {
-     "src": "/photos/tchad-2017/tchad-2017-fissure-dans-le-gres-g.webp",
+     "src": "/photos/tchad-ennedi-2017/tchad-2017-chaos-de-gres-guelta-d-archei-g.webp",
      "petit": {
-      "src": "/photos/tchad-2017/tchad-2017-fissure-dans-le-gres-p.webp",
-      "width": 607
+      "src": "/photos/tchad-ennedi-2017/tchad-2017-chaos-de-gres-guelta-d-archei-p.webp",
+      "width": 533
      },
-     "w": 1242,
-     "h": 1638,
-     "alt": "Grimpeur dans une grande fissure de grès orange",
+     "w": 1365,
+     "h": 2048,
+     "alt": "Grimpeur dans un chaos de grès, Guelta d’Archeï, Ennedi, Tchad",
      "legende": ""
     },
     "inverse": false
@@ -3643,25 +3753,25 @@
     "t": "paire",
     "photos": [
      {
-      "src": "/photos/tchad-2017/tchad-2017-grimpeur-dans-un-mur-au-dessus-des-acacias-g.webp",
+      "src": "/photos/tchad-ennedi-2017/tchad-2017-grand-mur-de-gres-au-dessus-des-acacias-ennedi-g.webp",
       "petit": {
-       "src": "/photos/tchad-2017/tchad-2017-grimpeur-dans-un-mur-au-dessus-des-acacias-p.webp",
+       "src": "/photos/tchad-ennedi-2017/tchad-2017-grand-mur-de-gres-au-dessus-des-acacias-ennedi-p.webp",
        "width": 800
       },
       "w": 2048,
-      "h": 1368,
-      "alt": "Grimpeur dans un grand mur de grès, les acacias et les falaises de l’Ennedi derrière",
+      "h": 1365,
+      "alt": "Grimpeur dans un grand mur de grès, les acacias et les falaises de l’Ennedi derrière, Tchad",
       "legende": ""
      },
      {
-      "src": "/photos/tchad-2017/tchad-2017-grimpeur-vu-d-en-haut-g.webp",
+      "src": "/photos/tchad-ennedi-2017/tchad-2017-fissure-de-gres-vue-d-en-haut-archei-g.webp",
       "petit": {
-       "src": "/photos/tchad-2017/tchad-2017-grimpeur-vu-d-en-haut-p.webp",
-       "width": 534
+       "src": "/photos/tchad-ennedi-2017/tchad-2017-fissure-de-gres-vue-d-en-haut-archei-p.webp",
+       "width": 533
       },
-      "w": 1368,
+      "w": 1365,
       "h": 2048,
-      "alt": "Grimpeur vu d’en haut dans une fissure de grès, le sable en dessous",
+      "alt": "Grimpeur vu d’en haut dans une fissure de grès, le sable en dessous, Archeï, Tchad",
       "legende": ""
      }
     ]
@@ -3669,14 +3779,14 @@
    {
     "t": "large",
     "photo": {
-     "src": "/photos/tchad-2017/tchad-2017-ouverture-dans-un-grand-mur-ocre-g.webp",
+     "src": "/photos/tchad-ennedi-2017/tchad-2017-ouverture-fissure-grand-mur-ocre-ennedi-g.webp",
      "petit": {
-      "src": "/photos/tchad-2017/tchad-2017-ouverture-dans-un-grand-mur-ocre-p.webp",
+      "src": "/photos/tchad-ennedi-2017/tchad-2017-ouverture-fissure-grand-mur-ocre-ennedi-p.webp",
       "width": 800
      },
-     "w": 1075,
-     "h": 670,
-     "alt": "Un grimpeur dans une fissure verticale, au milieu d’un grand mur ocre",
+     "w": 2048,
+     "h": 1365,
+     "alt": "Un grimpeur dans une fissure verticale, au milieu d’un grand mur ocre, Ennedi, Tchad",
      "legende": ""
     }
    },
@@ -3688,20 +3798,47 @@
     ]
    },
    {
+    "t": "paire",
+    "photos": [
+     {
+      "src": "/photos/tchad-ennedi-2017/tchad-2017-caravane-de-dromadaires-sous-la-paroi-archei-g.webp",
+      "petit": {
+       "src": "/photos/tchad-ennedi-2017/tchad-2017-caravane-de-dromadaires-sous-la-paroi-archei-p.webp",
+       "width": 800
+      },
+      "w": 2048,
+      "h": 1365,
+      "alt": "Dromadaires alignés sous la grande paroi de la Guelta d’Archeï, Tchad",
+      "legende": ""
+     },
+     {
+      "src": "/photos/tchad-ennedi-2017/tchad-2017-grimpeur-au-dessus-du-sable-et-du-4x4-archei-g.webp",
+      "petit": {
+       "src": "/photos/tchad-ennedi-2017/tchad-2017-grimpeur-au-dessus-du-sable-et-du-4x4-archei-p.webp",
+       "width": 800
+      },
+      "w": 2048,
+      "h": 1365,
+      "alt": "Grimpeur au-dessus du sable, un 4x4 tout en bas, Guelta d’Archeï, Tchad",
+      "legende": ""
+     }
+    ]
+   },
+   {
     "t": "titre",
     "x": "Tours sculptées et retour mouvementé"
    },
    {
     "t": "large",
     "photo": {
-     "src": "/photos/tchad-2017/tchad-2017-tours-des-quarante-portes-g.webp",
+     "src": "/photos/tchad-ennedi-2017/tchad-2017-tours-des-quarante-portes-ennedi-g.webp",
      "petit": {
-      "src": "/photos/tchad-2017/tchad-2017-tours-des-quarante-portes-p.webp",
+      "src": "/photos/tchad-ennedi-2017/tchad-2017-tours-des-quarante-portes-ennedi-p.webp",
       "width": 800
      },
      "w": 2048,
-     "h": 1368,
-     "alt": "Tours de grès dressées au-dessus du sable, dans l’Ennedi",
+     "h": 1365,
+     "alt": "Les tours de grès des Quarante Portes sur le ciel bleu, Ennedi, Tchad",
      "legende": ""
     }
    },
@@ -3712,17 +3849,31 @@
      "Même si nous sommes déjà à ce stade très influencés et conquis par leur culture, les Tchadiens continuent de nous surprendre durant le voyage de retour, par l’inertie de leur organisation, et leur obstination impossible à vaincre lorsque nos positions différentes rivalisent."
     ],
     "photo": {
-     "src": "/photos/tchad-2017/tchad-2017-sortie-de-tour-au-dessus-du-sable-g.webp",
+     "src": "/photos/tchad-ennedi-2017/tchad-2017-ascension-d-une-tour-quarante-portes-g.webp",
      "petit": {
-      "src": "/photos/tchad-2017/tchad-2017-sortie-de-tour-au-dessus-du-sable-p.webp",
-      "width": 554
+      "src": "/photos/tchad-ennedi-2017/tchad-2017-ascension-d-une-tour-quarante-portes-p.webp",
+      "width": 535
      },
-     "w": 694,
-     "h": 1003,
-     "alt": "Grimpeur à la sortie d’une tour, un 4x4 et des dromadaires sur le sable en dessous",
+     "w": 1369,
+     "h": 2048,
+     "alt": "Ascension d’une tour sculptée, grimpeur au casque vert, Quarante Portes, Ennedi, Tchad",
      "legende": ""
     },
     "inverse": true
+   },
+   {
+    "t": "large",
+    "photo": {
+     "src": "/photos/tchad-ennedi-2017/tchad-2017-chargement-des-4x4-quarante-portes-g.webp",
+     "petit": {
+      "src": "/photos/tchad-ennedi-2017/tchad-2017-chargement-des-4x4-quarante-portes-p.webp",
+      "width": 800
+     },
+     "w": 2048,
+     "h": 1365,
+     "alt": "Un air de guitare pendant le chargement des 4x4, Quarante Portes, Ennedi, Tchad",
+     "legende": ""
+    }
    },
    {
     "t": "texte",
@@ -3732,92 +3883,2138 @@
     ]
    }
   ],
-  "galerie": [
-   {
-    "src": "/photos/tchad-2017/tchad-2017-coucher-de-soleil-entre-les-tours-g.webp",
-    "petit": {
-     "src": "/photos/tchad-2017/tchad-2017-coucher-de-soleil-entre-les-tours-p.webp",
-     "width": 800
-    },
-    "w": 2048,
-    "h": 1152,
-    "alt": "Le soleil se couche entre deux tours de grès",
-    "legende": ""
-   },
-   {
-    "src": "/photos/tchad-2017/tchad-2017-tour-de-gres-et-chaos-de-blocs-g.webp",
-    "petit": {
-     "src": "/photos/tchad-2017/tchad-2017-tour-de-gres-et-chaos-de-blocs-p.webp",
-     "width": 800
-    },
-    "w": 2048,
-    "h": 1369,
-    "alt": "Tour de grès au-dessus d’un chaos de blocs",
-    "legende": ""
-   },
-   {
-    "src": "/photos/tchad-2017/tchad-2017-grimpeur-sous-le-ciel-g.webp",
-    "petit": {
-     "src": "/photos/tchad-2017/tchad-2017-grimpeur-sous-le-ciel-p.webp",
-     "width": 534
-    },
-    "w": 1368,
-    "h": 2048,
-    "alt": "Grimpeur vu d’en bas, dans un mur de grès sous un ciel léger",
-    "legende": ""
-   },
-   {
-    "src": "/photos/tchad-2017/tchad-2017-soleil-rasant-sur-un-canyon-g.webp",
-    "petit": {
-     "src": "/photos/tchad-2017/tchad-2017-soleil-rasant-sur-un-canyon-p.webp",
-     "width": 800
-    },
-    "w": 2048,
-    "h": 1369,
-    "alt": "Soleil rasant sur un canyon ensablé",
-    "legende": ""
-   },
-   {
-    "src": "/photos/tchad-2017/tchad-2017-grimpeur-dans-les-blocs-de-granit-g.webp",
-    "petit": {
-     "src": "/photos/tchad-2017/tchad-2017-grimpeur-dans-les-blocs-de-granit-p.webp",
-     "width": 534
-    },
-    "w": 1368,
-    "h": 2048,
-    "alt": "Grimpeur minuscule entre deux grands blocs de granit",
-    "legende": ""
-   },
-   {
-    "src": "/photos/tchad-2017/tchad-2017-feu-au-pied-de-la-paroi-g.webp",
-    "petit": {
-     "src": "/photos/tchad-2017/tchad-2017-feu-au-pied-de-la-paroi-p.webp",
-     "width": 800
-    },
-    "w": 2048,
-    "h": 1369,
-    "alt": "Feu de camp au pied de la paroi, la nuit",
-    "legende": ""
-   },
-   {
-    "src": "/photos/tchad-2017/tchad-2017-derniere-lumiere-sur-les-tours-g.webp",
-    "petit": {
-     "src": "/photos/tchad-2017/tchad-2017-derniere-lumiere-sur-les-tours-p.webp",
-     "width": 800
-    },
-    "w": 2048,
-    "h": 1152,
-    "alt": "Dernière lumière derrière les tours",
-    "legende": ""
-   }
-  ],
+  "galerie": [],
   "credit": "Texte : Yann Borgnet, écrit pour le magazine Wider, 2018. Photos : © Yann Borgnet. Étienne Mouret a tiré de ce voyage un film, « Les Voleurs d’écho ».",
   "citation": "Il n’est pas lointain, il est là.",
   "suite": {
    "href": "voyages/jordanie-wadi-rum-2016/",
    "nom": "Jordanie",
    "sous": "Le récit du Wadi Rum, 2016"
-  }
+  },
+  "parties": [
+   {
+    "titre": "N’Djamena et le Guéra",
+    "dates": "9 au 15 février",
+    "jours": [
+     {
+      "date": "9 février",
+      "titre": "N’Djamena",
+      "photos": [
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-coiffeur-n-djamena-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-coiffeur-n-djamena-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1365,
+        "alt": "Chez le coiffeur, le premier jour à N’Djamena, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-marche-n-djamena-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-marche-n-djamena-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1365,
+        "alt": "Marché sous les parasols à N’Djamena, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-office-tchadien-du-tourisme-n-djamena-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-office-tchadien-du-tourisme-n-djamena-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1365,
+        "alt": "L’entrée de l’Office tchadien du tourisme, à N’Djamena",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-motos-dans-les-rues-de-n-djamena-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-motos-dans-les-rues-de-n-djamena-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1365,
+        "alt": "Motos dans une rue de N’Djamena, au Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-vendeuse-de-bananes-plantains-n-djamena-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-vendeuse-de-bananes-plantains-n-djamena-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1365,
+        "alt": "Vendeuse de bananes plantains à N’Djamena, Tchad",
+        "legende": ""
+       }
+      ]
+     },
+     {
+      "date": "10 février",
+      "titre": "La route du Guéra",
+      "photos": [
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-depart-de-n-djamena-en-land-cruiser-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-depart-de-n-djamena-en-land-cruiser-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1365,
+        "alt": "Départ de N’Djamena, vu à travers le pare-brise du Land Cruiser",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-grillades-de-chevre-au-bord-de-la-route-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-grillades-de-chevre-au-bord-de-la-route-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1365,
+        "alt": "Viande de chèvre suspendue sous un arbre, au bord de la route, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-crevaison-sur-la-route-du-guera-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-crevaison-sur-la-route-du-guera-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1365,
+        "alt": "Changement de roue sur la route du Guéra, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-pick-up-charge-montagnes-du-guera-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-pick-up-charge-montagnes-du-guera-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1365,
+        "alt": "Pick-up chargé de passagers devant les montagnes du Guéra, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-route-vers-les-montagnes-du-guera-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-route-vers-les-montagnes-du-guera-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1365,
+        "alt": "La route bitumée file vers les montagnes de granit du Guéra, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-anes-au-bord-de-la-route-guera-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-anes-au-bord-de-la-route-guera-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1365,
+        "alt": "Voyageurs à dos d’âne au bord de la route, dans le Guéra, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-village-au-pied-des-domes-de-granit-guera-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-village-au-pied-des-domes-de-granit-guera-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1365,
+        "alt": "Maison de pierre et dôme de granit dans un village du Guéra, Tchad",
+        "legende": ""
+       }
+      ]
+     },
+     {
+      "date": "11 février",
+      "titre": "Premiers granits à Béréthé",
+      "photos": [
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-escalade-dans-un-diedre-de-granit-berethe-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-escalade-dans-un-diedre-de-granit-berethe-p.webp",
+         "width": 533
+        },
+        "w": 1365,
+        "h": 2048,
+        "alt": "Grimpeur en bleu au départ d’un dièdre de granit à Béréthé, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-longue-fissure-de-granit-berethe-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-longue-fissure-de-granit-berethe-p.webp",
+         "width": 533
+        },
+        "w": 1365,
+        "h": 2048,
+        "alt": "Grimpeur en tête dans une longue fissure de granit à Béréthé, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-cordee-dans-un-diedre-de-granit-berethe-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-cordee-dans-un-diedre-de-granit-berethe-p.webp",
+         "width": 533
+        },
+        "w": 1365,
+        "h": 2048,
+        "alt": "Une cordée vue d’en haut dans un dièdre de granit, Béréthé, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-grimpeur-casque-orange-diedre-de-granit-berethe-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-grimpeur-casque-orange-diedre-de-granit-berethe-p.webp",
+         "width": 533
+        },
+        "w": 1365,
+        "h": 2048,
+        "alt": "Grimpeur au casque orange dans un dièdre de granit, le relais en dessous, Béréthé, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-fissure-et-dalle-de-granit-berethe-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-fissure-et-dalle-de-granit-berethe-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1365,
+        "alt": "Grimpeur en jaune dans une fissure, au bord d’une grande dalle de granit, Béréthé, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-savane-et-tour-de-granit-guera-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-savane-et-tour-de-granit-guera-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1365,
+        "alt": "Une tour de granit au-dessus de la savane du Guéra, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-dome-de-granit-lumiere-du-soir-berethe-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-dome-de-granit-lumiere-du-soir-berethe-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1365,
+        "alt": "Dôme de granit dans la lumière du soir, au-dessus de Béréthé, Tchad",
+        "legende": ""
+       }
+      ]
+     },
+     {
+      "date": "12 février",
+      "titre": "La grande fissure",
+      "photos": [
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-escalade-entre-les-blocs-de-granit-berethe-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-escalade-entre-les-blocs-de-granit-berethe-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1365,
+        "alt": "Grimpeur en orange entre de grands blocs de granit, Béréthé, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-fissure-large-de-granit-berethe-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-fissure-large-de-granit-berethe-p.webp",
+         "width": 533
+        },
+        "w": 1365,
+        "h": 2048,
+        "alt": "Grimpeur en orange dans une fissure large, vu du relais, Béréthé, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-off-width-dans-le-granit-berethe-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-off-width-dans-le-granit-berethe-p.webp",
+         "width": 533
+        },
+        "w": 1365,
+        "h": 2048,
+        "alt": "Grimpeur coincé dans une fissure off-width, Béréthé, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-derniere-longueur-fissure-de-granit-berethe-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-derniere-longueur-fissure-de-granit-berethe-p.webp",
+         "width": 533
+        },
+        "w": 1365,
+        "h": 2048,
+        "alt": "Le grimpeur sort en haut de la fissure de granit, Béréthé, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-panorama-montagnes-du-guera-tchad-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-panorama-montagnes-du-guera-tchad-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 570,
+        "alt": "Panorama des montagnes du Guéra au crépuscule, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-panorama-du-sommet-berethe-guera-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-panorama-du-sommet-berethe-guera-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 468,
+        "alt": "Panorama depuis le sommet, au-dessus de Béréthé, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-dome-de-granit-et-savane-du-guera-au-couchant-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-dome-de-granit-et-savane-du-guera-au-couchant-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 970,
+        "alt": "Grand dôme de granit au-dessus de la savane, au coucher du soleil, Guéra, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-plat-partage-au-camp-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-plat-partage-au-camp-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1365,
+        "alt": "Le plat partagé du soir, au camp de Béréthé, Tchad",
+        "legende": ""
+       }
+      ]
+     },
+     {
+      "date": "13 et 14 février",
+      "titre": "Béréthé et ses montagnes",
+      "photos": [
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-deux-domes-de-granit-berethe-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-deux-domes-de-granit-berethe-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1365,
+        "alt": "Deux dômes de granit fissurés au-dessus de Béréthé, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-savane-et-tours-de-granit-berethe-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-savane-et-tours-de-granit-berethe-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1365,
+        "alt": "Arbre de savane et tours de granit près de Béréthé, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-repas-partage-berethe-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-repas-partage-berethe-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1365,
+        "alt": "Repas partagé au pied des rochers, Béréthé, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-coucher-de-soleil-savane-du-guera-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-coucher-de-soleil-savane-du-guera-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1365,
+        "alt": "Coucher de soleil voilé sur la savane du Guéra, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-discussion-au-village-de-berethe-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-discussion-au-village-de-berethe-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1365,
+        "alt": "Longue discussion avec les hommes du village, Béréthé, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-singe-sur-un-bloc-de-granit-guera-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-singe-sur-un-bloc-de-granit-guera-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1365,
+        "alt": "Un singe au sommet d’un bloc de granit, Guéra, Tchad",
+        "legende": ""
+       }
+      ]
+     },
+     {
+      "date": "15 février",
+      "titre": "Lever le camp, vers le nord-est",
+      "photos": [
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-jarres-et-cases-berethe-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-jarres-et-cases-berethe-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1365,
+        "alt": "Jarres et cases de terre dans une cour, Béréthé, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-chevre-et-grenier-berethe-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-chevre-et-grenier-berethe-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1365,
+        "alt": "Une chèvre devant une case au toit de paille, Béréthé, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-dans-le-land-cruiser-vers-l-ennedi-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-dans-le-land-cruiser-vers-l-ennedi-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1365,
+        "alt": "À l’arrière du Land Cruiser, carnet et journal en main, sur la route de l’Ennedi",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-mecanique-station-service-tchad-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-mecanique-station-service-tchad-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1365,
+        "alt": "Mécanique sous le capot, dans une station-service, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-halte-dans-une-gare-routiere-tchad-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-halte-dans-une-gare-routiere-tchad-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1365,
+        "alt": "Halte devant des boutiques, sur la route de l’Ennedi, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-epicerie-tchad-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-epicerie-tchad-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1365,
+        "alt": "Les rayons d’une épicerie, sur la route de l’Ennedi, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-menu-en-francais-et-en-arabe-tchad-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-menu-en-francais-et-en-arabe-tchad-p.webp",
+         "width": 533
+        },
+        "w": 1365,
+        "h": 2048,
+        "alt": "Le menu du soir, en français et en arabe, Tchad",
+        "legende": ""
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "titre": "La Guelta d’Archeï",
+    "dates": "17 au 22 février",
+    "jours": [
+     {
+      "date": "17 février",
+      "titre": "Fada, puis la guelta",
+      "photos": [
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-porte-du-gouverneur-fada-ennedi-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-porte-du-gouverneur-fada-ennedi-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1365,
+        "alt": "« Chers visiteurs, soyez bref s’il vous plaît » : la porte du gouverneur, à Fada, Ennedi",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-bureau-du-gouverneur-fada-ennedi-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-bureau-du-gouverneur-fada-ennedi-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1365,
+        "alt": "Dans le bureau du gouverneur, à Fada, Ennedi, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-equipe-devant-le-gouvernorat-de-fada-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-equipe-devant-le-gouvernorat-de-fada-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1365,
+        "alt": "L’équipe sur les marches du gouvernorat, à Fada, Ennedi, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-arrivee-a-la-guelta-d-archei-ennedi-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-arrivee-a-la-guelta-d-archei-ennedi-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1365,
+        "alt": "La grande paroi de la Guelta d’Archeï, à l’arrivée, Ennedi, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-cuisine-au-pied-de-la-paroi-guelta-d-archei-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-cuisine-au-pied-de-la-paroi-guelta-d-archei-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1365,
+        "alt": "La cuisine du camp au pied de la paroi, Guelta d’Archeï, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-grandes-parois-de-gres-guelta-d-archei-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-grandes-parois-de-gres-guelta-d-archei-p.webp",
+         "width": 533
+        },
+        "w": 1365,
+        "h": 2048,
+        "alt": "Un homme minuscule sous les parois de grès de la Guelta d’Archeï, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-soiree-au-camp-guelta-d-archei-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-soiree-au-camp-guelta-d-archei-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1365,
+        "alt": "Hommes en turban, le soir au camp, Guelta d’Archeï, Tchad",
+        "legende": ""
+       }
+      ]
+     },
+     {
+      "date": "18 février",
+      "titre": "Premières lignes dans le grès",
+      "photos": [
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-acacia-dans-le-canyon-d-archei-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-acacia-dans-le-canyon-d-archei-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1365,
+        "alt": "Grand acacia et chèvre dans le canyon d’Archeï, Ennedi, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-escalade-mur-de-gres-guelta-d-archei-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-escalade-mur-de-gres-guelta-d-archei-p.webp",
+         "width": 533
+        },
+        "w": 1365,
+        "h": 2048,
+        "alt": "Grimpeur en bleu au départ d’un mur de grès ocre, Guelta d’Archeï, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-ouverture-dans-un-diedre-de-gres-archei-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-ouverture-dans-un-diedre-de-gres-archei-p.webp",
+         "width": 533
+        },
+        "w": 1365,
+        "h": 2048,
+        "alt": "Grimpeur dans un dièdre de grès, Guelta d’Archeï, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-cheminee-de-gres-guelta-d-archei-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-cheminee-de-gres-guelta-d-archei-p.webp",
+         "width": 533
+        },
+        "w": 1365,
+        "h": 2048,
+        "alt": "Grimpeur dans une cheminée de grès strié, Guelta d’Archeï, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-grimpeur-au-dessus-du-canyon-d-archei-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-grimpeur-au-dessus-du-canyon-d-archei-p.webp",
+         "width": 533
+        },
+        "w": 1365,
+        "h": 2048,
+        "alt": "Grimpeur en rouge au-dessus de l’ombre du canyon, Guelta d’Archeï, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-sommet-au-dessus-du-canyon-d-archei-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-sommet-au-dessus-du-canyon-d-archei-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1365,
+        "alt": "Grimpeur au sommet, face au canyon de la Guelta d’Archeï, Ennedi, Tchad",
+        "legende": ""
+       }
+      ]
+     },
+     {
+      "date": "19 février",
+      "titre": "La foire aux ouvertures",
+      "photos": [
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-lever-du-jour-sous-les-acacias-ennedi-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-lever-du-jour-sous-les-acacias-ennedi-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1365,
+        "alt": "Lever du jour sous les acacias, Ennedi, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-arbre-et-parois-au-lever-du-soleil-archei-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-arbre-et-parois-au-lever-du-soleil-archei-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1365,
+        "alt": "Grand arbre et parois de l’Ennedi au lever du soleil, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-grimpeur-sous-le-ciel-bleu-guelta-d-archei-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-grimpeur-sous-le-ciel-bleu-guelta-d-archei-p.webp",
+         "width": 533
+        },
+        "w": 1365,
+        "h": 2048,
+        "alt": "Grimpeur sur une arête de grès, sous le ciel bleu, Guelta d’Archeï, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-ouverture-en-tete-guelta-d-archei-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-ouverture-en-tete-guelta-d-archei-p.webp",
+         "width": 533
+        },
+        "w": 1365,
+        "h": 2048,
+        "alt": "Grimpeur en tête dans une fissure de grès, Guelta d’Archeï, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-longueur-aerienne-gres-de-l-ennedi-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-longueur-aerienne-gres-de-l-ennedi-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1365,
+        "alt": "Longueur aérienne dans le grès de l’Ennedi, Guelta d’Archeï, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-grimpeur-au-dessus-du-sable-et-du-4x4-archei-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-grimpeur-au-dessus-du-sable-et-du-4x4-archei-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1365,
+        "alt": "Grimpeur au-dessus du sable, un 4x4 tout en bas, Guelta d’Archeï, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-grande-voie-au-dessus-du-sable-archei-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-grande-voie-au-dessus-du-sable-archei-p.webp",
+         "width": 533
+        },
+        "w": 1365,
+        "h": 2048,
+        "alt": "Sortie de longueur, le 4x4 et des dromadaires sur le sable en dessous, Guelta d’Archeï, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-traversee-dans-le-gres-guelta-d-archei-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-traversee-dans-le-gres-guelta-d-archei-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1365,
+        "alt": "Traversée dans un mur de grès orange, Guelta d’Archeï, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-vue-sur-l-oued-d-archei-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-vue-sur-l-oued-d-archei-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1365,
+        "alt": "L’oued et ses acacias entre les parois d’Archeï, Ennedi, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-labyrinthe-de-gres-plateau-de-l-ennedi-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-labyrinthe-de-gres-plateau-de-l-ennedi-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1365,
+        "alt": "Labyrinthe de tours de grès sur le plateau de l’Ennedi, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-fissure-verticale-gres-ocre-archei-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-fissure-verticale-gres-ocre-archei-p.webp",
+         "width": 533
+        },
+        "w": 1365,
+        "h": 2048,
+        "alt": "Grimpeur dans une fissure verticale de grès ocre, Guelta d’Archeï, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-grand-mur-de-gres-guelta-d-archei-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-grand-mur-de-gres-guelta-d-archei-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1365,
+        "alt": "Grimpeur dans un grand mur de grès, Guelta d’Archeï, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-au-relais-guelta-d-archei-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-au-relais-guelta-d-archei-p.webp",
+         "width": 533
+        },
+        "w": 1365,
+        "h": 2048,
+        "alt": "Grimpeur suspendu au relais, coinceurs au baudrier, Guelta d’Archeï, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-diedre-de-gres-guelta-d-archei-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-diedre-de-gres-guelta-d-archei-p.webp",
+         "width": 533
+        },
+        "w": 1365,
+        "h": 2048,
+        "alt": "Grimpeur dans un dièdre de grès, au soleil, Guelta d’Archeï, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-dalles-de-gres-et-desert-de-l-ennedi-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-dalles-de-gres-et-desert-de-l-ennedi-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1365,
+        "alt": "Dalles de grès et désert de l’Ennedi à l’horizon, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-orgues-de-gres-archei-ennedi-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-orgues-de-gres-archei-ennedi-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1365,
+        "alt": "Orgues de grès au-dessus des acacias, près d’Archeï, Ennedi, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-dromadaires-guelta-d-archei-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-dromadaires-guelta-d-archei-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1365,
+        "alt": "Troupeau de dromadaires au pied de la paroi, Guelta d’Archeï, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-fissure-entre-les-piliers-de-gres-archei-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-fissure-entre-les-piliers-de-gres-archei-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1365,
+        "alt": "Grimpeur entre deux piliers de grès, Guelta d’Archeï, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-chaos-de-gres-guelta-d-archei-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-chaos-de-gres-guelta-d-archei-p.webp",
+         "width": 533
+        },
+        "w": 1365,
+        "h": 2048,
+        "alt": "Grimpeur dans un chaos de grès, Guelta d’Archeï, Ennedi, Tchad",
+        "legende": ""
+       }
+      ]
+     },
+     {
+      "date": "20 février",
+      "titre": "Du lever au coucher du soleil",
+      "photos": [
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-dromadaire-et-petit-au-lever-du-soleil-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-dromadaire-et-petit-au-lever-du-soleil-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1365,
+        "alt": "Une chamelle et son petit au lever du soleil, Ennedi, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-troupeau-au-lever-du-soleil-ennedi-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-troupeau-au-lever-du-soleil-ennedi-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1365,
+        "alt": "Troupeau dans la poussière du lever de soleil, Ennedi, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-sortie-du-troupeau-au-lever-du-soleil-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-sortie-du-troupeau-au-lever-du-soleil-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1365,
+        "alt": "La sortie du troupeau entre les acacias, au lever du soleil, Ennedi, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-camp-sous-les-acacias-ennedi-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-camp-sous-les-acacias-ennedi-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1365,
+        "alt": "Le camp sous les acacias, près d’Archeï, Ennedi, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-paroi-de-gres-archei-ennedi-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-paroi-de-gres-archei-ennedi-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1365,
+        "alt": "Grande paroi de grès rouge, près d’Archeï, Ennedi, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-escalade-dans-un-mur-rouge-archei-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-escalade-dans-un-mur-rouge-archei-p.webp",
+         "width": 533
+        },
+        "w": 1365,
+        "h": 2048,
+        "alt": "Grimpeur dans un mur de grès rouge, Archeï, Ennedi, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-ouverture-fissure-grand-mur-ocre-ennedi-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-ouverture-fissure-grand-mur-ocre-ennedi-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1365,
+        "alt": "Un grimpeur dans une fissure verticale, au milieu d’un grand mur ocre, Ennedi, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-deux-grimpeurs-dans-un-mur-de-gres-ennedi-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-deux-grimpeurs-dans-un-mur-de-gres-ennedi-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1365,
+        "alt": "Deux grimpeurs l’un au-dessus de l’autre dans un mur de grès, Ennedi, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-grimpeur-vu-du-relais-archei-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-grimpeur-vu-du-relais-archei-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1365,
+        "alt": "Grimpeur en jaune vu du relais, Archeï, Ennedi, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-grand-mur-de-gres-au-dessus-des-acacias-ennedi-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-grand-mur-de-gres-au-dessus-des-acacias-ennedi-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1365,
+        "alt": "Grimpeur dans un grand mur de grès, les acacias et les falaises de l’Ennedi derrière, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-escalade-grand-ecart-gres-ennedi-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-escalade-grand-ecart-gres-ennedi-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1365,
+        "alt": "Grimpeur en grand écart au-dessus d’une fissure de grès, Ennedi, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-sortie-en-dalle-gres-ennedi-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-sortie-en-dalle-gres-ennedi-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1365,
+        "alt": "Grimpeur en sortie de voie sur une dalle de grès, Ennedi, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-passage-sous-les-blocs-ennedi-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-passage-sous-les-blocs-ennedi-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1365,
+        "alt": "Un grimpeur se faufile entre les blocs de grès, Ennedi, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-sommet-face-a-la-plaine-de-l-ennedi-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-sommet-face-a-la-plaine-de-l-ennedi-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1365,
+        "alt": "Sourire au sommet, un obélisque de grès et la plaine de l’Ennedi derrière, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-plaine-d-acacias-de-l-ennedi-vue-du-sommet-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-plaine-d-acacias-de-l-ennedi-vue-du-sommet-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1365,
+        "alt": "La plaine d’acacias de l’Ennedi, vue du sommet, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-desert-de-l-ennedi-vu-du-sommet-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-desert-de-l-ennedi-vu-du-sommet-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1365,
+        "alt": "Le désert de l’Ennedi, vu du sommet, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-orgues-de-gres-vues-du-sommet-archei-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-orgues-de-gres-vues-du-sommet-archei-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1365,
+        "alt": "Orgues de grès au-dessus du canyon d’Archeï, Ennedi, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-pilier-de-gres-guelta-d-archei-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-pilier-de-gres-guelta-d-archei-p.webp",
+         "width": 533
+        },
+        "w": 1365,
+        "h": 2048,
+        "alt": "Grand pilier de grès, Guelta d’Archeï, Ennedi, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-arete-de-gres-guelta-d-archei-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-arete-de-gres-guelta-d-archei-p.webp",
+         "width": 533
+        },
+        "w": 1365,
+        "h": 2048,
+        "alt": "Grimpeur sur le fil d’une arête de grès, Guelta d’Archeï, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-grimpeur-au-dessus-du-sable-d-archei-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-grimpeur-au-dessus-du-sable-d-archei-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1365,
+        "alt": "Grimpeur en jaune sur le grès veiné, au-dessus du sable d’Archeï, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-fissure-de-gres-vue-du-bas-archei-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-fissure-de-gres-vue-du-bas-archei-p.webp",
+         "width": 533
+        },
+        "w": 1365,
+        "h": 2048,
+        "alt": "Grimpeur en jaune dans une cheminée de grès, Guelta d’Archeï, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-fissure-entre-deux-murs-bleutes-archei-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-fissure-entre-deux-murs-bleutes-archei-p.webp",
+         "width": 533
+        },
+        "w": 1365,
+        "h": 2048,
+        "alt": "Grimpeur au pied d’un mur de grès bleuté, Guelta d’Archeï, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-guelta-d-archei-vue-d-en-haut-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-guelta-d-archei-vue-d-en-haut-p.webp",
+         "width": 533
+        },
+        "w": 1365,
+        "h": 2048,
+        "alt": "Le filet d’eau de la Guelta d’Archeï, vu d’en haut, Ennedi, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-grimpeur-vu-d-en-haut-guelta-d-archei-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-grimpeur-vu-d-en-haut-guelta-d-archei-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1365,
+        "alt": "Grimpeur vu d’en haut, l’eau et le sable de la guelta en dessous, Archeï, Tchad",
+        "legende": ""
+       }
+      ]
+     },
+     {
+      "date": "21 février",
+      "titre": "Dromadaires, peintures et fissures",
+      "photos": [
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-rayons-du-soleil-sous-un-acacia-ennedi-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-rayons-du-soleil-sous-un-acacia-ennedi-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1365,
+        "alt": "Rayons du soleil et chèvres sous un grand acacia, Ennedi, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-peinture-rupestre-vaches-ennedi-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-peinture-rupestre-vaches-ennedi-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1365,
+        "alt": "Peinture rupestre de vaches blanches, Ennedi, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-peinture-rupestre-rouge-ennedi-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-peinture-rupestre-rouge-ennedi-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1365,
+        "alt": "Peinture rupestre rouge, des rangées d’animaux, Ennedi, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-dromadaires-dans-le-canyon-d-archei-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-dromadaires-dans-le-canyon-d-archei-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1365,
+        "alt": "Dromadaires serrés dans le canyon, Guelta d’Archeï, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-caravane-de-dromadaires-sous-la-paroi-archei-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-caravane-de-dromadaires-sous-la-paroi-archei-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1365,
+        "alt": "Dromadaires alignés sous la grande paroi de la Guelta d’Archeï, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-reflets-dans-la-guelta-d-archei-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-reflets-dans-la-guelta-d-archei-p.webp",
+         "width": 533
+        },
+        "w": 1365,
+        "h": 2048,
+        "alt": "Les parois se reflètent dans l’eau de la Guelta d’Archeï, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-cirque-de-la-guelta-d-archei-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-cirque-de-la-guelta-d-archei-p.webp",
+         "width": 533
+        },
+        "w": 1365,
+        "h": 2048,
+        "alt": "Le cirque de grès et l’eau de la Guelta d’Archeï, Ennedi, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-guelta-d-archei-dromadaires-et-anes-ennedi-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-guelta-d-archei-dromadaires-et-anes-ennedi-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1365,
+        "alt": "Dromadaires et ânes au bord de l’eau, Guelta d’Archeï, Ennedi, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-escalade-dans-le-gres-ocre-guelta-d-archei-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-escalade-dans-le-gres-ocre-guelta-d-archei-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1365,
+        "alt": "Grimpeur dans un mur de grès ocre, Guelta d’Archeï, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-grimpeur-en-rouge-pilier-de-gres-archei-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-grimpeur-en-rouge-pilier-de-gres-archei-p.webp",
+         "width": 533
+        },
+        "w": 1365,
+        "h": 2048,
+        "alt": "Grimpeur en rouge sur un pilier de grès, Guelta d’Archeï, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-longueur-au-dessus-du-sable-archei-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-longueur-au-dessus-du-sable-archei-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1365,
+        "alt": "Grimpeur au loin dans un mur de grès, le sable d’Archeï en dessous, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-fissure-de-gres-vue-d-en-haut-archei-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-fissure-de-gres-vue-d-en-haut-archei-p.webp",
+         "width": 533
+        },
+        "w": 1365,
+        "h": 2048,
+        "alt": "Grimpeur vu d’en haut dans une fissure de grès, le sable en dessous, Archeï, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-sortie-de-voie-gres-rouge-archei-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-sortie-de-voie-gres-rouge-archei-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1365,
+        "alt": "Grimpeur à la sortie d’une voie de grès rouge, Archeï, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-fissure-a-coincements-guelta-d-archei-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-fissure-a-coincements-guelta-d-archei-p.webp",
+         "width": 533
+        },
+        "w": 1365,
+        "h": 2048,
+        "alt": "Grimpeur en rouge dans une fissure à coincements, Guelta d’Archeï, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-initiation-escalade-guelta-d-archei-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-initiation-escalade-guelta-d-archei-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1365,
+        "alt": "Un Tchadien casqué, avant de grimper, Guelta d’Archeï",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-premieres-longueurs-guelta-d-archei-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-premieres-longueurs-guelta-d-archei-p.webp",
+         "width": 533
+        },
+        "w": 1365,
+        "h": 2048,
+        "alt": "Premiers essais dans une fissure, Guelta d’Archeï, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-premiere-escalade-guelta-d-archei-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-premiere-escalade-guelta-d-archei-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1365,
+        "alt": "Un membre tchadien de l’équipe grimpe à son tour, encordé, Guelta d’Archeï",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-escalade-au-dessus-du-lit-de-la-guelta-d-archei-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-escalade-au-dessus-du-lit-de-la-guelta-d-archei-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1365,
+        "alt": "Grimpeur tchadien au-dessus du lit de sable de la Guelta d’Archeï",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-tour-de-gres-et-acacias-au-couchant-archei-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-tour-de-gres-et-acacias-au-couchant-archei-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1365,
+        "alt": "Tour de grès et acacias au coucher du soleil, Archeï, Ennedi, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-derniere-lumiere-sur-les-parois-d-archei-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-derniere-lumiere-sur-les-parois-d-archei-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1365,
+        "alt": "Dernière lumière sur les parois d’Archeï, Ennedi, Tchad",
+        "legende": ""
+       }
+      ]
+     },
+     {
+      "date": "22 février",
+      "titre": "De la guelta aux Quarante Portes",
+      "photos": [
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-piste-dans-le-desert-de-l-ennedi-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-piste-dans-le-desert-de-l-ennedi-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1365,
+        "alt": "Traces de piste dans le désert de l’Ennedi, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-acacia-dans-le-sable-de-l-ennedi-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-acacia-dans-le-sable-de-l-ennedi-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1365,
+        "alt": "Acacias dans le sable clair de l’Ennedi, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-point-d-eau-entre-les-parois-ennedi-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-point-d-eau-entre-les-parois-ennedi-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1365,
+        "alt": "Point d’eau encaissé entre des parois de grès, Ennedi, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-homme-au-bord-d-un-point-d-eau-ennedi-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-homme-au-bord-d-un-point-d-eau-ennedi-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1365,
+        "alt": "Un homme accroupi au bord de l’eau, Ennedi, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-gravures-rupestres-ennedi-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-gravures-rupestres-ennedi-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1365,
+        "alt": "Gravures rupestres dans le grès de l’Ennedi, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-gravure-rupestre-animal-ennedi-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-gravure-rupestre-animal-ennedi-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1365,
+        "alt": "Gravure rupestre d’un animal, Ennedi, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-marche-au-crepuscule-ennedi-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-marche-au-crepuscule-ennedi-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1365,
+        "alt": "Marche entre les tours au crépuscule, Ennedi, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-fleur-bleue-dans-le-sable-ennedi-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-fleur-bleue-dans-le-sable-ennedi-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1365,
+        "alt": "Une petite plante à fleurs bleues dans le sable, Ennedi, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-serpent-love-sur-un-bloc-ennedi-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-serpent-love-sur-un-bloc-ennedi-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1365,
+        "alt": "Serpent lové sur un bloc de grès, Ennedi, Tchad",
+        "legende": ""
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "titre": "Les Quarante Portes",
+    "dates": "23 au 27 février",
+    "jours": [
+     {
+      "date": "23 février",
+      "titre": "Le camp sous l’abri",
+      "photos": [
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-cuisine-du-camp-quarante-portes-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-cuisine-du-camp-quarante-portes-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1365,
+        "alt": "Café à la cuisine du camp, sous un abri de grès, Quarante Portes, Ennedi",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-ombres-du-soir-quarante-portes-ennedi-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-ombres-du-soir-quarante-portes-ennedi-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1365,
+        "alt": "L’ombre des tours s’allonge sur le sable, Quarante Portes, Ennedi, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-arche-de-gres-quarante-portes-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-arche-de-gres-quarante-portes-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1365,
+        "alt": "Arche de grès entre les parois, Quarante Portes, Ennedi, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-aiguille-de-gres-quarante-portes-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-aiguille-de-gres-quarante-portes-p.webp",
+         "width": 533
+        },
+        "w": 1365,
+        "h": 2048,
+        "alt": "Une aiguille de grès au couchant, Quarante Portes, Ennedi, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-camp-de-nuit-sous-l-abri-quarante-portes-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-camp-de-nuit-sous-l-abri-quarante-portes-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1365,
+        "alt": "Le camp de nuit sous l’abri de grès, Quarante Portes, Ennedi, Tchad",
+        "legende": ""
+       }
+      ]
+     },
+     {
+      "date": "24 février",
+      "titre": "Les tours au lever du jour",
+      "photos": [
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-tours-de-gres-au-lever-du-soleil-quarante-portes-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-tours-de-gres-au-lever-du-soleil-quarante-portes-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1365,
+        "alt": "Tours de grès au lever du soleil, Quarante Portes, Ennedi, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-colonne-de-gres-quarante-portes-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-colonne-de-gres-quarante-portes-p.webp",
+         "width": 533
+        },
+        "w": 1365,
+        "h": 2048,
+        "alt": "Colonne de grès en contre-jour, Quarante Portes, Ennedi, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-blocs-et-dunes-quarante-portes-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-blocs-et-dunes-quarante-portes-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1365,
+        "alt": "Blocs de grès et dunes, Quarante Portes, Ennedi, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-plaine-d-acacias-au-lever-du-soleil-ennedi-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-plaine-d-acacias-au-lever-du-soleil-ennedi-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1365,
+        "alt": "La plaine d’acacias au lever du soleil, Quarante Portes, Ennedi, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-tours-des-quarante-portes-ennedi-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-tours-des-quarante-portes-ennedi-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1365,
+        "alt": "Les tours de grès des Quarante Portes sur le ciel bleu, Ennedi, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-dromadaire-seul-dans-la-plaine-ennedi-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-dromadaire-seul-dans-la-plaine-ennedi-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1365,
+        "alt": "Un dromadaire seul dans la plaine de l’Ennedi, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-dune-et-tours-de-gres-quarante-portes-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-dune-et-tours-de-gres-quarante-portes-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1365,
+        "alt": "Dune au pied des tours de grès, Quarante Portes, Ennedi, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-sable-et-plaine-de-l-ennedi-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-sable-et-plaine-de-l-ennedi-p.webp",
+         "width": 533
+        },
+        "w": 1365,
+        "h": 2048,
+        "alt": "Sable ridé et plaine de l’Ennedi, Quarante Portes, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-crete-de-dune-quarante-portes-ennedi-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-crete-de-dune-quarante-portes-ennedi-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1365,
+        "alt": "Crête de dune face à la plaine, Quarante Portes, Ennedi, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-grandes-tours-sur-la-dune-quarante-portes-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-grandes-tours-sur-la-dune-quarante-portes-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1365,
+        "alt": "Grandes tours de grès posées sur la dune, Quarante Portes, Ennedi, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-soleil-au-bord-de-la-paroi-ennedi-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-soleil-au-bord-de-la-paroi-ennedi-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1365,
+        "alt": "Le soleil passe derrière une paroi de grès, Ennedi, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-escalade-torse-nu-gres-quarante-portes-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-escalade-torse-nu-gres-quarante-portes-p.webp",
+         "width": 533
+        },
+        "w": 1365,
+        "h": 2048,
+        "alt": "Grimpeur casqué dans le grès orange, Quarante Portes, Ennedi, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-fissure-de-gres-au-soleil-quarante-portes-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-fissure-de-gres-au-soleil-quarante-portes-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1365,
+        "alt": "Grimpeur en grand écart dans une fissure de grès, au soleil, Quarante Portes, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-fissure-a-mains-quarante-portes-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-fissure-a-mains-quarante-portes-p.webp",
+         "width": 533
+        },
+        "w": 1365,
+        "h": 2048,
+        "alt": "Grimpeur dans une fissure verticale de grès, Quarante Portes, Ennedi, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-assureur-et-grimpeur-quarante-portes-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-assureur-et-grimpeur-quarante-portes-p.webp",
+         "width": 533
+        },
+        "w": 1365,
+        "h": 2048,
+        "alt": "L’assureur et le grimpeur au pied d’une tour, Quarante Portes, Ennedi, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-tour-aux-quatre-piliers-quarante-portes-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-tour-aux-quatre-piliers-quarante-portes-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1365,
+        "alt": "Grande tour de grès fendue de fissures, Quarante Portes, Ennedi, Tchad",
+        "legende": ""
+       }
+      ]
+     },
+     {
+      "date": "25 février",
+      "titre": "Une journée au camp, une nuit d’étoiles",
+      "photos": [
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-aube-sur-les-quarante-portes-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-aube-sur-les-quarante-portes-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1365,
+        "alt": "L’aube derrière les Quarante Portes, Ennedi, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-petit-dejeuner-au-camp-quarante-portes-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-petit-dejeuner-au-camp-quarante-portes-p.webp",
+         "width": 533
+        },
+        "w": 1365,
+        "h": 2048,
+        "alt": "Le petit déjeuner se prépare au camp, Quarante Portes, Ennedi, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-discussion-du-matin-au-camp-ennedi-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-discussion-du-matin-au-camp-ennedi-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1365,
+        "alt": "Discussion du matin au camp, Quarante Portes, Ennedi, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-appareil-photo-au-camp-ennedi-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-appareil-photo-au-camp-ennedi-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1365,
+        "alt": "Un grimpeur penché sur son appareil, au camp, Quarante Portes, Ennedi, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-escalade-sur-une-tour-quarante-portes-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-escalade-sur-une-tour-quarante-portes-p.webp",
+         "width": 533
+        },
+        "w": 1365,
+        "h": 2048,
+        "alt": "Grimpeur sur le fil d’une tour de grès, Quarante Portes, Ennedi, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-fissure-large-au-soir-quarante-portes-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-fissure-large-au-soir-quarante-portes-p.webp",
+         "width": 533
+        },
+        "w": 1365,
+        "h": 2048,
+        "alt": "Grimpeur en grand écart dans une fissure, le soir, Quarante Portes, Ennedi, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-nuit-etoilee-tours-quarante-portes-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-nuit-etoilee-tours-quarante-portes-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1369,
+        "alt": "Ciel étoilé au-dessus des tours des Quarante Portes, Ennedi, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-voie-lactee-quarante-portes-ennedi-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-voie-lactee-quarante-portes-ennedi-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1369,
+        "alt": "La nuit étoilée sur les tours de grès de l’Ennedi, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-etoiles-au-dessus-de-la-tour-quarante-portes-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-etoiles-au-dessus-de-la-tour-quarante-portes-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1369,
+        "alt": "Étoiles au-dessus d’une grande tour, Quarante Portes, Ennedi, Tchad",
+        "legende": ""
+       }
+      ]
+     },
+     {
+      "date": "26 février",
+      "titre": "Le soleil entre les tours",
+      "photos": [
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-avant-le-lever-du-soleil-quarante-portes-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-avant-le-lever-du-soleil-quarante-portes-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1369,
+        "alt": "Les tours juste avant le lever du soleil, Quarante Portes, Ennedi, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-soleil-entre-deux-tours-quarante-portes-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-soleil-entre-deux-tours-quarante-portes-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1152,
+        "alt": "Le soleil se lève entre deux tours, Quarante Portes, Ennedi, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-lever-de-soleil-massif-quarante-portes-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-lever-de-soleil-massif-quarante-portes-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1152,
+        "alt": "Lever de soleil sur le massif des Quarante Portes, Ennedi, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-silhouettes-des-quarante-portes-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-silhouettes-des-quarante-portes-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1152,
+        "alt": "Silhouettes des Quarante Portes et soleil levant, Ennedi, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-premier-rayon-quarante-portes-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-premier-rayon-quarante-portes-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1152,
+        "alt": "Premier rayon de soleil entre les aiguilles, Quarante Portes, Ennedi, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-sable-ride-et-tours-ennedi-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-sable-ride-et-tours-ennedi-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1152,
+        "alt": "Sable ridé et barrière de tours, Quarante Portes, Ennedi, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-dune-ridee-et-plaine-d-acacias-ennedi-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-dune-ridee-et-plaine-d-acacias-ennedi-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1152,
+        "alt": "Dune ridée au premier plan, plaine d’acacias et falaises de l’Ennedi à l’horizon, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-acacia-au-pied-des-tours-quarante-portes-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-acacia-au-pied-des-tours-quarante-portes-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1152,
+        "alt": "Acacia au pied des tours, Quarante Portes, Ennedi, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-rangee-d-aiguilles-quarante-portes-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-rangee-d-aiguilles-quarante-portes-p.webp",
+         "width": 450
+        },
+        "w": 1152,
+        "h": 2048,
+        "alt": "Rangée d’aiguilles de grès, Quarante Portes, Ennedi, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-traces-sur-la-dune-ennedi-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-traces-sur-la-dune-ennedi-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1152,
+        "alt": "Traces de pas sur la dune, Ennedi, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-acacia-penche-dans-le-desert-de-l-ennedi-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-acacia-penche-dans-le-desert-de-l-ennedi-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1365,
+        "alt": "Acacia penché dans la plaine de l’Ennedi, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-tours-au-dessus-des-blocs-quarante-portes-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-tours-au-dessus-des-blocs-quarante-portes-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1369,
+        "alt": "Tours de grès au-dessus d’un chaos de blocs, Quarante Portes, Ennedi, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-fissure-rectiligne-gres-orange-ennedi-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-fissure-rectiligne-gres-orange-ennedi-p.webp",
+         "width": 535
+        },
+        "w": 1369,
+        "h": 2048,
+        "alt": "Grimpeur dans une fissure rectiligne de grès orange, Quarante Portes, Ennedi, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-sortie-de-fissure-gres-orange-ennedi-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-sortie-de-fissure-gres-orange-ennedi-p.webp",
+         "width": 535
+        },
+        "w": 1369,
+        "h": 2048,
+        "alt": "Le grimpeur sort en haut de la fissure de grès orange, Quarante Portes, Ennedi, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-ascension-d-une-tour-quarante-portes-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-ascension-d-une-tour-quarante-portes-p.webp",
+         "width": 535
+        },
+        "w": 1369,
+        "h": 2048,
+        "alt": "Ascension d’une tour sculptée, grimpeur au casque vert, Quarante Portes, Ennedi, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-au-sommet-de-la-tour-quarante-portes-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-au-sommet-de-la-tour-quarante-portes-p.webp",
+         "width": 800
+        },
+        "w": 1920,
+        "h": 1080,
+        "alt": "Pieds nus au relais, en haut d’une tour, Quarante Portes, Ennedi, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-couloir-entre-les-tours-quarante-portes-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-couloir-entre-les-tours-quarante-portes-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1369,
+        "alt": "Couloir entre les tours au soleil du soir, Quarante Portes, Ennedi, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-feu-de-camp-au-pied-de-la-paroi-ennedi-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-feu-de-camp-au-pied-de-la-paroi-ennedi-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1369,
+        "alt": "Feu de camp au pied de la paroi, Quarante Portes, Ennedi, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-braises-du-soir-quarante-portes-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-braises-du-soir-quarante-portes-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1369,
+        "alt": "Autour des braises, le dernier soir aux Quarante Portes, Ennedi, Tchad",
+        "legende": ""
+       }
+      ]
+     },
+     {
+      "date": "27 février et 1er mars",
+      "titre": "Le départ, puis N’Djamena",
+      "photos": [
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-dernier-lever-de-soleil-quarante-portes-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-dernier-lever-de-soleil-quarante-portes-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1365,
+        "alt": "Dernier lever de soleil sur les Quarante Portes, Ennedi, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-scorpion-dans-le-sable-ennedi-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-scorpion-dans-le-sable-ennedi-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1365,
+        "alt": "Un scorpion jaune dans le sable, Ennedi, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-equipe-escalade-tchad-2017-quarante-portes-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-equipe-escalade-tchad-2017-quarante-portes-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1365,
+        "alt": "Toute l’équipe avant le départ, Quarante Portes, Ennedi, Tchad, février 2017",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-chargement-des-4x4-quarante-portes-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-chargement-des-4x4-quarante-portes-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1365,
+        "alt": "Un air de guitare pendant le chargement des 4x4, Quarante Portes, Ennedi, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-camion-charge-sur-la-route-du-retour-tchad-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-camion-charge-sur-la-route-du-retour-tchad-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1369,
+        "alt": "Camion chargé de passagers, sur la route du retour, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-pick-up-jaune-n-djamena-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-pick-up-jaune-n-djamena-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1369,
+        "alt": "Pick-up jaune dans une rue de N’Djamena, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-mur-peint-n-djamena-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-mur-peint-n-djamena-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1369,
+        "alt": "Mur peint dans une rue de N’Djamena, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-discussion-au-retour-n-djamena-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-discussion-au-retour-n-djamena-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1369,
+        "alt": "Autour d’une table, au retour à N’Djamena, Tchad",
+        "legende": ""
+       }
+      ]
+     }
+    ]
+   }
+  ]
  },
  "chili-2019-ouvertures-marmolejo": {
   "traversee": null,
