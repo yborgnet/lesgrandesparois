@@ -1,5 +1,7 @@
 /* Traversée improvisée, sur les traces de Bruno Detassis */
-.hero.det-hero h1{font-size:clamp(40px,11.4vw,76px);line-height:1;letter-spacing:-.05em;text-wrap:balance;max-width:13em}
+.hero.det-hero h1{font-size:clamp(60px,18vw,120px);line-height:.94}
+.det-intro{display:block;font:italic 400 .44em/1.1 Newsreader,serif;letter-spacing:0;margin-bottom:.3em}
+.det-sous{font-size:clamp(23px,6.2vw,30px);line-height:1.2;color:var(--papier);max-width:22em}
 .det-hero .boutons{margin:8px 0 0}
 .det-texte{max-width:none}
 .det-outil{padding:64px var(--marge) 72px;scroll-margin-top:0}
@@ -46,7 +48,7 @@
 .det-groupe .vers{font-size:14px;color:var(--discret);line-height:1.5}
 .det-rep>.note{margin-top:26px;max-width:60em}
 @media (min-width:900px){
-.hero.det-hero h1{font-size:clamp(64px,6.6vw,104px);line-height:.96}
+.hero.det-hero h1{font-size:clamp(96px,11vw,176px);line-height:.92}.det-intro{font-size:.34em}.det-sous{font-size:34px}
 .det-outil{padding:104px var(--marge) 110px}.det-large>.chapeau{font-size:25px}
 .det-grille{grid-template-columns:minmax(0,46fr) minmax(0,54fr);gap:72px;margin-top:48px;align-items:start}
 .det-carte{position:sticky;top:28px}.det-carte svg{max-width:none;max-height:calc(100vh - 90px)}
