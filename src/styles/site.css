@@ -573,3 +573,7 @@ a.fleche:hover,a:hover>.fleche{text-decoration:none;color:var(--accent)}
 }
 [data-accueil] .sur+h2{margin-top:14px}
 @media (max-width:899px){.contact h2 em{display:block}}
+
+/* En-tête avec le bouton ski / grimpe : le nom du site tient sur une ligne. */
+.entete .logo b,.entete .logo i{white-space:nowrap}
+@media (max-width:599px){.entete .logo{gap:9px}.entete .logo svg{width:20px;height:auto}.entete .logo b{font-size:clamp(12.5px,3.85vw,16px);letter-spacing:.05em}.entete .logo i{font-size:11px;letter-spacing:.2em}}

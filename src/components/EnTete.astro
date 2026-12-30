@@ -1,11 +1,13 @@
 ---
 import Logo from './Logo.astro';
+import ModeGrimpeSki from './ModeGrimpeSki.astro';
 import { menu } from '../data/site';
 interface Props { actif?: string }
 const { actif } = Astro.props;
 ---
 <header class="entete">
   <Logo />
+  <ModeGrimpeSki mode="grimpe" />
   <nav class="menu-ordi" aria-label="Menu principal">
     {menu.map((m) => <a href={m.href} class:list={{ actif: m.id === actif }}>{m.nom}</a>)}
   </nav>
