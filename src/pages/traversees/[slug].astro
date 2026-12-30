@@ -18,7 +18,7 @@ const etapes = t.etapes as Etape[];
   <div class="nuit">
     <EnTete actif="traversees" />
     <div class="trav-titre">
-      <div><h1><span>{t.liste[0]}</span> {t.liste[1].replace(/^(de la|de|du|des) /, (m) => m.replace(/ /g, '\u00a0'))}</h1></div>
+      <div><h1><span>{t.liste[0]}</span> {t.liste[1]}</h1></div>
       <div><p class="chapeau">{t.chapeau}</p><p class="fiche"><b>{t.duree}</b>, {t.date}<br />{t.avec}</p></div>
       <Dessin nom={`traversees/${t.slug}`} />
     </div>
