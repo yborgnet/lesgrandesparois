@@ -11,7 +11,7 @@ import traversees from '../../data/traversees.json';
   <main>
     <section class="cartes">
       <h1>Traversées</h1>
-      <p class="chapeau">Itinérer pour itérer. Relier des parois à pied ou à vélo, souvent sur les traces de celui qui les a ouvertes.</p>
+      <p class="chapeau">Itinérer pour itérer. Relier des parois à pied ou à vélo, pour traverser un massif ou grimper sur les traces d’illustres alpinistes qui les ont ouvertes.</p>
       {traversees.map((t) => (
         <a class="carte" href={lien(`traversees/${t.slug}/`)}>
           <div class="carte-texte"><h2><span>{t.liste[0]}</span> {t.liste[1]}</h2><p class="fiche"><b>{t.duree}</b><span>, {t.dateCourte}<br />{t.avec}</span></p><p class="resume">{t.resume}</p></div>
