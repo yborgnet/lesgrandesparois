@@ -77,3 +77,9 @@
 .xs figcaption .auteur{white-space:nowrap}
 @media (min-width:900px){.xr-caucase-georgie-2019 .hero-texte{left:auto;right:0;margin-left:46%;max-width:54%}.xr-caucase-georgie-2019 .xs-cles{white-space:normal;max-width:560px}}
 @media (max-width:899px){.xs-hero.xr-caucase-georgie-2019 .hero-photo{top:52px;bottom:auto;height:calc((100% - 330px)/.95);object-position:27% 50%;-webkit-mask-image:linear-gradient(transparent,#000 9%,#000 90%,transparent);mask-image:linear-gradient(transparent,#000 9%,#000 90%,transparent)}}
+
+/* Timelapses, muets et en boucle */
+.film{position:relative}.film video{display:block;width:100%;height:auto;background:var(--encre);cursor:pointer}
+.film-bouton{position:absolute;right:14px;bottom:14px;width:44px;height:44px;display:grid;place-items:center;padding:0;border:0;border-radius:50%;background:rgb(0 0 0/.45);color:#fff;cursor:pointer}
+.film-bouton svg{fill:currentColor}.film-bouton:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.film .arreter,.film.joue .lire{display:none}.film.joue .arreter{display:inline}
