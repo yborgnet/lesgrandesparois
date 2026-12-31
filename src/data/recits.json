@@ -3884,7 +3884,7 @@
    }
   ],
   "galerie": [],
-  "credit": "Texte : Yann Borgnet, écrit pour le magazine Wider, 2018. Photos : © Yann Borgnet. Étienne Mouret a tiré de ce voyage un film, « Les Voleurs d’écho ».",
+  "credit": "Texte : Yann Borgnet, écrit pour le magazine Wider, 2018. Photos : © Yann Borgnet, et Thomas Ferrandi pour celles où Yann apparaît. Étienne Mouret a tiré de ce voyage un film, « Les Voleurs d’écho ».",
   "citation": "Il n’est pas lointain, il est là.",
   "suite": {
    "href": "voyages/jordanie-wadi-rum-2016/",
@@ -4037,6 +4037,28 @@
         "h": 1365,
         "alt": "Maison de pierre et dôme de granit dans un village du Guéra, Tchad",
         "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-enfants-a-la-porte-guera-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-enfants-a-la-porte-guera-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1365,
+        "alt": "Trois enfants à la porte d’une cour, Guéra, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-enfants-devant-l-ecran-de-l-appareil-photo-guera-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-enfants-devant-l-ecran-de-l-appareil-photo-guera-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1365,
+        "alt": "Des enfants découvrent leur image sur l’écran de l’appareil photo, Guéra, Tchad",
+        "legende": ""
        }
       ]
      },
@@ -4044,6 +4066,61 @@
       "date": "11 février",
       "titre": "Premiers granits à Béréthé",
       "photos": [
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-accueil-au-village-berethe-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-accueil-au-village-berethe-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1365,
+        "alt": "L’accueil des enfants du village, Béréthé, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-enfants-du-village-de-berethe-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-enfants-du-village-de-berethe-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1365,
+        "alt": "Les enfants du village de Béréthé, Guéra, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-droit-de-grimper-chevre-berethe-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-droit-de-grimper-chevre-berethe-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1365,
+        "alt": "La chèvre offerte à notre arrivée, avant le sacrifice, Béréthé, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-sacrifice-de-la-chevre-berethe-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-sacrifice-de-la-chevre-berethe-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1365,
+        "alt": "Le sacrifice de la chèvre, Béréthé, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-enfants-assis-entre-les-blocs-berethe-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-enfants-assis-entre-les-blocs-berethe-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1365,
+        "alt": "Un groupe d’enfants assis entre les blocs de granit, Béréthé, Tchad",
+        "legende": ""
+       },
        {
         "src": "/photos/tchad-ennedi-2017/tchad-2017-escalade-dans-un-diedre-de-granit-berethe-g.webp",
         "petit": {
@@ -4266,6 +4343,17 @@
         "legende": ""
        },
        {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-jeu-avec-les-enfants-berethe-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-jeu-avec-les-enfants-berethe-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1365,
+        "alt": "Un jeu de mains avec les enfants du village, Béréthé, Tchad",
+        "legende": ""
+       },
+       {
         "src": "/photos/tchad-ennedi-2017/tchad-2017-discussion-au-village-de-berethe-g.webp",
         "petit": {
          "src": "/photos/tchad-ennedi-2017/tchad-2017-discussion-au-village-de-berethe-p.webp",
@@ -4302,6 +4390,17 @@
         "w": 2048,
         "h": 1365,
         "alt": "Jarres et cases de terre dans une cour, Béréthé, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-equipe-avec-les-habitants-berethe-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-equipe-avec-les-habitants-berethe-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1365,
+        "alt": "Photo de groupe avec les habitants avant le départ, Béréthé, Tchad",
         "legende": ""
        },
        {
@@ -4416,6 +4515,17 @@
         "legende": ""
        },
        {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-ecoliers-souriants-fada-ennedi-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-ecoliers-souriants-fada-ennedi-p.webp",
+         "width": 800
+        },
+        "w": 2048,
+        "h": 1365,
+        "alt": "Enfants souriants et leur ardoise, Fada, Ennedi, Tchad",
+        "legende": ""
+       },
+       {
         "src": "/photos/tchad-ennedi-2017/tchad-2017-arrivee-a-la-guelta-d-archei-ennedi-g.webp",
         "petit": {
          "src": "/photos/tchad-ennedi-2017/tchad-2017-arrivee-a-la-guelta-d-archei-ennedi-p.webp",
@@ -4474,6 +4584,28 @@
         "w": 2048,
         "h": 1365,
         "alt": "Grand acacia et chèvre dans le canyon d’Archeï, Ennedi, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-silhouette-en-turban-sur-le-sable-guelta-d-archei-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-silhouette-en-turban-sur-le-sable-guelta-d-archei-p.webp",
+         "width": 533
+        },
+        "w": 1365,
+        "h": 2048,
+        "alt": "Silhouette en turban sur le sable, Guelta d’Archeï, Tchad",
+        "legende": ""
+       },
+       {
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-silhouette-en-turban-devant-les-parois-d-archei-g.webp",
+        "petit": {
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-silhouette-en-turban-devant-les-parois-d-archei-p.webp",
+         "width": 533
+        },
+        "w": 1365,
+        "h": 2048,
+        "alt": "Silhouette en turban devant les parois de la Guelta d’Archeï, Tchad",
         "legende": ""
        },
        {
