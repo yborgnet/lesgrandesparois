@@ -6180,8 +6180,8 @@
   "sur": "RÉCIT, AOÛT 2019",
   "nom": "Marmolejo",
   "sous": "Deux ouvertures sur une glace noire",
-  "cles": "Fashion Luis (400 m, 6) et Couleur café (400 m, 6+), avec Lara Amoros et Bruno Sourzac",
-  "titre": "Marmolejo, Chili 2019 : Fashion Luis et Couleur café | Yann Borgnet",
+  "cles": "Fashion Louis (400 m, 6) et Couleur café (400 m, 6+), avec Lara Amoros et Bruno Sourzac",
+  "titre": "Marmolejo, Chili 2019 : Fashion Louis et Couleur café | Yann Borgnet",
   "description": "Avec Lara Amoros et Bruno Sourzac, deux ouvertures en cascade de glace dans les Andes chiliennes, en plein hiver austral, sur les flancs du Marmolejo.",
   "hero": {
    "src": "/photos/chili-2019/chili-2019-couleur-cafe-cascade-de-glace-noire-marmolejo-g.webp",
@@ -6371,7 +6371,7 @@
      },
      "w": 2560,
      "h": 1707,
-     "alt": "Paroi volcanique du Marmolejo vue du camp, avec le tracé de Fashion Luis à gauche et de Couleur café à droite",
+     "alt": "Paroi volcanique du Marmolejo vue du camp, avec le tracé de Fashion Louis à gauche et de Couleur café à droite",
      "vb": [
       2700,
       1800
@@ -6401,7 +6401,7 @@
       {
        "x": 1110,
        "y": 290,
-       "texte": "Fashion Luis",
+       "texte": "Fashion Louis",
        "sous": "400 m, 6"
       },
       {
@@ -6416,7 +6416,7 @@
    },
    {
     "t": "titre",
-    "x": "Fashion Luis"
+    "x": "Fashion Louis"
    },
    {
     "t": "texte",
@@ -6454,8 +6454,8 @@
      },
      "w": 2048,
      "h": 1366,
-     "alt": "Alpiniste minuscule dans la neige au pied de la cascade de Fashion Luis, au milieu d’une paroi volcanique rouge et brune",
-     "legende": "Au pied de Fashion Luis."
+     "alt": "Alpiniste minuscule dans la neige au pied de la cascade de Fashion Louis, au milieu d’une paroi volcanique rouge et brune",
+     "legende": "Au pied de Fashion Louis."
     }
    },
    {
@@ -6474,8 +6474,8 @@
      },
      "w": 2048,
      "h": 1366,
-     "alt": "Grimpeur en rouge sombre au bord d’un ressaut de glace, le haut de la cascade de Fashion Luis derrière lui",
-     "legende": "Dans Fashion Luis, à plus de 4000 mètres."
+     "alt": "Grimpeur en rouge sombre au bord d’un ressaut de glace, le haut de la cascade de Fashion Louis derrière lui",
+     "legende": "Dans Fashion Louis, à plus de 4000 mètres."
     }
    },
    {
@@ -6483,7 +6483,7 @@
     "p": [
      "Au sommet de cette longueur divine, nous prenons enfin le temps de détourner le regard de la paroi, de le pointer vers l’horizon, ici si vaste. Après ces heures où nous maintenions notre concentration sur les minuscules pointes d’acier qui prolongent nos membres, c’est comme si nous replacions l’objet de notre lutte dans l’immensité de son contexte. Nous découvrons, souvent avec stupeur, que le paysage, aussi beau soit-il, n’a jusque-là pas participé à l’intensité de l’expérience. Nous le regrettons, une fraction de seconde, avant de réaliser que la sensation de cette découverte soudaine était finalement aussi déstabilisante et puissante que l’engagement qui, quelques minutes plus tôt, nous avait portés vers d’autres mondes intérieurs, tout en imposant des œillères au regard.",
      "La descente en rappel nous révèle autant la raideur, que nos muscles encore engourdis ont bien vécue, que cette couleur et ces formes si étranges. De la poussière de lave, transportée par le vent, s’est incrustée dans la glace, pour en faire une glace à la teinte marron foncé.",
-     "Nous l’appellerons « Fashion Luis », en hommage à l’icône de la marque Pyrenex dans les années 1970, le pyrénéiste Louis Audoubert, et à la ligne très « chic », tout en étant très technique, des vêtements que nous avons testés."
+     "Nous l’appellerons « Fashion Louis », en hommage à l’icône de la marque Pyrenex dans les années 1970, le pyrénéiste Louis Audoubert, et à la ligne très « chic », tout en étant très technique, des vêtements que nous avons testés."
     ]
    },
    {
@@ -6601,7 +6601,7 @@
     "intro": "Deux cascades de glace noire sur les flancs du Marmolejo, dans le Cajón del Maipo. Camp à plus de 3500 m, haut des voies au-dessus de 4000 m.",
     "voies": [
      {
-      "nom": "Fashion Luis",
+      "nom": "Fashion Louis",
       "cle": "400 m, 6",
       "date": "4 août 2019",
       "qui": "Lara Amoros, Yann Borgnet et Bruno Sourzac",
@@ -6613,7 +6613,7 @@
        },
        "w": 1201,
        "h": 1710,
-       "alt": "Le mur de Fashion Luis, tracé",
+       "alt": "Le mur de Fashion Louis, tracé",
        "vb": [
         1201,
         1710
