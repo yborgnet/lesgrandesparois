@@ -1,11 +1,11 @@
 /* Récits de traversée (X-Sierra, X-Aste) */
 .xs-hero .xs-sous{display:block;font:italic 400 clamp(26px,3vw,44px)/1.12 Newsreader,serif;letter-spacing:0;margin-top:16px;max-width:20em}
 .xs-hero .xs-cles{font-size:15px;color:var(--papier);opacity:.85}
-.xs-carte{margin-inline:calc(50% - 50vw);padding:44px 20px 48px}
+.xs-carte{margin-inline:calc(50% - 50vw);padding:44px var(--marge) 48px}
 .xs-deux-points{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
 .xs figure{margin:0}.xs .photo,.xs .photo img{display:block;width:100%;height:auto;aspect-ratio:auto}.xs figure .photo img{aspect-ratio:var(--ar,auto)}
 .xs figcaption{font-size:14px;line-height:1.45;margin-top:10px;opacity:.72}
-.xs{display:grid;gap:56px;padding:56px 24px 72px}
+.xs{display:grid;gap:56px;padding:56px var(--marge) 72px}
 .xs>*{min-width:0}
 .xs :is(.xs-texte,.xs-duo) p{font:400 19px/1.62 Newsreader,serif;margin:0}
 .xs .xs-texte .xs-entree{font-size:23px;line-height:1.48}
@@ -23,15 +23,15 @@
 .xs-parois small{font:400 14px/1.3 Manrope,sans-serif;color:var(--discret);margin-left:8px;white-space:nowrap}
 .xs-parois p{font-size:14px;color:var(--discret);margin-top:6px}
 @media (min-width:900px){
-.xs-carte{padding:88px clamp(40px,5vw,72px) 84px}.xs-carte>div{max-width:1296px;margin:0 auto}
+.xs-carte{padding:88px var(--cote) 84px}.xs-carte>div{max-width:1360px;margin:0 auto}
 .xs-hero .hero-photo{object-position:50% 30%}.xs-hero .xs-cles{font-size:17px}
 .xs-parois{grid-template-columns:28.7fr 43.2fr 28.1fr;gap:0;margin-top:20px}
 .xs-parois>li{display:grid;justify-items:center;align-content:start}
 .xs-parois>li:first-child{padding-right:3.4%}.xs-parois>li:last-child{padding-left:3.2%;text-align:center}
 .xs-parois>li>b{font-size:19px}.xs-parois ul span{font-size:22px}
-.xs{gap:104px;padding:112px clamp(40px,5vw,72px) 120px;max-width:1344px;margin:0 auto}
+.xs{gap:104px;padding:112px 40px 120px;max-width:1440px;margin:0 auto}
 .xs :is(.xs-texte,.xs-duo) p{font-size:21px}.xs .xs-texte .xs-entree{font-size:29px;line-height:1.42}
-.xs-texte{max-width:720px;margin-left:calc((100% - 720px)/2)}
+.xs-texte{max-width:760px}
 .xs-large{width:100%}
 .xs-duo{grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(40px,5vw,72px);align-items:start}
 .xs-duo.inverse{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
@@ -49,11 +49,11 @@
 .xr-fiche{font-size:16px;color:var(--gris,#6b675f);margin:0}
 .xs h2+.xr-fiche{margin-top:-10px}
 .xr-dialogue{gap:.7em}
-.xr-titre{padding:72px 24px 56px}.xr-titre h1{margin:14px 0 22px;font-size:clamp(56px,11vw,150px);line-height:.95}
+.xr-titre{padding:72px var(--marge) 56px}.xr-titre h1{margin:14px 0 22px;font-size:clamp(56px,11vw,150px);line-height:.95}
 .xr-colle{padding-top:0}
 .xs-parois.xr-liste{grid-template-columns:none;gap:12px}
 @media (min-width:900px){
-.xr-titre{padding:120px clamp(40px,5vw,72px) 72px;max-width:1440px;margin:0 auto}
+.xr-titre{padding:120px 40px 72px;max-width:1440px;margin:0 auto}
 .xs h2+.xr-fiche{margin-top:-20px}
 .xs-parois.xr-liste:not(.mobile-seul){display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:22px 28px;margin-top:0}
 .dessin+.xs-parois.xr-liste:not(.mobile-seul){margin-top:36px}
@@ -83,9 +83,21 @@
 @media (max-aspect-ratio:3/4){.xs .film{background-image:var(--haut)}}
 .film video{display:block;width:100%;height:100%;object-fit:cover;cursor:pointer}
 .film::after{content:"";position:absolute;inset:auto 0 0;height:45%;background:linear-gradient(transparent,rgb(0 0 0/.6));pointer-events:none}
-.xs .film figcaption{position:absolute;z-index:1;left:24px;right:84px;bottom:24px;margin:0;color:#fff;opacity:1;pointer-events:none}
+.xs .film figcaption{position:absolute;z-index:1;left:var(--marge);right:84px;bottom:24px;margin:0;color:#fff;opacity:1;pointer-events:none}
 .xs .film h2{margin:0 0 16px;font-size:clamp(52px,14vw,72px);line-height:.95;color:#fff}.xs .film h2 em{display:block;margin-top:14px;font-size:clamp(24px,6.4vw,30px);line-height:1.15;letter-spacing:0;font-weight:400;color:#fff}
-@media (min-width:900px){.xs .film figcaption{left:clamp(40px,5vw,72px);bottom:36px;font-size:15px}.xs .film h2{margin-bottom:22px;font-size:clamp(84px,9vw,150px)}.xs .film h2 em{margin-top:18px;font-size:clamp(28px,2.8vw,44px)}.film .film-bouton{right:clamp(40px,5vw,72px);bottom:22px}}
-.film-bouton{position:absolute;z-index:1;right:20px;bottom:14px;width:44px;height:44px;display:grid;place-items:center;padding:0;border:0;border-radius:50%;background:rgb(0 0 0/.45);color:#fff;cursor:pointer}
+@media (min-width:900px){.xs .film figcaption{left:var(--cote);bottom:36px;font-size:15px}.xs .film h2{margin-bottom:22px;font-size:clamp(84px,9vw,150px)}.xs .film h2 em{margin-top:18px;font-size:clamp(28px,2.8vw,44px)}.film .film-bouton{right:var(--cote);bottom:22px}}
+.film-bouton{position:absolute;z-index:1;right:var(--marge);bottom:14px;width:44px;height:44px;display:grid;place-items:center;padding:0;border:0;border-radius:50%;background:rgb(0 0 0/.45);color:#fff;cursor:pointer}
 .film-bouton svg{fill:currentColor}.film-bouton:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 .film .arreter,.film.joue .lire{display:none}.film.joue .arreter{display:inline}
+
+/* Tailles des récits, alignées sur l'accueil et sur les carnets des Grands Raids à Ski */
+.xs h2{font-size:34px;line-height:1.02}
+.xs :is(.xs-texte,.xs-duo) p{font-size:18px;line-height:1.62}.xs .xs-texte .xs-entree{font-weight:300;font-size:24px;line-height:1.4}
+.xs figcaption{font-size:13px}
+@media (min-width:900px){
+.xs h2{font-size:clamp(44px,3.7vw,56px);max-width:18em}
+.xs :is(.xs-texte,.xs-duo) p{font-size:19px;line-height:1.65}.xs .xs-texte .xs-entree{font-size:30px;line-height:1.36}
+.xs-hero .xs-cles{font-size:16px}.xs figcaption{font-size:13px}
+.xs .film h2{font-size:clamp(84px,8.6vw,130px);max-width:none}
+}
+@media (max-width:899px){.xs .film h2{font-size:clamp(52px,14vw,72px)}}

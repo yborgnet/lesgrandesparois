@@ -1,13 +1,13 @@
-@font-face{font-family:Manrope;src:url(../fonts/manrope-latin-wght-normal.woff2) format('woff2');font-weight:200 800;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
-@font-face{font-family:Manrope;src:url(../fonts/manrope-latin-ext-wght-normal.woff2) format('woff2');font-weight:200 800;font-display:swap;unicode-range:U+0100-02BA,U+1E00-1E9F,U+20A0-20AB,U+2113}
+@font-face{font-family:Manrope;src:url(../fonts/manrope-latin-wght-normal.woff2) format('woff2');font-weight:200 600;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:Manrope;src:url(../fonts/manrope-latin-ext-wght-normal.woff2) format('woff2');font-weight:200 600;font-display:swap;unicode-range:U+0100-02BA,U+1E00-1E9F,U+20A0-20AB,U+2113}
 @font-face{font-family:Newsreader;src:url(../fonts/newsreader-latin-opsz-italic.woff2) format('woff2');font-weight:200 800;font-style:italic;font-display:swap}
 @font-face{font-family:Newsreader;src:url(../fonts/newsreader-latin-wght-normal.woff2) format('woff2');font-weight:200 800;font-display:swap}
 
 /* Mobile d'abord ; la version ordinateur commence à 900 px. */
-:root{--encre:#0b0b0a;--papier:#f3f1ec;--rouille:#9c4407;--orange:#f58f3c;--gris:#6b675f;--gris-nuit:#a5a19a;--fond:var(--papier);--texte:var(--encre);--accent:var(--rouille);--discret:var(--gris);--filet:rgba(11,11,10,.22);--marge:20px}
+:root{--encre:#0b0b0a;--papier:#f3f1ec;--rouille:#9c4407;--orange:#f58f3c;--gris:#6b675f;--gris-nuit:#a5a19a;--fond:var(--papier);--texte:var(--encre);--accent:var(--rouille);--discret:var(--gris);--filet:rgba(11,11,10,.22);--marge:16px;--cote:var(--marge)}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--papier);color:var(--encre);font-family:Manrope,sans-serif;font-size:16px;line-height:1.55;overflow-x:hidden}
+body{margin:0;-webkit-font-smoothing:antialiased;font-synthesis-weight:none;background:var(--papier);color:var(--encre);font-family:Manrope,sans-serif;font-size:16px;line-height:1.55;overflow-x:hidden}
 h1,h2,h3,p,ul,dl,dd{margin:0;padding:0}
 ul{list-style:none}
 a{color:inherit;text-decoration:none}
@@ -39,7 +39,7 @@ a.fleche:hover,a:hover>.fleche{text-decoration:underline;text-underline-offset:4
 .menu-mobile summary{list-style:none;cursor:pointer;padding:14px 8px;margin-right:-8px}
 .menu-mobile summary::-webkit-details-marker{display:none}
 .menu-mobile summary svg{display:block}
-.menu-mobile nav{position:absolute;left:0;right:0;top:100%;background:var(--encre);color:var(--papier);padding:12px 20px 24px}
+.menu-mobile nav{position:absolute;left:0;right:0;top:100%;background:var(--encre);color:var(--papier);padding:12px var(--marge) 24px}
 .menu-mobile nav a{display:block;padding:14px 0;font-size:20px;font-weight:600;border-bottom:1px solid rgba(243,241,236,.25)}
 .actif{color:var(--accent)}
 .menu-mobile .actif{color:var(--orange)}
@@ -165,7 +165,8 @@ dt{font-size:17px;font-weight:600}
 .jour{font:italic 400 18px/1.5 Newsreader,serif;color:var(--accent)}
 
 @media (min-width:900px){
-:root{--marge:clamp(40px,5vw,72px)}
+/* Mêmes marges que Les Grands Raids à Ski : 40 px, dans une page de 1440 px au plus. */
+:root{--marge:40px;--cote:max(40px,calc((100vw - 1440px)/2 + 40px))}
 .ordi{display:block}.mobile{display:none}
 h2,.h{font-size:clamp(48px,5vw,72px)}
 .chapeau{font-size:28px}
@@ -176,8 +177,8 @@ h2,.h{font-size:clamp(48px,5vw,72px)}
 .suite{padding-top:0}
 .bloc,.cartes,.trav-intro,.etapes,.oltre,.oltre-titre,.trav-titre{max-width:1440px;margin-inline:auto}
 /* Les fonds sombres restent pleine largeur, le contenu reste centré. */
-.bloc.nuit,.contact,.avenir,.trav-fin,.nuit>.entete{max-width:none;padding-inline:max(var(--marge),calc((100vw - 1440px)/2 + 72px))}
-.entete{padding:28px max(var(--marge),calc((100vw - 1440px)/2 + 72px))}
+.bloc.nuit,.contact,.avenir,.trav-fin,.nuit>.entete{max-width:none;padding-inline:var(--cote)}
+.entete{padding:28px var(--cote)}
 .logo b{font-size:19px}.logo i{font-size:13px}
 .menu-ordi{display:flex;gap:30px;font-size:14px;font-weight:500}
 .menu-ordi a:hover{color:var(--accent)}
@@ -185,14 +186,14 @@ h2,.h{font-size:clamp(48px,5vw,72px)}
 
 .ouverture{--u:min(100vw / 1440,max(100svh,600px) / 900);height:calc(900*var(--u));min-height:min(100svh,62.5vw)}
 .ouverture .fond{inset:auto;right:0;bottom:0;width:calc(1440*var(--u));height:calc(900*var(--u))}
-.ouverture .entete{padding-inline:5vw}
+.ouverture .entete{padding-inline:var(--cote)}
 .legende-voie{left:auto;right:calc((1440 - 972 - 280)*var(--u));width:calc(280*var(--u));top:auto;bottom:calc((900 - 858)*var(--u));font-size:calc(20*var(--u))}
-.titre{left:5vw;bottom:calc(72*var(--u));gap:calc(22*var(--u))}
+.titre{left:var(--cote);bottom:calc(72*var(--u));gap:calc(22*var(--u))}
 .titre .sur{font-size:max(11px,calc(13*var(--u)))}
 .titre h1{font-size:calc(112*var(--u))}
 .titre .sous{font-weight:300;font-size:calc(28*var(--u))}
 .parois{--u:calc(100vw / 1440);height:62.5vw}
-.parois-titre{left:5vw;top:5vw;gap:calc(18*var(--u))}
+.parois-titre{left:var(--cote);top:5vw;gap:calc(18*var(--u))}
 .parois-titre h2{font-size:calc(72*var(--u))}
 .parois-titre p{font-size:calc(26*var(--u))}
 .parois ul{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
@@ -371,7 +372,7 @@ html{overflow-x:clip}
 .visionneuse [data-fermer]{position:absolute;z-index:2;top:12px;right:12px;width:44px;height:44px;font-size:20px}
 
 @media (min-width:900px){
-.hero-texte{padding:180px max(5vw,calc((100vw - 1440px)/2 + 72px)) 56px;gap:18px}
+.hero-texte{padding:180px var(--cote) 56px;gap:18px}
 .hero h1{font-size:clamp(96px,11vw,160px)}
 .hero h1.italique{font-size:clamp(96px,10.3vw,148px)}
 .cles{gap:8px 36px;font-size:17px}
@@ -431,7 +432,7 @@ html{overflow-x:clip}
 .bande-photo{position:relative;display:block;margin-top:44px;color:var(--papier);overflow:hidden}
 .bande-photo img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:88% center}
 .bande-photo::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,11,10,0) 45%,rgba(11,11,10,.8))}
-.bande-photo span{position:absolute;z-index:1;left:20px;right:20px;bottom:22px;display:grid;gap:8px;font-size:15px}
+.bande-photo span{position:absolute;z-index:1;left:var(--marge);right:var(--marge);bottom:22px;display:grid;gap:8px;font-size:15px}
 .bande-photo b{font-weight:600;font-size:40px;line-height:1;letter-spacing:-.045em}
 .bande-photo i{font-style:normal;font-weight:600;color:var(--orange)}
 .table-photo{display:grid;gap:32px}
@@ -492,9 +493,9 @@ html{overflow-x:clip}
 .horizon-photo img{aspect-ratio:auto;height:min(82vh,56vw);object-position:center 30%}
 .mer .horizon-photo img{object-position:center 45%}
 .horizon-photo::after{background:linear-gradient(270deg,rgba(11,11,10,.6) 0,rgba(11,11,10,0) 60%),linear-gradient(180deg,rgba(11,11,10,0) 60%,var(--encre) 100%)}
-.horizon-photo>div{left:auto;right:max(var(--marge),calc((100vw - 1440px)/2 + 72px));bottom:72px;width:min(560px,42vw);gap:22px}
+.horizon-photo>div{left:auto;right:var(--cote);bottom:72px;width:min(560px,42vw);gap:22px}
 .horizon-photo h2{font-size:clamp(56px,6vw,92px)}
-.terres{gap:clamp(28px,3vw,48px);padding:48px max(var(--marge),calc((100vw - 1440px)/2 + 72px)) 0}
+.terres{gap:clamp(28px,3vw,48px);padding:48px var(--cote) 0}
 .terres>*{gap:14px;font-size:18px}
 .terres h3{font-size:46px}
 .terres.trois{grid-template-columns:repeat(3,minmax(0,1fr))}
@@ -533,7 +534,7 @@ a.fleche:hover,a:hover>.fleche{text-decoration:none;color:var(--accent)}
 .contact h2{font-size:40px;line-height:.98;letter-spacing:-.05em}
 
 /* Accueil */
-.hero.accueil-photo h1{font-size:clamp(44px,14.1vw,82px);line-height:.84}
+.hero.accueil-photo h1{font-size:clamp(44px,14.7vw,82px);line-height:.84}
 .hero.accueil-photo h1 span{margin-top:.12em;font-size:.74em;line-height:.9;letter-spacing:-.055em;font-weight:400}
 .hero.accueil-photo .sous{font:italic 300 23px/1.18 Newsreader,serif}
 [data-accueil] h2,[data-accueil] .parois-titre h2,[data-accueil] .horizon-photo h2,[data-accueil] .voies h2{font-size:44px;line-height:.95;letter-spacing:-.05em}
@@ -553,7 +554,7 @@ a.fleche:hover,a:hover>.fleche{text-decoration:none;color:var(--accent)}
 [data-accueil] figcaption{font-size:13px}
 @media (min-width:900px){
 .logo b{font-size:22px;letter-spacing:.1em}
-.menu-ordi{gap:clamp(18px,2.6vw,38px);font-size:15px;font-weight:400;letter-spacing:.13em;text-transform:uppercase}
+.menu-ordi{gap:clamp(18px,2.8vw,42px);font-size:15px;font-weight:400;letter-spacing:.13em;text-transform:uppercase}
 .contact h2{font-size:clamp(48px,5vw,84px)}
 .hero.accueil-photo .sur{font-size:19px;letter-spacing:.15em}
 .hero.accueil-photo h1{font-size:clamp(58px,8.6vw,138px);line-height:.82}
@@ -582,3 +583,7 @@ a.fleche:hover,a:hover>.fleche{text-decoration:none;color:var(--accent)}
 @media (max-width:899px){.entete{padding-block:14px}}
 @media (min-width:900px){.entete{padding-block:16px}.entete .logo b{font-size:18px}.entete .logo i{font-size:13px}}
 @media (min-width:1200px){.entete .logo b{font-size:22px}}
+
+/* Ouverture : blanc pur et bas de page comme sur Les Grands Raids à Ski */
+.hero .logo b,.hero .menu-ordi a:not(.actif),.hero.accueil-photo .sur,.hero.accueil-photo h1,.hero.accueil-photo .sous{color:#fff}
+@media (min-width:900px){.hero.accueil-photo .hero-texte{padding-bottom:26px}}

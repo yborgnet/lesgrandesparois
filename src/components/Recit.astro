@@ -24,7 +24,7 @@ const parois = r.parois ?? fiche?.etapes.map((e) => [e.nom, ('voie' in e && e.vo
 // Le dessin porte déjà les voies : la liste ne sert alors que sur téléphone.
 const listeSeule = !fiche || fiche.slug === 'tour-des-fiz';
 const premier = r.blocs.findIndex((b) => b.t === 'texte');
-const large = '(min-width:1300px) 1200px, 100vw', demi = '(min-width:900px) 55vw, 100vw';
+const large = '(min-width:1440px) 1360px, 100vw', demi = '(min-width:900px) 55vw, 100vw';
 ---
 <Page titre={r.titre} description={r.description} image={r.hero?.src ?? r.ogimage}>
   <div class:list={['nuit', 'xs-hero', r.hero ? ['hero', 'xr-hero', `xr-${r.traversee ?? Astro.props.slug}`] : 'xr-sans']}>

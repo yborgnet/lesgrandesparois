@@ -3,9 +3,9 @@
 .det-intro{display:block;font:italic 400 .44em/1.1 Newsreader,serif;letter-spacing:0;margin-bottom:.3em}
 .det-sous{font-size:clamp(23px,6.2vw,30px);line-height:1.2;color:var(--papier);max-width:22em}
 .det-hero .boutons{margin:8px 0 0}
-.det-texte{max-width:none}
+.det-texte{max-width:1440px}
 .det-outil{padding:64px var(--marge) 72px;scroll-margin-top:0}
-.det-large{max-width:1296px;margin:0 auto}
+.det-large{max-width:1360px;margin:0 auto}
 .det-large>.chapeau{margin-top:14px;max-width:28em}
 .det-grille{display:grid;gap:28px;margin-top:30px}
 .det-carte{margin:0;scroll-margin-top:12px}

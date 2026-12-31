@@ -15,7 +15,7 @@ import fichiers from '../../data/x-aste.photos.json';
 type F = { src: string; petit: { src: string; width: number }; w: number; h: number; alt: string };
 const ph = (n: string) => (fichiers as Record<string, F>)[n];
 const t = (s: string) => s.replace(/ ([;:?!»])/g, '\u00a0$1').replace(/« /g, '«\u00a0');
-const large = '(min-width:1300px) 1200px, 100vw', demi = '(min-width:900px) 55vw, 100vw';
+const large = '(min-width:1440px) 1360px, 100vw', demi = '(min-width:900px) 55vw, 100vw';
 const DIST = ['', 'proche', 'plus long', 'loin'];
 const departs = ['Vallesinella', 'Tuckett', 'Brentei', 'Alimonta', 'Pedrotti', 'Agostini', 'Croz dell’Altissimo', 'Cacciatore'];
 // Schéma : positions relatives, nord en haut (vue 480 × 560).
