@@ -78,8 +78,14 @@
 @media (min-width:900px){.xr-caucase-georgie-2019 .hero-texte{left:auto;right:0;margin-left:46%;max-width:54%}.xr-caucase-georgie-2019 .xs-cles{white-space:normal;max-width:560px}}
 @media (max-width:899px){.xs-hero.xr-caucase-georgie-2019 .hero-photo{top:52px;bottom:auto;height:calc((100% - 330px)/.95);object-position:27% 50%;-webkit-mask-image:linear-gradient(transparent,#000 9%,#000 90%,transparent);mask-image:linear-gradient(transparent,#000 9%,#000 90%,transparent)}}
 
-/* Timelapses, muets et en boucle */
-.film{position:relative}.film video{display:block;width:100%;height:auto;background:var(--encre);cursor:pointer}
-.film-bouton{position:absolute;right:14px;bottom:14px;width:44px;height:44px;display:grid;place-items:center;padding:0;border:0;border-radius:50%;background:rgb(0 0 0/.45);color:#fff;cursor:pointer}
+/* Timelapses, muets, en boucle et plein écran */
+.xs .film{position:relative;margin-inline:calc(50% - 50vw);height:100vh;height:100svh;overflow:hidden;background:var(--encre) var(--large) center/cover}
+@media (max-aspect-ratio:3/4){.xs .film{background-image:var(--haut)}}
+.film video{display:block;width:100%;height:100%;object-fit:cover;cursor:pointer}
+.film::after{content:"";position:absolute;inset:auto 0 0;height:45%;background:linear-gradient(transparent,rgb(0 0 0/.6));pointer-events:none}
+.xs .film figcaption{position:absolute;z-index:1;left:24px;right:84px;bottom:24px;margin:0;color:#fff;opacity:1;pointer-events:none}
+.xs .film h2{margin:0 0 16px;font-size:clamp(52px,14vw,72px);line-height:.95;color:#fff}.xs .film h2 em{display:block;margin-top:14px;font-size:clamp(24px,6.4vw,30px);line-height:1.15;letter-spacing:0;font-weight:400;color:#fff}
+@media (min-width:900px){.xs .film figcaption{left:clamp(40px,5vw,72px);bottom:36px;font-size:15px}.xs .film h2{margin-bottom:22px;font-size:clamp(84px,9vw,150px)}.xs .film h2 em{margin-top:18px;font-size:clamp(28px,2.8vw,44px)}.film .film-bouton{right:clamp(40px,5vw,72px);bottom:22px}}
+.film-bouton{position:absolute;z-index:1;right:20px;bottom:14px;width:44px;height:44px;display:grid;place-items:center;padding:0;border:0;border-radius:50%;background:rgb(0 0 0/.45);color:#fff;cursor:pointer}
 .film-bouton svg{fill:currentColor}.film-bouton:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 .film .arreter,.film.joue .lire{display:none}.film.joue .arreter{display:inline}

@@ -3593,6 +3593,16 @@
     }
    },
    {
+    "t": "film",
+    "film": {
+     "src": "/videos/tchad-ennedi-2017/lever-du-soleil-berethe.mp4",
+     "vertical": "/videos/tchad-ennedi-2017/lever-du-soleil-berethe-vertical.mp4",
+     "alt": "Timelapse : le ciel passe du violet à l’orange, puis le soleil se lève sur les arbres et les montagnes, près de Béréthé, Tchad",
+     "legende": "Lever du soleil vers Béréthé, le 1er mars, au retour. Une heure en quinze secondes.",
+     "titre": "Béréthé"
+    }
+   },
+   {
     "t": "texte",
     "p": [
      "Béréthé. Village sahélien. 40 °C. Herbes folles, hautes et jaunies, sèches et cassantes. Les arbres sont magnifiques, ils semblent se tenir avec une grande dignité. La terre est sauvage et les perspectives équilibrées. La veille s’est tenue tard dans la soirée la réunion avec les villageois. La défense des montagnes sacrées a fini par s’estomper derrière la perspective d’un gain bienvenu pour cette petite communauté vivant là de manière quasi autarcique. À quelques kilomètres de la route de bitume, la vie s’organise sur cette terre aride. L’eau la rend fertile. Les allers-retours au puits, distant de plus de deux kilomètres, scandent la journée des femmes. Cette vie nous semble difficile, mais elle témoigne à l’évidence d’un équilibre trouvé dans l’adaptation de l’homme avec son milieu.",
@@ -3825,8 +3835,15 @@
     ]
    },
    {
-    "t": "titre",
-    "x": "Tours sculptées et retour mouvementé"
+    "t": "film",
+    "film": {
+     "src": "/videos/tchad-ennedi-2017/lever-du-soleil-quarante-portes.mp4",
+     "vertical": "/videos/tchad-ennedi-2017/lever-du-soleil-quarante-portes-vertical.mp4",
+     "alt": "Timelapse : le soleil se lève entre les tours des Quarante Portes, Ennedi, Tchad",
+     "legende": "Lever du soleil, le 27 février. Trois quarts d’heure en onze secondes.",
+     "titre": "Les Quarante Portes",
+     "sous": "Tours sculptées et retour mouvementé"
+    }
    },
    {
     "t": "large",
@@ -3862,18 +3879,6 @@
     "inverse": true
    },
    {
-    "t": "film",
-    "film": {
-     "src": "/videos/tchad-ennedi-2017/lever-du-soleil-quarante-portes.mp4",
-     "petit": "/videos/tchad-ennedi-2017/lever-du-soleil-quarante-portes-petit.mp4",
-     "affiche": "/videos/tchad-ennedi-2017/lever-du-soleil-quarante-portes.webp",
-     "w": 1600,
-     "h": 1070,
-     "alt": "Timelapse : le soleil se lève entre les tours des Quarante Portes, Ennedi, Tchad",
-     "legende": "Lever du soleil aux Quarante Portes, 27 février. Trois quarts d’heure en onze secondes."
-    }
-   },
-   {
     "t": "large",
     "photo": {
      "src": "/photos/tchad-ennedi-2017/tchad-2017-chargement-des-4x4-quarante-portes-g.webp",
@@ -3893,18 +3898,6 @@
      "Nous réalisons une nouvelle halte à Fada. Le matin, avant de repartir, Abakar, notre cuistot, rapporte deux énormes sacs d’oignons, et d’autres victuailles. Ces produits sont moins chers ici, et il est d’usage de rapporter des présents à la famille après une telle absence. Les chauffeurs, non prévenus de ce chargement supplémentaire, refuseront de l’embarquer. Nous avons beau dire que nous avons payé pour un service, et que nous acceptons de rapporter ces gros sacs, rien n’y fait, et l’entêtement des deux parties prend une ampleur que nous peinons à mesurer. Plusieurs heures seront nécessaires pour que la situation se décante. Un sac d’oignons restera là. Ni vainqueurs, ni vaincus… mais des orgueils acérés !",
      "Le Tchad nous a résolument transformés. La pratique de l’escalade n’était peut-être finalement qu’un prétexte pour partir à la rencontre de ce pays et de ses habitants si différents de nous. Cette « immersion » dans une altérité radicale nous a permis d’apercevoir notre image dans le miroir de nos vies confortables, et nous a mis au pied du mur de nos contradictions et de nos paradoxes."
     ]
-   },
-   {
-    "t": "film",
-    "film": {
-     "src": "/videos/tchad-ennedi-2017/lever-du-soleil-route-du-retour.mp4",
-     "petit": "/videos/tchad-ennedi-2017/lever-du-soleil-route-du-retour-petit.mp4",
-     "affiche": "/videos/tchad-ennedi-2017/lever-du-soleil-route-du-retour.webp",
-     "w": 1600,
-     "h": 1068,
-     "alt": "Timelapse : le ciel passe du violet à l’orange, puis le soleil se lève sur les arbres et les montagnes, Tchad",
-     "legende": "Lever du soleil sur la route du retour, 1er mars. Une heure en quinze secondes."
-    }
    }
   ],
   "galerie": [],
@@ -6123,9 +6116,9 @@
         "legende": ""
        },
        {
-        "src": "/photos/tchad-ennedi-2017/tchad-2017-camion-charge-sur-la-route-du-retour-tchad-g.webp",
+        "src": "/photos/tchad-ennedi-2017/tchad-2017-camion-charge-sur-la-berethe-tchad-g.webp",
         "petit": {
-         "src": "/photos/tchad-ennedi-2017/tchad-2017-camion-charge-sur-la-route-du-retour-tchad-p.webp",
+         "src": "/photos/tchad-ennedi-2017/tchad-2017-camion-charge-sur-la-berethe-tchad-p.webp",
          "width": 800
         },
         "w": 2048,

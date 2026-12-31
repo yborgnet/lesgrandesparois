@@ -1,18 +1,20 @@
 ---
-/** Court film muet en boucle (timelapse). Il démarre quand il entre dans l'écran, sauf si le lecteur a demandé moins d'animations. */
+/** Court film muet en boucle (timelapse), plein écran, avec un cadrage vertical pour les téléphones. Il démarre quand il entre dans l'écran, sauf si le lecteur a demandé moins d'animations. */
 import { lien } from '../data/site';
-interface Props { src: string; petit: string; affiche: string; w: number; h: number; alt: string }
-const { src, petit, affiche, w, h, alt } = Astro.props;
+interface Props { src: string; vertical: string; alt: string; legende: string; titre?: string; sous?: string }
+const { src, vertical, alt, legende, titre, sous } = Astro.props;
+const affiche = (f: string) => `url(${lien(f.replace('.mp4', '.webp'))})`;
 ---
-<div class="film">
-  <video muted loop playsinline preload="none" poster={lien(affiche)} width={w} height={h} style={`aspect-ratio:${w}/${h}`} aria-label={alt}>
-    <source src={lien(petit)} media="(max-width:700px)" type="video/mp4" />
+<figure class="film" style={`--large:${affiche(src)};--haut:${affiche(vertical)}`}>
+  <video muted loop playsinline preload="none" aria-label={alt}>
+    <source src={lien(vertical)} media="(max-aspect-ratio:3/4)" type="video/mp4" />
     <source src={lien(src)} type="video/mp4" />
   </video>
+  <figcaption>{titre && <h2>{titre}{sous && <><span class="xs-deux-points"> :</span> <em>{sous}</em></>}</h2>}<p>{legende}</p></figcaption>
   <button type="button" class="film-bouton" aria-label="Lancer le film">
     <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path class="lire" d="M7 4v16l13-8z" /><path class="arreter" d="M6 4h4v16H6zM14 4h4v16h-4z" /></svg>
   </button>
-</div>
+</figure>
 <script>
   const calme = matchMedia('(prefers-reduced-motion: reduce)').matches;
   document.querySelectorAll<HTMLElement>('.film').forEach((film) => {

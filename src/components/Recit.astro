@@ -14,7 +14,7 @@ import recits from '../data/recits.json';
 import traversees from '../data/traversees.json';
 
 type F = { src: string; petit: { src: string; width: number }; w: number; h: number; alt: string; legende: string };
-type Bloc = { t: string; p?: string[]; x?: string; photo?: F; photos?: F[]; inverse?: boolean; film?: { src: string; petit: string; affiche: string; w: number; h: number; alt: string; legende: string } };
+type Bloc = { t: string; p?: string[]; x?: string; photo?: F; photos?: F[]; inverse?: boolean; film?: { src: string; vertical: string; alt: string; legende: string; titre?: string; sous?: string } };
 interface R { traversee: string | null; sur: string; nom: string; sous: string; cles: string; titre: string; description: string; hero: F | null; ogimage?: string; parois?: string[][]; blocs: Bloc[]; galerie: F[]; parties?: { titre: string; dates: string; jours: { date: string; titre: string; photos: F[] }[] }[]; credit: string; lien_film?: string; texte_film?: string; rubrique?: 'voyages' | 'voies' | 'traversees'; citation?: string; suite?: { href: string; nom: string; sous: string } }
 interface Props { slug: string }
 const r = (recits as unknown as Record<string, R>)[Astro.props.slug];
@@ -44,7 +44,7 @@ const large = '(min-width:1300px) 1200px, 100vw', demi = '(min-width:900px) 55vw
       : b.t === 'texte' ? <div class="xs-texte">{b.p!.map((x, j) => <p class:list={{ 'xs-entree': i === premier && i < 2 && j === 0 && x.length < 480 && r.blocs[0].t !== 'dialogue' }}>{t(x)}</p>)}</div>
       : b.t === 'duo' ? <div class:list={['xs-duo', { inverse: b.inverse }]}><div>{b.p!.map((x) => <p>{t(x)}</p>)}</div><figure style={b.photo!.w < 700 ? `max-width:${b.photo!.w}px` : undefined}><Photo {...b.photo!} sizes={demi} /><Legende texte={b.photo!.legende && t(b.photo!.legende)} src={b.photo!.src} /></figure></div>
       : b.t === 'paire' ? <div class="xs-paire">{b.photos!.map((f) => <figure style={`--r:${f.w / f.h}`}><Photo {...f} sizes={demi} /><Legende texte={f.legende && t(f.legende)} src={f.src} /></figure>)}</div>
-      : b.t === 'film' ? <figure class="xs-large"><Film {...b.film!} /><figcaption>{t(b.film!.legende)}</figcaption></figure>
+      : b.t === 'film' ? <Film {...b.film!} legende={t(b.film!.legende)} />
       : b.t === 'large' ? <figure class="xs-large"><Photo {...b.photo!} sizes={large} /><Legende texte={b.photo!.legende && t(b.photo!.legende)} src={b.photo!.src} /></figure>
       : <section class="xs-carte nuit" aria-label="La traversée, paroi par paroi"><div>
           {fiche && <Dessin nom={`traversees/${fiche.slug}`} />}
