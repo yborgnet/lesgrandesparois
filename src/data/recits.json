@@ -6361,6 +6361,60 @@
     }
    },
    {
+    "t": "paroi",
+    "x": "Deux lignes",
+    "photo": {
+     "src": "/photos/chili-2019/chili-2019-paroi-des-deux-ouvertures-g.webp",
+     "petit": {
+      "src": "/photos/chili-2019/chili-2019-paroi-des-deux-ouvertures-p.webp",
+      "width": 1400
+     },
+     "w": 2560,
+     "h": 1707,
+     "alt": "Paroi volcanique du Marmolejo vue du camp, avec le tracé de Fashion Luis à gauche et de Couleur café à droite",
+     "vb": [
+      2700,
+      1800
+     ],
+     "traces": [
+      {
+       "d": "M1273 867C1267 861 1247 839 1233 830C1219 821 1203 817 1190 813C1177 810 1159 809 1153 808",
+       "tirets": true
+      },
+      {
+       "d": "M1273 867C1286 867 1321 868 1347 867C1372 866 1400 864 1427 860C1453 856 1484 852 1507 843C1529 835 1555 823 1563 810C1572 797 1558 774 1557 767",
+       "tirets": true,
+       "ton": 2
+      },
+      {
+       "d": "M1388 1157C1386 1148 1379 1122 1373 1107C1368 1092 1361 1081 1357 1067C1352 1052 1352 1034 1347 1020C1341 1006 1332 994 1325 980C1319 966 1311 947 1307 933C1302 920 1302 911 1297 900C1291 889 1277 872 1273 867"
+      },
+      {
+       "d": "M1153 808C1152 798 1149 767 1148 747C1147 726 1149 708 1148 687C1147 666 1145 643 1144 620C1143 597 1142 571 1141 547C1140 523 1138 488 1137 477"
+      },
+      {
+       "d": "M1557 767C1555 758 1551 732 1548 713C1545 694 1539 673 1537 653C1534 633 1537 611 1533 593C1530 576 1523 561 1517 547C1511 533 1500 516 1497 510",
+       "ton": 2
+      }
+     ],
+     "reperes": [
+      {
+       "x": 1110,
+       "y": 290,
+       "texte": "Fashion Luis",
+       "sous": "400 m, 6"
+      },
+      {
+       "x": 1480,
+       "y": 290,
+       "texte": "Couleur café",
+       "sous": "400 m, 6+"
+      }
+     ]
+    },
+    "legende": "La paroi vue du camp. En trait plein, la glace ; en pointillé, les passages en neige, tracé indicatif."
+   },
+   {
     "t": "titre",
     "x": "Fashion Luis"
    },
@@ -6540,6 +6594,132 @@
      "Reste la redescente épique du camp en pulka et le festoiement de cette semaine de camp reculé.",
      "Nous repartons bien trop vite de ce pays attachant, deux mois avant qu’il ne s’embrase et que la population ne descende dans la rue pour dénoncer les inégalités et l’augmentation du prix des services publics (notamment transports en commun), héritage du régime de Pinochet et de la plongée du pays dans un libéralisme agressif, laissant de côté les moins favorisés. Des manifestations réprimées, parfois avec violence, telles que le traduisent les photos que nous envoie Diego Saez, notre chauffeur, photographe et aujourd’hui guide UIAGM."
     ]
+   },
+   {
+    "t": "topo",
+    "x": "Le topo",
+    "intro": "Deux cascades de glace noire sur les flancs du Marmolejo, dans le Cajón del Maipo. Camp à plus de 3500 m, haut des voies au-dessus de 4000 m.",
+    "voies": [
+     {
+      "nom": "Fashion Luis",
+      "cle": "400 m, 6",
+      "date": "4 août 2019",
+      "qui": "Lara Amoros, Yann Borgnet et Bruno Sourzac",
+      "photo": {
+       "src": "/photos/chili-2019/chili-2019-coulee-de-glace-dans-le-rocher-brun-g.webp",
+       "petit": {
+        "src": "/photos/chili-2019/chili-2019-coulee-de-glace-dans-le-rocher-brun-p.webp",
+        "width": 800
+       },
+       "w": 1201,
+       "h": 1710,
+       "alt": "Le mur de Fashion Luis, tracé",
+       "vb": [
+        1201,
+        1710
+       ],
+       "traces": [
+        {
+         "d": "M608 1580C624 1552 679 1467 703 1412C727 1357 737 1306 754 1251C771 1196 785 1135 806 1082C826 1030 855 981 879 936C902 891 938 852 948 811C957 771 943 733 937 694C932 655 920 614 915 577C911 540 909 489 908 472"
+        }
+       ],
+       "reperes": [
+        {
+         "x": 703,
+         "y": 1412,
+         "texte": "4",
+         "rond": true
+        },
+        {
+         "x": 937,
+         "y": 694,
+         "texte": "5",
+         "rond": true
+        }
+       ]
+      },
+      "passages": [
+       [
+        "Le couloir d’attaque",
+        "Traversée en terrain foireux et exposé, puis un premier mur de glace balayé par les spindrifts."
+       ],
+       [
+        "Deuxième longueur",
+        "La glace devient subitement noire."
+       ],
+       [
+        "La pente",
+        "Longue pente de neige jusqu’au pied du mur."
+       ],
+       [
+        "Le mur, première longueur",
+        "Une cascade raide, par endroits déversante."
+       ],
+       [
+        "Le mur, deuxième longueur",
+        "La zone médiane est fissurée et moins bien formée."
+       ]
+      ],
+      "descente": "En rappel."
+     },
+     {
+      "nom": "Couleur café",
+      "cle": "400 m, 6+",
+      "date": "5 août 2019",
+      "qui": "Lara Amoros, Yann Borgnet et Bruno Sourzac",
+      "photo": {
+       "src": "/photos/chili-2019/chili-2019-glace-et-rocher-du-marmolejo-g.webp",
+       "petit": {
+        "src": "/photos/chili-2019/chili-2019-glace-et-rocher-du-marmolejo-p.webp",
+        "width": 800
+       },
+       "w": 1200,
+       "h": 1710,
+       "alt": "Le mur de Couleur café, tracé",
+       "vb": [
+        1200,
+        1710
+       ],
+       "traces": [
+        {
+         "d": "M659 1649C651 1622 631 1551 615 1488C598 1424 575 1333 560 1267C546 1201 536 1143 527 1091C517 1040 503 1006 505 959C506 913 532 859 537 813C542 766 542 722 537 681C532 639 510 602 508 563C505 525 520 468 522 449",
+         "ton": 2
+        }
+       ],
+       "reperes": [
+        {
+         "x": 560,
+         "y": 1267,
+         "texte": "2",
+         "rond": true,
+         "ton": 2
+        },
+        {
+         "x": 537,
+         "y": 681,
+         "texte": "3",
+         "rond": true,
+         "ton": 2
+        }
+       ]
+      },
+      "passages": [
+       [
+        "Le ressaut",
+        "Un ressaut en glace bleue, « normale »."
+       ],
+       [
+        "La longueur étrange",
+        "Des glaçons classiques et des pieuvres de glace sédimentée."
+       ],
+       [
+        "Le mur",
+        "Escalade déversante et en trois dimensions, sur une glace fossile et sombre."
+       ]
+      ]
+     }
+    ],
+    "note": "Tracés relevés sur les photos et passages tirés du récit. Les longueurs n’ont pas été cotées une à une. La glace change d’une année à l’autre."
    }
   ],
   "galerie": [
