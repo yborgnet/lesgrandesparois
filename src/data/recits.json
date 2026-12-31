@@ -3454,15 +3454,15 @@
    {
     "t": "large",
     "photo": {
-     "src": "/photos/tchad-ennedi-2017/tchad-2017-guelta-d-archei-dromadaires-et-anes-ennedi-g.webp",
+     "src": "/photos/tchad-ennedi-2017/tchad-2017-arrivee-a-la-guelta-d-archei-ennedi-g.webp",
      "petit": {
-      "src": "/photos/tchad-ennedi-2017/tchad-2017-guelta-d-archei-dromadaires-et-anes-ennedi-p.webp",
+      "src": "/photos/tchad-ennedi-2017/tchad-2017-arrivee-a-la-guelta-d-archei-ennedi-p.webp",
       "width": 800
      },
      "w": 2048,
      "h": 1365,
-     "alt": "Dromadaires et ânes au bord de l’eau, Guelta d’Archeï, Ennedi, Tchad",
-     "legende": "La Guelta d’Archeï."
+     "alt": "La grande paroi de la Guelta d’Archeï, à l’arrivée, Ennedi, Tchad",
+     "legende": "L’arrivée à la Guelta d’Archeï."
     }
    },
    {
@@ -3696,22 +3696,20 @@
     ]
    },
    {
-    "t": "large",
+    "t": "ouverture",
+    "x": "La Guelta d’Archeï",
+    "cadre": "78%",
     "photo": {
-     "src": "/photos/tchad-ennedi-2017/tchad-2017-arrivee-a-la-guelta-d-archei-ennedi-g.webp",
+     "src": "/photos/tchad-ennedi-2017/tchad-2017-guelta-d-archei-dromadaires-et-anes-ennedi-g.webp",
      "petit": {
-      "src": "/photos/tchad-ennedi-2017/tchad-2017-arrivee-a-la-guelta-d-archei-ennedi-p.webp",
+      "src": "/photos/tchad-ennedi-2017/tchad-2017-guelta-d-archei-dromadaires-et-anes-ennedi-p.webp",
       "width": 800
      },
      "w": 2048,
      "h": 1365,
-     "alt": "La grande paroi de la Guelta d’Archeï, à l’arrivée, Ennedi, Tchad",
-     "legende": ""
+     "alt": "Dromadaires et ânes au bord de l’eau, Guelta d’Archeï, Ennedi, Tchad",
+     "legende": "Dromadaires et ânes au bord de l’eau, au pied des parois."
     }
-   },
-   {
-    "t": "titre",
-    "x": "Les parois de la Guelta d’Archeï"
    },
    {
     "t": "texte",

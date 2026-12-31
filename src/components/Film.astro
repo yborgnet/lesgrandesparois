@@ -17,7 +17,7 @@ const affiche = (f: string) => `url(${lien(f.replace('.mp4', '.webp'))})`;
 </figure>
 <script>
   const calme = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  document.querySelectorAll<HTMLElement>('.film').forEach((film) => {
+  document.querySelectorAll<HTMLElement>('.film:has(video)').forEach((film) => {
     const v = film.querySelector('video')!, b = film.querySelector('button')!;
     v.muted = true;
     let voulu = !calme, visible = false;

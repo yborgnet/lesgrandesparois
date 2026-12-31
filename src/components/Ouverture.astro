@@ -1,0 +1,12 @@
+---
+/** Photo plein écran avec le titre du chapitre dessus. Même présentation que Film.astro. */
+import { lien } from '../data/site';
+import { autre } from '../data/credits';
+interface Props { src: string; petit: { src: string; width: number }; w: number; h: number; alt: string; titre: string; legende?: string; cadre?: string }
+const { src, petit, w, h, alt, titre, legende, cadre = '50%' } = Astro.props;
+const c = autre(src);
+---
+<figure class="film ouverture-photo">
+  <img src={lien(src)} srcset={`${lien(petit.src)} ${petit.width}w, ${lien(src)} ${w}w`} sizes="(max-aspect-ratio:3/2) 150vh, 100vw" width={w} height={h} alt={alt} style={`object-position:${cadre} 50%`} loading="lazy" decoding="async" />
+  <figcaption><h2>{titre}</h2>{(legende || c) && <p>{legende}{legende && c && ' '}{c && <span class="auteur">© {c}</span>}</p>}</figcaption>
+</figure>
