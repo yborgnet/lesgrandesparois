@@ -1,0 +1,76 @@
+---
+import Page from '../layouts/Page.astro';
+import EnTete from './EnTete.astro';
+import { groupes, textes } from '../data/checklist-glace';
+import { lien, liens } from '../data/site';
+interface Props { langue: 'fr' | 'en' }
+const { langue } = Astro.props;
+const n = langue === 'fr' ? 0 : 1;
+const autre = lien(langue === 'fr' ? 'en/checklists/ice-climbing/' : 'checklists/cascade-de-glace/');
+---
+<Page titre={`${textes.titre[n]}, ${textes.sur[n].toLowerCase()}, Les Grandes Parois`} description={textes.description[n]} langue={langue} autreLangue={autre}>
+  <EnTete />
+  <main class="bloc check">
+    <p class="check-haut"><span class="sur">{textes.sur[n]}</span><a class="fleche" href={autre} hreflang={langue === 'fr' ? 'en' : 'fr'} lang={langue === 'fr' ? 'en' : 'fr'}>{textes.autre[n]}</a></p>
+    <h1 class="h">{textes.titre[n]}</h1>
+    <p class="chapeau">{textes.chapeau[n]}</p>
+    <p class="note" data-aide hidden>{textes.aide[n]}</p>
+    {groupes.map((g) => (
+      <section>
+        <h2>{g.titre[n]}</h2>
+        {g.note && <p class="note">{g.note[n]}</p>}
+        <ul>
+          {g.lignes.map((l) => (
+            <li><label><input type="checkbox" id={l.id} /><span><b>{l.nom[n]}</b>{l.note && <i>{l.note[n]}</i>}</span></label></li>
+          ))}
+        </ul>
+      </section>
+    ))}
+    <button type="button" class="fleche" data-effacer hidden>{textes.effacer[n]}</button>
+    <section>
+      <h2>{textes.guide[n]}</h2>
+      <p>{textes.guideTexte[n]}</p>
+    </section>
+    <section>
+      <h2>{textes.manque[n]}</h2>
+      <p><a class="fleche" href={liens.whatsapp}>{textes.whatsapp[n]}</a></p>
+    </section>
+  </main>
+</Page>
+<script>
+  // Les coches restent dans le navigateur, communes aux deux langues.
+  const cle = 'checklist-glace';
+  const cases = [...document.querySelectorAll<HTMLInputElement>('.check input')];
+  const effacer = document.querySelector<HTMLButtonElement>('[data-effacer]')!;
+  let memoire = true;
+  try {
+    const faits: string[] = JSON.parse(localStorage.getItem(cle) || '[]');
+    cases.forEach((c) => { c.checked = faits.includes(c.id); });
+  } catch { memoire = false; }
+  document.querySelector<HTMLElement>('[data-aide]')!.hidden = !memoire;
+  const garder = () => {
+    const faits = cases.filter((c) => c.checked).map((c) => c.id);
+    effacer.hidden = faits.length === 0;
+    try { localStorage.setItem(cle, JSON.stringify(faits)); } catch { /* navigation privée */ }
+  };
+  effacer.hidden = !cases.some((c) => c.checked);
+  cases.forEach((c) => c.addEventListener('change', garder));
+  effacer.addEventListener('click', () => { cases.forEach((c) => { c.checked = false; }); garder(); });
+</script>
+<style>
+  .check{max-width:calc(720px + 2*var(--marge));padding-top:32px}
+  .check-haut{display:flex;justify-content:space-between;align-items:baseline;gap:16px;margin-bottom:20px}
+  .check>.chapeau{margin:18px 0 12px}
+  .check section{margin-top:44px}
+  .check h2{font-size:24px;letter-spacing:-.03em;margin-bottom:10px}
+  .check section>.note{margin-bottom:14px}
+  .check ul{border-top:1px solid var(--texte)}
+  .check li{border-bottom:1px solid var(--filet)}
+  .check label{display:flex;gap:14px;padding:14px 0;cursor:pointer}
+  .check input{flex:none;width:22px;height:22px;margin:1px 0 0;accent-color:var(--rouille)}
+  .check b{display:block;font-weight:600}
+  .check li i{display:block;font-style:normal;font-size:14px;color:var(--discret)}
+  .check input:checked+span b{text-decoration:line-through;color:var(--discret)}
+  .check button{margin-top:28px;padding:10px 0;border:0;background:none;font:600 16px Manrope,sans-serif;cursor:pointer}
+  .check button[hidden]{display:none}
+</style>
