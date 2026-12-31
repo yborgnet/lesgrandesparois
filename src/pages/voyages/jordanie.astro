@@ -1,0 +1,127 @@
+---
+// Jordanie, automne 2027 : un départ, deux programmes. Voies, longueurs et cotations reprises du récit de 2016 (jordanie-wadi-rum-2016), Muezzin et Hiker’s Road d’après les topos.
+import Page from '../../layouts/Page.astro';
+import EnTete from '../../components/EnTete.astro';
+import Photo from '../../components/Photo.astro';
+import Portfolio from '../../components/Portfolio.astro';
+import Visionneuse from '../../components/Visionneuse.astro';
+import { lien, liens } from '../../data/site';
+
+const D = '/photos/jordanie-2016/jordanie-2016-';
+const ph = (nom: string, alt: string, h = 1365, w = 2048) => ({ src: `${D}${nom}-g.webp`, petit: { src: `${D}${nom}-p.webp`, width: w > h ? 800 : 533 }, alt, w, h });
+const photos = {
+  hero: ph('grimpeuse-face-au-jebel-rum', 'Grimpeuse au-dessus du village de Rum, face au Jebel Rum', 1366),
+  decouverte: ph('opposition-dans-le-gres-orange', 'Grimpeur en opposition dans une fissure de grès orange', 1538),
+  expert: ph('traversee-dans-une-grande-paroi', 'Grimpeur minuscule au milieu d’une grande paroi de grès', 1538),
+  the: ph('feu-et-theiere-la-nuit', 'Deux jeunes Bédouins autour du feu et de la théière, la nuit'),
+};
+const galerie = [
+  ph('village-de-rum-a-la-tombee-du-jour', 'Le village de Rum vu d’en haut, à la tombée du jour', 1152),
+  ph('grimpeuse-dans-le-gres', 'Grimpeuse souriante dans un mur de grès', 1366),
+  ph('grimpeuse-dans-une-fissure', 'Grimpeuse dans une fissure, le pied de la paroi loin en dessous', 2048, 1366),
+  ph('grande-fissure-verticale', 'Un grimpeur minuscule dans une fissure qui fend toute la paroi', 1538),
+  ph('approche-dans-les-canyons', 'Approche dans les canyons de grès'),
+  ph('relais-avec-un-guide-du-desert', 'Une grimpeuse et un grimpeur bédouin rient au relais', 2048, 1366),
+  ph('the-dans-le-desert', 'Préparation du thé sur un feu de brindilles, devant une tente bédouine'),
+  ph('au-sommet-au-dessus-du-desert', 'Au sommet, le désert à perte de vue'),
+  ph('grimpeuse-au-dessus-du-sable-rouge', 'Grimpeuse au-dessus du sable rouge', 1366),
+  ph('descente-dans-un-couloir-de-gres', 'Descente dans un couloir de grès', 2048, 1366),
+  ph('desert-et-massifs-du-wadi-rum', 'Massifs de grès et désert du Wadi Rum dans la lumière du soir'),
+  ph('marche-pieds-nus-sur-les-domes', 'Marche pieds nus sur les dômes, corde autour du cou', 1366),
+];
+const infos = [
+  ['Destination', 'Wadi Rum, sud de la Jordanie'],
+  ['Quand', 'Du vendredi 29 octobre au samedi 6 novembre 2027, dates à confirmer avec les vols'],
+  ['Durée', '9 jours, dont 6 de grimpe'],
+  ['Groupe', '2 grimpeurs maximum, avec le guide'],
+  ['Style', 'Terrain d’aventure sur grès, fissures, coinceurs et lunules'],
+  ['Hébergement', 'Chez l’habitant au village de Rum, une nuit dans le désert, une nuit à Amman à l’aller et au retour'],
+  ['Accès', 'Vol Genève-Amman, puis environ 4 h de route, de jour'],
+];
+const formules = [
+  { id: 'decouverte', nom: 'Découverte', prix: '4 750 €', sous: 'Les belles fissures classiques', photo: photos.decouverte,
+    niveau: '6a minimum en second, et une première expérience de la grande voie',
+    texte: 'De magnifiques lignes de fissures, qui se descendent en rappel sur des relais solides. De quoi passer de belles journées de grimpe sans se mettre la pression, pour la beauté du geste.',
+    voies: [['Goldfinger', 'Jebel Rum', '100 m', '6a'], ['The Beauty', 'Jebel Um Ejil', '150 m', '6a'], ['Merlin’s Wand', 'Barrah', '150 m', '6a+'], ['Les Rumeurs de la pluie', 'Barrah', '150 m', '5c'], ['Inferno', 'Jebel Rum', '150 m', '6b'], ['Lionheart', 'Abu Aina', '350 m', '6b']],
+    jours: ['Vol Genève-Amman', 'Route vers Rum, Goldfinger dans l’après-midi', 'The Beauty, par les canyons du massif Ishrin', 'Merlin’s Wand, nuit dans le canyon de Barrah', 'Les Rumeurs de la pluie, retour à Rum', 'Inferno, à deux pas du village', 'Lionheart, la grande ligne de fissures d’Abu Aina', 'Matinée libre, route vers Amman', 'Vol Amman-Genève'],
+  },
+  { id: 'expert', nom: 'Expert', prix: '4 950 €', sous: 'Sur les traces d’Albert Precht', photo: photos.expert,
+    niveau: '6c en second, à l’aise en fissure, endurance pour des journées qui commencent avant l’aube',
+    texte: 'Des voies longues, dépourvues d’équipement, dans d’impressionnantes faces, avec des descentes interminables et complexes. L’Autrichien Albert Precht les a ouvertes à la journée et sans un spit, avec Wolfgang Haupolter.',
+    voies: [['Hiker’s Road', 'Nassrani Nord', '500 m', 'V UIAA'], ['No way for Ibex', 'Abu Judaidah', '500 m', '6b'], ['Muezzin', 'Nassrani Nord', '15 longueurs', '6c'], ['Rock Fascination', 'Jebel Kharazeh, en alternative', '500 m', '6b'], ['Jolly Joker', 'Nassrani Nord, si tout roule parfaitement', '450 m', '6c']],
+    jours: ['Vol Genève-Amman', 'Route vers Rum, Goldfinger ou Inferno dans l’après-midi', 'Hiker’s Road, première grande face et première descente', 'Merlin’s Wand, nuit dans le canyon de Barrah', 'No way for Ibex', 'Voie courte et préparation du matériel', 'Muezzin ou Rock Fascination', 'Matinée libre, route vers Amman', 'Vol Amman-Genève'],
+  },
+];
+---
+<Page titre="Jordanie, grandes voies au Wadi Rum, automne 2027, Les Grandes Parois" description="Voyage d’escalade au Wadi Rum à l’automne 2027 : 9 jours, vol compris, deux programmes, découverte ou expert sur les voies d’Albert Precht. 2 grimpeurs maximum, avec Yann Borgnet, guide UIAGM." image={photos.hero.src}>
+  <div class="hero nuit">
+    <Photo {...photos.hero} zoom={false} class="hero-photo" />
+    <EnTete actif="voyages" />
+    <div class="hero-texte">
+      <p class="sur">VOYAGE, AUTOMNE 2027</p>
+      <h1>Jordanie</h1>
+      <p class="chapeau">Grandes voies au Wadi Rum</p>
+      <ul class="cles"><li><b>9 jours</b>, 6 de grimpe</li><li><b>2</b> programmes, découverte ou expert</li><li><b>2</b> grimpeurs maximum</li><li>vol compris</li></ul>
+      <p class="hero-liens"><a class="bouton plein" href={liens.whatsapp}>En parler sur WhatsApp</a><a class="bouton" href="#formules">Voir les programmes</a></p>
+    </div>
+  </div>
+  <main>
+    <section class="trav-intro">
+      <div class="intro-textes"><p>Le dépaysement du désert, l’accueil du peuple bédouin et un potentiel extraordinaire pour l’escalade.</p><p>Neuf jours au village de Rum et dans le désert, avec deux façons d’y grimper : les fissures classiques, ou les grandes faces d’Albert Precht.</p></div>
+      <aside><h2>Les voies se choisissent sur place</h2><p>Les programmes sont indicatifs. Chaleur, vent, état du rocher et rythme de la cordée décident. Le grès mouillé devient fragile : après une pluie, on attend qu’il sèche.</p></aside>
+    </section>
+    <section class="bloc suite deux"><h2>En bref</h2><dl>{infos.map(([a, b]) => <div><dt>{a}</dt><dd>{b}</dd></div>)}</dl></section>
+    <section class="camps" id="formules">
+      <div class="bloc"><h2>Deux programmes</h2><p class="chapeau">Un seul départ. La première cordée inscrite choisit le sien.</p></div>
+      {formules.map((f) => (
+        <article class="camp" id={f.id}>
+          <div class="camp-images"><Photo {...f.photo} sizes="(min-width:900px) 45vw, 100vw" /></div>
+          <div class="camp-texte">
+            <p class="jour">{f.sous}</p><h3>{f.nom}</h3><p class="prix"><b>{f.prix}</b> par personne, vol compris</p><p>{f.texte}</p><p class="fiche">{f.niveau}.</p>
+            <ul class="lignes">{f.voies.map(([a, b, m, g]) => <li><p><b>{a}</b><span>{b}</span></p><p><b>{g}</b><span>{m}</span></p></li>)}</ul>
+          </div>
+          <div class="programme"><h4>Programme indicatif</h4><ol>{f.jours.map((j) => <li>{j}</li>)}</ol></div>
+        </article>
+      ))}
+    </section>
+    <section class="bloc deux" id="budget">
+      <div><h2>Prix et inscription</h2><p class="chapeau">Un prix par personne, à deux participants.</p></div>
+      <div>
+        <dl>
+          <div><dt>Compris</dt><dd>Vols depuis Genève, encadrement par un guide UIAGM, transferts et 4x4, pension complète à Rum, nuits et repas à Amman, matériel collectif.</dd></div>
+          <div><dt>Non compris</dt><dd>Jordan Pass (entrée dans le pays, Wadi Rum et Pétra), assurance assistance, rapatriement et annulation, boissons, pourboires et matériel personnel.</dd></div>
+          <div><dt>Inscription</dt><dd>Ce voyage est vendu par l’agence Les Matins du Monde, selon ses conditions. Je l’encadre. Écrivez-moi pour prendre une option, sans engagement.</dd></div>
+        </dl>
+        <p><b>Le départ sera confirmé en juin 2027.</b> La situation régionale demande de la prudence : fin 2026, le ministère des Affaires étrangères déconseille, sauf raison impérative, Aqaba et ses environs. Le voyage n’aura lieu que si le Wadi Rum est clairement hors des zones déconseillées. <a href="https://www.diplomatie.gouv.fr/fr/information-par-pays/jordanie/conseils-aux-voyageurs-securite">Conseils aux voyageurs</a></p>
+        <p class="note">Prix indicatifs, calculés avec les tarifs aériens connus fin 2026. Ils peuvent évoluer jusqu’à l’inscription.</p>
+      </div>
+    </section>
+    <section class="bloc suite prochain">
+      <a class="photo" href={lien('voyages/jordanie-wadi-rum-2016/')} aria-label="Lire le récit de 2016"><Photo {...photos.the} zoom={false} sizes="(min-width:900px) 55vw, 100vw" /></a>
+      <div><h2>Trois semaines en 2016</h2><p class="chapeau">Bien plus qu’un simple trip de grimpe, nous avons vécu un vrai voyage.</p><a class="fleche" href={lien('voyages/jordanie-wadi-rum-2016/')}>Lire le récit →</a></div>
+    </section>
+  </main>
+  <Portfolio photos={galerie} note="Jordanie, 2016" />
+  <footer class="trav-fin nuit">
+    <div><h2>Envie d’en parler ?</h2><p class="chapeau">Votre niveau, vos envies, et on choisit ensemble le bon programme.</p><p class="boutons"><a class="bouton plein" href={liens.whatsapp}>Écrire sur WhatsApp</a><a class="bouton" href={liens.lettre}>Recevoir la lettre</a></p></div>
+    <nav aria-label="Suite"><a class="suivante" href={lien('voyages/sardaigne/')}>Sardaigne <i>→</i><span>L’autre voyage de l’automne 2027</span></a><a href={lien('#voyages')}>Tous les voyages</a><a href={lien('mentions-legales/')}>Mentions légales</a></nav>
+    <p class="mention">Longueurs et cotations indicatives. Elles ne remplacent pas un topo.</p>
+  </footer>
+  <Visionneuse />
+</Page>
+<style>
+  .prix b{margin-right:6px;font-size:30px;font-weight:600;letter-spacing:-.03em}
+  .programme{border-top:1px solid var(--texte);padding-top:20px}
+  .programme h4{margin:0 0 6px;font-size:17px;font-weight:600}
+  .programme ol{list-style:none;margin:0;padding:0;counter-reset:j}
+  .programme li{counter-increment:j;display:grid;grid-template-columns:64px 1fr;padding:12px 0;border-bottom:1px solid var(--filet)}
+  .programme li::before{content:'Jour ' counter(j);font-weight:600;color:var(--accent)}
+  #budget a{text-decoration:underline;text-underline-offset:3px}
+  @media (min-width:900px){
+    .prix b{font-size:40px}
+    .programme{grid-column:1/-1;order:3}
+    .programme h4{font-size:20px;margin-bottom:12px}
+    .programme ol{columns:2;column-gap:clamp(48px,6vw,88px)}
+    .programme li{break-inside:avoid;grid-template-columns:80px 1fr;font-size:18px}
+  }
+</style>

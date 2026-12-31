@@ -6,6 +6,7 @@ import Contact from '../components/Contact.astro';
 import Photo from '../components/Photo.astro';
 import { lien, liens } from '../data/site';
 const destinations = ['Sardaigne', 'Jordanie', 'Mauritanie', 'Tchad', 'Verdon', 'Calanques', 'Espagne', 'Maroc', 'États-Unis', 'Chamonix', 'Dolomites'];
+const pages: Record<string, string> = { Sardaigne: 'voyages/sardaigne/', Jordanie: 'voyages/jordanie/' };
 const niveau = [
   ['Cotation', '6a minimum en second, et encore à l’aise à la dixième longueur. Certains voyages demandent plus, c’est précisé à chaque fois.'],
   ['Engagement', 'En grande voie, il ne faut jamais négliger la descente ! En rappel ou à pied, parfois de vraies courses d’alpi !'],
@@ -27,12 +28,16 @@ const niveau = [
     <section class="parois nuit" id="voyages">
       <Dessin nom="accueil/parois" class="fond" />
       <div class="parois-titre"><h2>Voyages</h2><p>Des Alpes aux déserts, la Méditerranée comme centre de gravité.</p></div>
-      <ul>{destinations.map((d) => <li>{d === 'Sardaigne' ? <a href={lien('voyages/sardaigne/')}>{d} →</a> : d}</li>)}<li class="venir">À venir</li></ul>
+      <ul>{destinations.map((d) => <li>{pages[d] ? <a href={lien(pages[d])}>{d} →</a> : d}</li>)}<li class="venir">À venir</li></ul>
       <a class="zone" href={lien('voyages/sardaigne/')} aria-label="Voyage en Sardaigne" tabindex="-1"></a>
     </section>
     <section class="bloc prochain" id="prochain-voyage">
       <a class="photo" href={lien('voyages/sardaigne/')} aria-label="Voyage en Sardaigne, automne 2027"><Photo src="/photos/sardaigne/pedra-longa-escalade-au-bord-de-la-mer-1600.jpg" petit={{ src: '/photos/sardaigne/pedra-longa-escalade-au-bord-de-la-mer-800.jpg', width: 800 }} alt="Grimpeuse à Pedra Longa, la mer juste en dessous" w={1600} h={900} zoom={false} sizes="(min-width:900px) 55vw, 100vw" /></a>
-      <div><p class="sur">PROCHAIN VOYAGE, AUTOMNE 2027</p><h2>Sardaigne</h2><p class="chapeau">Grandes voies entre mer et Supramonte.</p><p class="fiche">8 jours, trois camps de base, deux grimpeurs maximum.<br />Voies autour de 6b, 6c.</p><a class="fleche" href={lien('voyages/sardaigne/')}>Voir le voyage →</a></div>
+      <div><p class="sur">AUTOMNE 2027</p><h2>Sardaigne</h2><p class="chapeau">Grandes voies entre mer et Supramonte.</p><p class="fiche">8 jours, trois camps de base, deux grimpeurs maximum.<br />Voies autour de 6b, 6c.</p><a class="fleche" href={lien('voyages/sardaigne/')}>Voir le voyage →</a></div>
+    </section>
+    <section class="bloc suite prochain" id="jordanie">
+      <a class="photo" href={lien('voyages/jordanie/')} aria-label="Voyage en Jordanie, automne 2027"><Photo src="/photos/jordanie-2016/jordanie-2016-grimpeuse-face-au-jebel-rum-g.webp" petit={{ src: '/photos/jordanie-2016/jordanie-2016-grimpeuse-face-au-jebel-rum-p.webp', width: 800 }} alt="Grimpeuse au-dessus du village de Rum, face au Jebel Rum" w={2048} h={1366} zoom={false} sizes="(min-width:900px) 55vw, 100vw" /></a>
+      <div><p class="sur">AUTOMNE 2027</p><h2>Jordanie</h2><p class="chapeau">Grandes voies au Wadi Rum.</p><p class="fiche">9 jours, vol compris, deux grimpeurs maximum.<br />Découverte, les fissures classiques. Expert, les voies d’Albert Precht.</p><a class="fleche" href={lien('voyages/jordanie/')}>Voir le voyage →</a></div>
     </section>
     <section class="nuit horizon desert" id="desert">
       <div class="horizon-photo">
