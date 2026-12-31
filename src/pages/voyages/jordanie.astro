@@ -31,8 +31,8 @@ const galerie = [
 ];
 const infos = [
   ['Destination', 'Wadi Rum, sud de la Jordanie'],
-  ['Quand', 'Du vendredi 29 octobre au samedi 6 novembre 2027, dates à confirmer avec les vols'],
-  ['Durée', '9 jours, dont 6 de grimpe'],
+  ['Quand', 'Automne 2027, hors vacances de la Toussaint, dates à fixer avec les participants'],
+  ['Durée', '9 jours, 7 de grimpe dont 2 demi-journées'],
   ['Groupe', '2 grimpeurs maximum, avec le guide'],
   ['Style', 'Terrain d’aventure sur grès, fissures, coinceurs et lunules'],
   ['Hébergement', 'Chez l’habitant au village de Rum, une nuit dans le désert, une nuit à Amman à l’aller et au retour'],
@@ -43,13 +43,13 @@ const formules = [
     niveau: '6a minimum en second, et une première expérience de la grande voie',
     texte: 'De magnifiques lignes de fissures, qui se descendent en rappel sur des relais solides. De quoi passer de belles journées de grimpe sans se mettre la pression, pour la beauté du geste.',
     voies: [['Goldfinger', 'Jebel Rum', '100 m', '6a'], ['The Beauty', 'Jebel Um Ejil', '150 m', '6a'], ['Merlin’s Wand', 'Barrah', '150 m', '6a+'], ['Les Rumeurs de la pluie', 'Barrah', '150 m', '5c'], ['Inferno', 'Jebel Rum', '150 m', '6b'], ['Lionheart', 'Abu Aina', '350 m', '6b']],
-    jours: ['Vol Genève-Amman', 'Route vers Rum, Goldfinger dans l’après-midi', 'The Beauty, par les canyons du massif Ishrin', 'Merlin’s Wand, nuit dans le canyon de Barrah', 'Les Rumeurs de la pluie, retour à Rum', 'Inferno, à deux pas du village', 'Lionheart, la grande ligne de fissures d’Abu Aina', 'Matinée libre, route vers Amman', 'Vol Amman-Genève'],
+    jours: ['Vol Genève-Amman', 'Route vers Rum, Goldfinger dans l’après-midi', 'The Beauty, par les canyons du massif Ishrin', 'Merlin’s Wand, nuit dans le canyon de Barrah', 'Les Rumeurs de la pluie, retour à Rum', 'Inferno, à deux pas du village', 'Lionheart, la grande ligne de fissures d’Abu Aina', 'Dernière voie courte le matin, puis route vers Amman', 'Vol Amman-Genève'],
   },
   { id: 'expert', nom: 'Expert', prix: '4 950 €', sous: 'Sur les traces d’Albert Precht', photo: photos.expert,
     niveau: '6c en second, à l’aise en fissure, endurance pour des journées qui commencent avant l’aube',
     texte: 'Des voies longues, dépourvues d’équipement, dans d’impressionnantes faces, avec des descentes interminables et complexes. L’Autrichien Albert Precht les a ouvertes à la journée et sans un spit, avec Wolfgang Haupolter.',
     voies: [['Hiker’s Road', 'Nassrani Nord', '500 m', 'V UIAA'], ['No way for Ibex', 'Abu Judaidah', '500 m', '6b'], ['Muezzin', 'Nassrani Nord', '15 longueurs', '6c'], ['Rock Fascination', 'Jebel Kharazeh, en alternative', '500 m', '6b'], ['Jolly Joker', 'Nassrani Nord, si tout roule parfaitement', '450 m', '6c']],
-    jours: ['Vol Genève-Amman', 'Route vers Rum, Goldfinger ou Inferno dans l’après-midi', 'Hiker’s Road, première grande face et première descente', 'Merlin’s Wand, nuit dans le canyon de Barrah', 'No way for Ibex', 'Voie courte et préparation du matériel', 'Muezzin ou Rock Fascination', 'Matinée libre, route vers Amman', 'Vol Amman-Genève'],
+    jours: ['Vol Genève-Amman', 'Route vers Rum, Goldfinger ou Inferno dans l’après-midi', 'Hiker’s Road, première grande face et première descente', 'Merlin’s Wand, nuit dans le canyon de Barrah', 'No way for Ibex', 'Voie courte et préparation du matériel', 'Muezzin ou Rock Fascination', 'Dernière voie courte le matin, puis route vers Amman', 'Vol Amman-Genève'],
   },
 ];
 ---
@@ -61,7 +61,7 @@ const formules = [
       <p class="sur">VOYAGE, AUTOMNE 2027</p>
       <h1>Jordanie</h1>
       <p class="chapeau">Grandes voies au Wadi Rum</p>
-      <ul class="cles"><li><b>9 jours</b>, 6 de grimpe</li><li><b>2</b> programmes, découverte ou expert</li><li><b>2</b> grimpeurs maximum</li><li>vol compris</li></ul>
+      <ul class="cles"><li><b>9 jours</b>, 7 de grimpe dont 2 demi-journées</li><li><b>2</b> programmes, découverte ou expert</li><li><b>2</b> grimpeurs maximum</li><li>vol compris</li></ul>
       <p class="hero-liens"><a class="bouton plein" href={liens.whatsapp}>En parler sur WhatsApp</a><a class="bouton" href="#formules">Voir les programmes</a></p>
     </div>
   </div>
@@ -72,7 +72,7 @@ const formules = [
     </section>
     <section class="bloc suite deux"><h2>En bref</h2><dl>{infos.map(([a, b]) => <div><dt>{a}</dt><dd>{b}</dd></div>)}</dl></section>
     <section class="camps" id="formules">
-      <div class="bloc"><h2>Deux programmes</h2><p class="chapeau">Un seul départ. La première cordée inscrite choisit le sien.</p></div>
+      <div class="bloc"><h2>Deux programmes</h2><p class="chapeau">Les dates se fixent ensemble, et la première cordée inscrite choisit son programme.</p></div>
       {formules.map((f) => (
         <article class="camp" id={f.id}>
           <div class="camp-images"><Photo {...f.photo} sizes="(min-width:900px) 45vw, 100vw" /></div>
