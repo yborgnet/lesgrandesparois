@@ -106,3 +106,7 @@
 .xs .ouverture-photo figcaption{bottom:26%;right:var(--marge)}
 .ouverture-photo::after{inset:30% 0 0;height:auto;background:linear-gradient(transparent,rgb(0 0 0/.42) 45%,rgb(0 0 0/.1) 72%,rgb(0 0 0/.25))}
 @media (min-width:900px){.xs .ouverture-photo figcaption{bottom:23%}}
+
+/* Renvoi vers un film ou une page extérieure */
+.xr-lien{display:grid;gap:14px;justify-items:start}.xs .xr-lien h2{margin:0}.xr-lien p{font:300 21px/1.45 Newsreader,serif;margin:0;max-width:34em}
+@media (min-width:900px){.xr-lien{gap:18px}.xr-lien p{font-size:24px}}
