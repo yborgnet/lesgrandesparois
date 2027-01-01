@@ -132,3 +132,5 @@
 .xt .ton2 li i{background:#fff}
 .xt li p{margin:0;font-size:16px;line-height:1.5}.xt li b{display:block;font-weight:600}
 @media (min-width:900px){.xs .paroi-tracee h2{font-size:clamp(64px,6vw,92px)}.xt-intro{font-size:24px}.xt-voies{grid-template-columns:1fr 1fr;gap:clamp(40px,5vw,72px)}.xt h3{font-size:36px}}
+.xt-acces{margin:10px 0 0;border-bottom:1px solid var(--filet);max-width:960px}.xt-acces dt{font-weight:600}.xt-acces dd{line-height:1.5}
+@media (min-width:900px){.xt-acces>div{padding:18px 0}}
