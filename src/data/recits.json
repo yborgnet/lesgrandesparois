@@ -8030,5 +8030,947 @@
    "nom": "Marmolejo",
    "sous": "Deux mois plus tard, le Chili, encore pour Pyrenex"
   }
+ },
+ "islande-hornstrandir-2016": {
+  "traversee": null,
+  "rubrique": "voies",
+  "sur": "RÉCIT, FÉVRIER 2016",
+  "nom": "Hornstrandir",
+  "sous": "Cascades de glace au-dessus de l’océan",
+  "cles": "Fjalirfoss, Maewan et Mister Renard, jusqu’à 6/M7, avec Philippe Batoux, Lionel Daudet et Aymeric Clouet",
+  "titre": "Islande 2016 : ouvertures en cascade de glace au Hornstrandir | Yann Borgnet",
+  "description": "En février 2016, avec Philippe Batoux, Lionel Daudet et Aymeric Clouet, trois ouvertures en cascade de glace au-dessus de l’océan, dans le Hornstrandir, au nord-ouest de l’Islande.",
+  "hero": {
+   "src": "/photos/islande-2016/islande-2016-grimpeur-au-dessus-de-l-ocean-batoux-g.webp",
+   "petit": {
+    "src": "/photos/islande-2016/islande-2016-grimpeur-au-dessus-de-l-ocean-batoux-p.webp",
+    "width": 800
+   },
+   "w": 2511,
+   "h": 1674,
+   "alt": "Grimpeur en jaune et rouge dans une cascade de glace bleue au-dessus de l’océan, Hornstrandir, Islande",
+   "legende": ""
+  },
+  "ogimage": "/photos/chili-2019/chili-2019-couleur-cafe-cascade-de-glace-noire-marmolejo-g.webp",
+  "blocs": [
+   {
+    "t": "texte",
+    "p": [
+     "L’Islande, terre de tempête ! Nous le savions avant de partir, et c’est sûrement l’une des raisons qui a donné à ce voyage sa dimension aventureuse.",
+     "C’est à l’aéroport de Reykjavik que nous nous sommes tous retrouvés. Quatre alpinistes à l’appétit creusé par l’absence d’hiver - et de glace - chez nous en France : Philippe Batoux, professeur à l’ENSA, Lionel Daudet, dit Dod, infatigable aventurier, Aymeric Clouet, fin technicien, et à côté de ces grands guides, moi-même, jeunot faisant baisser la moyenne d’âge ! Nous partions sur les traces de Maewan, le grand voyage d’Erwan Le Lann, qui a conduit ici même il y a tout juste un an Dod et Aymeric. Faute de temps, ils n’avaient pu que baver depuis le voilier devant ces extraordinaires lignes gelées, véritables à-pics au-dessus d’un océan déchaîné. Cette année, l’objectif était donc de continuer l’exploration, en allégeant considérablement l’approche (Maewan était parti du Finistère !)."
+    ]
+   },
+   {
+    "t": "titre",
+    "x": "Isafjordur"
+   },
+   {
+    "t": "texte",
+    "p": [
+     "La houle, restée forte à cause d’une récente tempête, nous contraint à attendre (et grimper) deux jours autour d’Isafjordur. Nous l’apprendrons plus tard : nous cochons une première ouverture en remontant le beau canyon gelé de Valagil, un lieu prisé des touristes l’été. Nous en profitons également pour emmagasiner de la chaleur dans les nombreux bains d’eau chaude extérieurs !"
+    ]
+   },
+   {
+    "t": "paire",
+    "photos": [
+     {
+      "src": "/photos/islande-2016/islande-2016-canyon-gele-pres-d-isafjordur-clouet-g.webp",
+      "petit": {
+       "src": "/photos/islande-2016/islande-2016-canyon-gele-pres-d-isafjordur-clouet-p.webp",
+       "width": 800
+      },
+      "w": 2560,
+      "h": 1701,
+      "alt": "Grimpeur minuscule au pied d’un large mur de glace bleue près d’Isafjordur",
+      "legende": "9 février, près d’Isafjordur."
+     },
+     {
+      "src": "/photos/islande-2016/islande-2016-bateau-rouge-isafjordur-g.webp",
+      "petit": {
+       "src": "/photos/islande-2016/islande-2016-bateau-rouge-isafjordur-p.webp",
+       "width": 800
+      },
+      "w": 2276,
+      "h": 1707,
+      "alt": "Bateau rouge et blanc à quai dans le port enneigé d’Isafjordur",
+      "legende": "Le bateau pour le Hornstrandir, à Isafjordur."
+     }
+    ]
+   },
+   {
+    "t": "titre",
+    "x": "Une petite boîte orange"
+   },
+   {
+    "t": "texte",
+    "p": [
+     "Enfin, le jour J arrive, et je ne peux m’empêcher de nourrir quelques morues à proximité des parois convoitées, épisode dont je suis peu fier, et que je mettrai volontiers sur le compte d’une mer agitée ! Tels Robinson Crusoé, nous débarquons sur une plage quasi déserte. Il y a bien quelques bois flottés en provenance du Canada, mais nous préférons trouver refuge dans une petite boîte orange vive non loin de la plage. Ce sera notre camp de base.",
+     "Cet après-midi, le soleil pointe son nez, et les phoques se prélassent sur un récif à quelques mètres de nous ! Qu’ils sont patauds… rester ainsi en dehors de l’eau leur demande une énergie folle : ils ne peuvent se mouvoir qu’en bougeant lourdement leur épais corps graisseux. Repérage et organisation du camp nous occuperont tout l’après-midi. Ce soir, les lumières sont folles, et le coucher de soleil dure des heures !"
+    ]
+   },
+   {
+    "t": "large",
+    "photo": {
+     "src": "/photos/islande-2016/islande-2016-cabane-orange-g.webp",
+     "petit": {
+      "src": "/photos/islande-2016/islande-2016-cabane-orange-p.webp",
+      "width": 800
+     },
+     "w": 2014,
+     "h": 1338,
+     "alt": "Cabane orange vif posée dans la neige au bord d’une plage noire, Hornstrandir",
+     "legende": "Le camp de base."
+    }
+   },
+   {
+    "t": "paire",
+    "photos": [
+     {
+      "src": "/photos/islande-2016/islande-2016-phoques-g.webp",
+      "petit": {
+       "src": "/photos/islande-2016/islande-2016-phoques-p.webp",
+       "width": 800
+      },
+      "w": 2560,
+      "h": 1922,
+      "alt": "Trois phoques sur un récif, montagnes enneigées derrière",
+      "legende": "Les voisins."
+     },
+     {
+      "src": "/photos/islande-2016/islande-2016-dans-la-cabane-orange-clouet-g.webp",
+      "petit": {
+       "src": "/photos/islande-2016/islande-2016-dans-la-cabane-orange-clouet-p.webp",
+       "width": 800
+      },
+      "w": 2560,
+      "h": 1701,
+      "alt": "Trois alpinistes en doudoune serrés dans la cabane, un quatrième sur la couchette",
+      "legende": "12 février, dans la boîte."
+     }
+    ]
+   },
+   {
+    "t": "texte",
+    "p": [
+     "Le lendemain, la tempête de neige fait rage, et nous sommes contraints de rester enfermés dans le minuscule abri. Heureusement, tout n’est pas perdu, car le spectacle auquel nous avons assisté cette nuit vaut toutes les cascades du monde : lorsque aurore se met à danser, homme s’émerveille !"
+    ]
+   },
+   {
+    "t": "large",
+    "photo": {
+     "src": "/photos/islande-2016/islande-2016-aurore-boreale-g.webp",
+     "petit": {
+      "src": "/photos/islande-2016/islande-2016-aurore-boreale-p.webp",
+      "width": 800
+     },
+     "w": 2560,
+     "h": 1922,
+     "alt": "Aurore boréale verte au-dessus de la baie, Islande",
+     "legende": ""
+    }
+   },
+   {
+    "t": "titre",
+    "x": "Le phare du Hornbjarg"
+   },
+   {
+    "t": "texte",
+    "p": [
+     "Après une bonne journée de repos, nous décidons de partir en repérage malgré le temps toujours moyen. Le bilan du jour est très positif, et les plans s’organisent. Nous sommes allés du côté du phare du Hornbjarg, un des secteurs repérés depuis le bateau. Nous y avons non seulement vu de belles cascades, mais nous avons également trouvé un « logement ». Le confort va être sommaire, mais nous serons à l’abri. Nous décidons donc de revenir bivouaquer quelques jours ici.",
+     "Le phare est perché au sommet de raides falaises, qui s’étendent de part et d’autre, et qui sont rayées de fantastiques lignes glacées. Le contraste avec le camp de base est frappant : alors qu’ici les parois sont abruptes et dentelées, la plage là-bas descend en pente douce jusqu’à la mer, et le fjord forme un arc de cercle régulier."
+    ]
+   },
+   {
+    "t": "large",
+    "photo": {
+     "src": "/photos/islande-2016/islande-2016-phare-du-hornbjarg-g.webp",
+     "petit": {
+      "src": "/photos/islande-2016/islande-2016-phare-du-hornbjarg-p.webp",
+      "width": 800
+     },
+     "w": 2560,
+     "h": 1711,
+     "alt": "Le phare du Hornbjarg et son bâtiment blanc dans la neige, au crépuscule",
+     "legende": "Le « logement », au phare du Hornbjarg."
+    }
+   },
+   {
+    "t": "titre",
+    "x": "Fjalirfoss"
+   },
+   {
+    "t": "texte",
+    "p": [
+     "Ce dimanche matin, une parenthèse dans le gros temps semble se profiler. Encore une fois, nous sommes gâtés d’un fantastique lever de soleil. Après avoir transporté le matériel de bivouac au phare, il est temps d’aller grimper ! Soleil et glace sorbet sont de la partie pour cette première ouverture au Hornbjarg : une magnifique cascade coincée entre d’impressionnantes lames basaltiques plantées dans l’océan : « Fjalirfoss ». Les mouettes, les pingouins, la mer déchaînée, les rouleaux qui viennent s’écraser contre ces monolithes, mais quelle ambiance !"
+    ]
+   },
+   {
+    "t": "large",
+    "photo": {
+     "src": "/photos/islande-2016/islande-2016-fjalirfoss-clouet-g.webp",
+     "petit": {
+      "src": "/photos/islande-2016/islande-2016-fjalirfoss-clouet-p.webp",
+      "width": 800
+     },
+     "w": 2560,
+     "h": 1701,
+     "alt": "Grimpeur en jaune dans une immense cascade de glace bleue, Fjalirfoss, Islande",
+     "legende": "14 février, dans l’ouverture de Fjalirfoss."
+    }
+   },
+   {
+    "t": "large",
+    "photo": {
+     "src": "/photos/islande-2016/islande-2016-lames-de-basalte-g.webp",
+     "petit": {
+      "src": "/photos/islande-2016/islande-2016-lames-de-basalte-p.webp",
+      "width": 800
+     },
+     "w": 2560,
+     "h": 1711,
+     "alt": "Lame de basalte dressée au bord de l’océan, à côté d’une cascade de glace, Hornstrandir",
+     "legende": "Les lames de basalte."
+    }
+   },
+   {
+    "t": "titre",
+    "x": "Maewan et Mister Renard"
+   },
+   {
+    "t": "texte",
+    "p": [
+     "Du soleil à la tempête de neige, il n’existe ici aucune transition. Voilà ce que nous réserve le climat du cap Nord-Ouest de l’Islande. Ce matin, il neige à gros flocons, mais nous partons quand même. La cascade que nous avons repérée hier soir a l’effet d’un puissant attracteur. Pourtant, les voyants ne sont pas tous au vert. La météo prévoit un fort vent du sud, et de la neige, beaucoup de neige pour l’après-midi. Mais nous commençons à douter de la fiabilité des bulletins. Ici, le beau temps n’existe pas et tout change très vite. Alors, en partant dans le mauvais temps, tout ne peut que s’arranger !",
+     "Ce matin, je nous sens invincibles, prêts à en découdre, motivés comme jamais. Pendant que Dod et Philippe ouvrent « Mister Renard », une très belle ligne de glace non loin de la cascade de la veille, nous traversons sur des vires scabreuses peuplées de pingouins et nous nous retrouvons bientôt au pied d’une imposante cascade verticale. Départ de la plage pour quelques belles longueurs de glace raides et techniques."
+    ]
+   },
+   {
+    "t": "large",
+    "photo": {
+     "src": "/photos/islande-2016/islande-2016-au-dessus-de-la-plage-clouet-g.webp",
+     "petit": {
+      "src": "/photos/islande-2016/islande-2016-au-dessus-de-la-plage-clouet-p.webp",
+      "width": 800
+     },
+     "w": 2560,
+     "h": 1701,
+     "alt": "Grimpeur vu d’en haut dans la glace, la plage noire et les vagues sous ses pieds",
+     "legende": "15 février, départ de la plage."
+    }
+   },
+   {
+    "t": "texte",
+    "p": [
+     "Nous sommes bientôt au pied de la dernière longueur : la glace laisse la place au sombre basalte, dont la solidité nous laisse perplexes : les protections risquent d’être rares et mauvaises. Heureusement, les quelques premiers mètres sont en glace, et je peux mettre de bonnes broches. Car ensuite, ça devient un peu plus border ! J’adore ce genre de longueur où il faut être infiniment concentré. Rien n’est laissé au hasard, chaque mouvement est dosé, équilibré, réfléchi. Et il faut puiser, parfois assez loin dans les ressources mentales. Heureusement, plus je monte, plus j’ai l’impression que mes protections deviennent bonnes. Ce n’est peut-être qu’une illusion, car cette grande écaille décollée sur laquelle je m’élève paraît douteuse !",
+     "Enfin la corniche, délivrance et sensation d’avoir ouvert une très belle voie. Sur le plateau, le vent me couche par terre. Nous étions jusque-là bien protégés de ce satané vent de sud qui nous apporte pluie et redoux ! Mais à présent, je me gèle dans les fringues trempées !"
+    ]
+   },
+   {
+    "t": "paire",
+    "photos": [
+     {
+      "src": "/photos/islande-2016/islande-2016-sous-la-corniche-clouet-g.webp",
+      "petit": {
+       "src": "/photos/islande-2016/islande-2016-sous-la-corniche-clouet-p.webp",
+       "width": 800
+      },
+      "w": 2560,
+      "h": 1701,
+      "alt": "Alpiniste dans un cirque de basalte et de neige, sous la corniche",
+      "legende": "15 février, sous la corniche."
+     },
+     {
+      "src": "/photos/islande-2016/islande-2016-pingouins-g.webp",
+      "petit": {
+       "src": "/photos/islande-2016/islande-2016-pingouins-p.webp",
+       "width": 800
+      },
+      "w": 2560,
+      "h": 1707,
+      "alt": "Des pingouins sur une vire enneigée au-dessus de l’écume",
+      "legende": "Les vires peuplées de pingouins."
+     }
+    ]
+   },
+   {
+    "t": "titre",
+    "x": "150 km/h"
+   },
+   {
+    "t": "texte",
+    "p": [
+     "Le vent souffle terriblement fort cette nuit. La bâtisse est solide et les murs ne tremblent pas, mais le vacarme nous empêche de fermer l’œil. Il n’est plus question d’aller grimper, et on se demande même si l’on va pouvoir rentrer au camp de base, comme prévu… Nous l’apprendrons à notre retour à Isafjordur, le vent a soufflé toute la journée, avec des rafales avoisinant les 150 km/h. Les activités ne furent donc pas très variées : écrire, un peu, et surtout dormir. Le duvet est le seul lieu où il fait chaud !"
+    ]
+   },
+   {
+    "t": "large",
+    "photo": {
+     "src": "/photos/islande-2016/islande-2016-silhouettes-au-lever-du-soleil-g.webp",
+     "petit": {
+      "src": "/photos/islande-2016/islande-2016-silhouettes-au-lever-du-soleil-p.webp",
+      "width": 800
+     },
+     "w": 2560,
+     "h": 1701,
+     "alt": "Quatre silhouettes bras levés dans la neige devant un ciel orange",
+     "legende": "17 février, lever de soleil."
+    }
+   },
+   {
+    "t": "texte",
+    "p": [
+     "Malheureusement, nous n’aurons pas de créneau pour grimper à nouveau autour du Horn. Nous devrons prendre le bateau le surlendemain, sous peine de rester une semaine de plus coincés dans le mauvais temps. Une journée de cascade non loin d’Isafjordur, et la découverte d’un magnifique canyon au potentiel énorme près de Reykjavik clôtureront ce trip, qui fut avant tout un voyage, où la découverte, l’incertitude et les surprises furent quotidiennes.",
+     "Comme la rencontre de ce petit renard polaire le jour de notre départ du Horn : pas farouche et affamé."
+    ]
+   },
+   {
+    "t": "large",
+    "photo": {
+     "src": "/photos/islande-2016/islande-2016-renard-polaire-de-pres-g.webp",
+     "petit": {
+      "src": "/photos/islande-2016/islande-2016-renard-polaire-de-pres-p.webp",
+      "width": 800
+     },
+     "w": 2560,
+     "h": 1922,
+     "alt": "Renard polaire au pelage sombre sur une plage de galets, Islande",
+     "legende": "Mister Renard."
+    }
+   },
+   {
+    "t": "topo",
+    "x": "Le topo",
+    "intro": "Trois cascades au-dessus de la mer, autour du phare du Hornbjarg, et un canyon gelé près d’Isafjordur.",
+    "acces": [
+     [
+      "Accès",
+      "Bateau depuis Isafjordur jusqu’à la baie de Hornvik, puis à ski ou à pied vers le phare du Hornbjarg. Aucun ravitaillement sur place."
+     ],
+     [
+      "Fjalirfoss",
+      "200 m, 5+. Ouverte le 14 février 2016 par Philippe Batoux, Aymeric Clouet, Lionel Daudet et Yann Borgnet, en deux cordées."
+     ],
+     [
+      "Maewan",
+      "Jusqu’à 6/M7. Ouverte le 15 février 2016 par Aymeric Clouet et Yann Borgnet. Départ de la plage, glace raide, sortie en mixte dans le basalte."
+     ],
+     [
+      "Mister Renard",
+      "Cascade de glace voisine de Fjalirfoss. Ouverte le 15 février 2016 par Philippe Batoux et Lionel Daudet."
+     ],
+     [
+      "Valagil",
+      "Canyon gelé près d’Isafjordur, remonté en février 2016."
+     ]
+    ],
+    "voies": [],
+    "note": ""
+   }
+  ],
+  "galerie": [
+   {
+    "src": "/photos/islande-2016/islande-2016-glace-pres-d-isafjordur-clouet-g.webp",
+    "petit": {
+     "src": "/photos/islande-2016/islande-2016-glace-pres-d-isafjordur-clouet-p.webp",
+     "width": 800
+    },
+    "w": 1701,
+    "h": 2560,
+    "alt": "Grimpeur dans la glace près d’Isafjordur",
+    "legende": ""
+   },
+   {
+    "src": "/photos/islande-2016/islande-2016-glace-9-fevrier-g.webp",
+    "petit": {
+     "src": "/photos/islande-2016/islande-2016-glace-9-fevrier-p.webp",
+     "width": 800
+    },
+    "w": 2331,
+    "h": 1364,
+    "alt": "Cascade de glace, 9 février",
+    "legende": ""
+   },
+   {
+    "src": "/photos/islande-2016/islande-2016-bain-chaud-g.webp",
+    "petit": {
+     "src": "/photos/islande-2016/islande-2016-bain-chaud-p.webp",
+     "width": 800
+    },
+    "w": 2276,
+    "h": 1707,
+    "alt": "Les quatre alpinistes dans un bain d’eau chaude",
+    "legende": ""
+   },
+   {
+    "src": "/photos/islande-2016/islande-2016-grimpeur-dans-la-neige-daudet-g.webp",
+    "petit": {
+     "src": "/photos/islande-2016/islande-2016-grimpeur-dans-la-neige-daudet-p.webp",
+     "width": 800
+    },
+    "w": 2560,
+    "h": 1920,
+    "alt": "Alpiniste au casque vert dans la neige",
+    "legende": ""
+   },
+   {
+    "src": "/photos/islande-2016/islande-2016-deux-alpinistes-au-dessus-de-la-mer-batoux-g.webp",
+    "petit": {
+     "src": "/photos/islande-2016/islande-2016-deux-alpinistes-au-dessus-de-la-mer-batoux-p.webp",
+     "width": 800
+    },
+    "w": 2560,
+    "h": 1707,
+    "alt": "Deux alpinistes au-dessus de la mer",
+    "legende": ""
+   },
+   {
+    "src": "/photos/islande-2016/islande-2016-pulka-sur-la-plage-hornvik-clouet-g.webp",
+    "petit": {
+     "src": "/photos/islande-2016/islande-2016-pulka-sur-la-plage-hornvik-clouet-p.webp",
+     "width": 800
+    },
+    "w": 2560,
+    "h": 1701,
+    "alt": "Pulka tirée le long de la plage",
+    "legende": ""
+   },
+   {
+    "src": "/photos/islande-2016/islande-2016-panorama-hornvik-g.webp",
+    "petit": {
+     "src": "/photos/islande-2016/islande-2016-panorama-hornvik-p.webp",
+     "width": 800
+    },
+    "w": 2559,
+    "h": 943,
+    "alt": "Panorama de la baie, pulka dans la neige",
+    "legende": ""
+   },
+   {
+    "src": "/photos/islande-2016/islande-2016-approche-a-ski-batoux-g.webp",
+    "petit": {
+     "src": "/photos/islande-2016/islande-2016-approche-a-ski-batoux-p.webp",
+     "width": 800
+    },
+    "w": 2560,
+    "h": 1707,
+    "alt": "Approche à ski au-dessus de l’océan",
+    "legende": ""
+   },
+   {
+    "src": "/photos/islande-2016/islande-2016-aiguilles-et-plage-g.webp",
+    "petit": {
+     "src": "/photos/islande-2016/islande-2016-aiguilles-et-plage-p.webp",
+     "width": 800
+    },
+    "w": 2560,
+    "h": 1922,
+    "alt": "Aiguilles de basalte et plage",
+    "legende": ""
+   },
+   {
+    "src": "/photos/islande-2016/islande-2016-grimpeur-et-rocher-dans-les-vagues-g.webp",
+    "petit": {
+     "src": "/photos/islande-2016/islande-2016-grimpeur-et-rocher-dans-les-vagues-p.webp",
+     "width": 800
+    },
+    "w": 2560,
+    "h": 1711,
+    "alt": "Grimpeur au-dessus d’un rocher battu par les vagues",
+    "legende": ""
+   },
+   {
+    "src": "/photos/islande-2016/islande-2016-cascade-verticale-clouet-g.webp",
+    "petit": {
+     "src": "/photos/islande-2016/islande-2016-cascade-verticale-clouet-p.webp",
+     "width": 800
+    },
+    "w": 2560,
+    "h": 1707,
+    "alt": "Cascade de glace dans le basalte",
+    "legende": ""
+   },
+   {
+    "src": "/photos/islande-2016/islande-2016-cascade-15-fevrier-g.webp",
+    "petit": {
+     "src": "/photos/islande-2016/islande-2016-cascade-15-fevrier-p.webp",
+     "width": 800
+    },
+    "w": 1707,
+    "h": 2560,
+    "alt": "Grimpeur en orange dans une cascade, 15 février",
+    "legende": ""
+   },
+   {
+    "src": "/photos/islande-2016/islande-2016-tempete-g.webp",
+    "petit": {
+     "src": "/photos/islande-2016/islande-2016-tempete-p.webp",
+     "width": 800
+    },
+    "w": 2560,
+    "h": 1707,
+    "alt": "Clôture dans la tempête",
+    "legende": ""
+   },
+   {
+    "src": "/photos/islande-2016/islande-2016-aurore-sur-la-baie-g.webp",
+    "petit": {
+     "src": "/photos/islande-2016/islande-2016-aurore-sur-la-baie-p.webp",
+     "width": 800
+    },
+    "w": 2560,
+    "h": 1711,
+    "alt": "Aurore boréale sur la baie",
+    "legende": ""
+   },
+   {
+    "src": "/photos/islande-2016/islande-2016-lever-de-soleil-g.webp",
+    "petit": {
+     "src": "/photos/islande-2016/islande-2016-lever-de-soleil-p.webp",
+     "width": 800
+    },
+    "w": 2560,
+    "h": 1922,
+    "alt": "Lever de soleil sur la mer",
+    "legende": ""
+   },
+   {
+    "src": "/photos/islande-2016/islande-2016-renard-polaire-dans-la-neige-g.webp",
+    "petit": {
+     "src": "/photos/islande-2016/islande-2016-renard-polaire-dans-la-neige-p.webp",
+     "width": 800
+    },
+    "w": 2560,
+    "h": 1922,
+    "alt": "Renard polaire dans la neige",
+    "legende": ""
+   },
+   {
+    "src": "/photos/islande-2016/islande-2016-renard-polaire-sur-les-rochers-g.webp",
+    "petit": {
+     "src": "/photos/islande-2016/islande-2016-renard-polaire-sur-les-rochers-p.webp",
+     "width": 800
+    },
+    "w": 2560,
+    "h": 1922,
+    "alt": "Renard polaire sur les rochers",
+    "legende": ""
+   },
+   {
+    "src": "/photos/islande-2016/islande-2016-vagues-sur-la-baie-g.webp",
+    "petit": {
+     "src": "/photos/islande-2016/islande-2016-vagues-sur-la-baie-p.webp",
+     "width": 800
+    },
+    "w": 2560,
+    "h": 1711,
+    "alt": "Vagues dans la baie",
+    "legende": ""
+   },
+   {
+    "src": "/photos/islande-2016/islande-2016-canyon-de-glymur-clouet-g.webp",
+    "petit": {
+     "src": "/photos/islande-2016/islande-2016-canyon-de-glymur-clouet-p.webp",
+     "width": 800
+    },
+    "w": 1707,
+    "h": 2560,
+    "alt": "Grimpeur dans le canyon de Glymur, 20 février",
+    "legende": ""
+   }
+  ],
+  "credit": "Texte de Yann Borgnet. Photos de Yann Borgnet, Philippe Batoux, Aymeric Clouet et Lionel Daudet.",
+  "citation": "Lorsque aurore se met à danser, homme s’émerveille !",
+  "suite": {
+   "href": "voies-ouvertes/chili-2019-ouvertures-marmolejo/",
+   "nom": "Marmolejo",
+   "sous": "Trois ans plus tard, une glace noire au Chili"
+  }
+ },
+ "paix-interieure-trelod-bauges": {
+  "traversee": null,
+  "rubrique": "voies",
+  "sur": "RÉCIT, FÉVRIER 2012",
+  "nom": "Paix intérieure",
+  "sous": "Le Trélod, Bauges",
+  "cles": "200 m, WI 5+/M6, avec Raphaël Georges",
+  "titre": "Paix intérieure, cascade de glace au Trélod (Bauges) | Yann Borgnet",
+  "description": "Récit et topo de Paix intérieure, 200 m, WI 5+/M6, ouverte au Trélod, dans les Bauges, le 12 février 2012 avec Raphaël Georges.",
+  "hero": null,
+  "ogimage": "/photos/trelod-2012/paix-interieure-yann-borgnet-dans-la-glace-georges-g.webp",
+  "blocs": [
+   {
+    "t": "texte",
+    "p": [
+     "Lorsque l’on réside à une brique des montagnes, alors si seulement la journée de train à grande vitesse n’affecte pas votre motivation, si seulement l’introduction d’Écrit 2, méthodologiquement d’une complexité sans nom, n’engage pas la fonte à grande vitesse de votre optimisme, si seulement le froid et le beau temps sont des résidents durables de buttes enneigées, alors, et seulement si l’ensemble de ces paramètres sont réunis, nous pouvons prétendre à une issue viable et recevable ! C’est à peu près ce qu’il s’est passé ce dimanche 12 février !",
+     "Du froid, un temps voilé, un « travail » à achever… Ne manque plus qu’à trouver le compagnon idéal qui veuille bien m’accompagner dans une histoire de grelottement permanent et de douleur incisive des avant-bras. Raphaël Georges, Stapsien, ex-Rennais, fort grimpeur, a vite fait le choix entre une demi-finale de coupe de France et une sortie en plein air !",
+     "Nous voilà donc en route pour « La Compôte en Bauges », rustre village d’une centaine d’habitants, il est à peine 6 h du mat. N’était-ce pas le slogan d’un grotesque personnage d’une impulsivité sans nom ? Un dimanche matin, quelle indécence ! Presque une insulte aux divinités… et la messe ? Peut-être pour plus tard…"
+    ]
+   },
+   {
+    "t": "duo",
+    "photo": {
+     "src": "/photos/trelod-2012/paix-interieure-yann-borgnet-dans-la-glace-georges-g.webp",
+     "petit": {
+      "src": "/photos/trelod-2012/paix-interieure-yann-borgnet-dans-la-glace-georges-p.webp",
+      "width": 800
+     },
+     "w": 1920,
+     "h": 2560,
+     "alt": "Yann Borgnet en veste rouge dans la glace de Paix intérieure, au Trélod",
+     "legende": "12 février 2012, dans l’ouverture."
+    },
+    "p": [
+     "Les raquettes s’avèrent vite d’une monstrueuse inutilité, quelques centimètres de neige légère sur fond dur, le rêve ! C’est donc dans la bonne humeur d’une journée qui s’annonce plutôt bien que nous avalons la marche d’approche ! Un froid vif depuis plus d’une semaine, un voile qui masque le soleil et ses dangereux rayons… nous pouvons aller tâter le glaçon sans crainte !"
+    ]
+   },
+   {
+    "t": "titre",
+    "x": "La pédagogie de la touffe"
+   },
+   {
+    "t": "texte",
+    "p": [
+     "Mais avant cela, petit préambule introduisant une des notions clés du mixte préalpin : « La pédagogie de la touffe ». Certains de mes professeurs parleraient plutôt de didactique, mais peu importe, le résultat n’en est pas modifié d’un iota ! Me voilà devant une belle traversée mixte, prérequis indispensable aux joies glacées ! Le choix des tailles des coinceurs, peut-être peut-on y réinvestir les apprentissages des choix vitaux réalisés « Rue Saint-Michel » : shooter, demi ou pinte ? Bref, la pression est ici temporelle ; et elle est inhérente à ma faible continuité qui ne fait qu’accroître la nécessité de pertinence de mes choix !",
+     "Bientôt la glace, ce fut une merveilleuse longueur quasi uniquement sur touffes d’herbe gelées, pour ôter tout soupçon d’ambiguïté ! La longueur qui suit laisse présager une douce introduction à la glace, pour ma première sortie hivernale, c’est parfait ! La suivante, de toute évidence, sera moins aisée ! Ça se redresse sec, et cette glace n’est pas toujours si tendre, à l’image de mes bras qui n’apprécient guère cette entrée brutale en matière."
+    ]
+   },
+   {
+    "t": "paire",
+    "photos": [
+     {
+      "src": "/photos/trelod-2012/paix-interieure-traversee-g.webp",
+      "petit": {
+       "src": "/photos/trelod-2012/paix-interieure-traversee-p.webp",
+       "width": 800
+      },
+      "w": 1024,
+      "h": 768,
+      "alt": "Alpiniste au relais dans la neige, sous une paroi raide",
+      "legende": ""
+     },
+     {
+      "src": "/photos/trelod-2012/paix-interieure-sortie-de-longueur-georges-g.webp",
+      "petit": {
+       "src": "/photos/trelod-2012/paix-interieure-sortie-de-longueur-georges-p.webp",
+       "width": 800
+      },
+      "w": 1024,
+      "h": 768,
+      "alt": "Yann Borgnet à la sortie d’une longueur de glace, la combe en dessous",
+      "legende": ""
+     }
+    ]
+   },
+   {
+    "t": "titre",
+    "x": "La cloche"
+   },
+   {
+    "t": "texte",
+    "p": [
+     "Après une 5e longueur, cette fois-ci tout en neige, nous nous retrouvons bientôt au pied du dernier mur, à l’endroit même où nous avions renoncé deux ans plus tôt, quasiment jour pour jour ! Le soleil et la chaleur étaient de la partie. À peine avions-nous tiré les rappels qu’un bruit retentissant nous fit brusquement lever les yeux. Cette même longueur venait tout simplement de s’effondrer…",
+     "Ce n’est donc pas sans repenser à ce souvenir marquant que je donne les premiers coups de pioche. Ça sent la cloche à pleine ouïe ! 15 h, me voilà donc sur ce que Delhem (« Escalade et symbolisme » in La montagne et alpinisme, 1982) qualifierait de symbole. Symbole comme objet de rencontre entre divin et profane. En d’autres termes, je suis en train de m’élever, je le constaterai un peu plus tard, sur une vaste cloche décollée. Un difficile dilemme vient donc s’immiscer dans les débats. Dois-je assister à la messe, dont je suis de surcroît moi-même acteur, ou bien offenser les Dieux, pensant que le cierge s’est consumé, et qu’il n’en vaut pas la chandelle ?",
+     "L’appel est trop fort. Après quelques hésitations sur l’issue que je devais donner à cette journée, et avec mille précautions, je décide de poursuivre et de gravir le dernier mur qui me surplombe. 60 m plus haut et 3 broches plus tard, me voilà devant l’arbre qui va me mener illico presto au pied de ce Saint-Michel peu accueillant !",
+     "Après quelques rappels sur des couplages de brindilles gelées, nous voilà enfin sur la terre ferme ! Assez peu fier de m’être engagé dans une longueur purulente, mais paradoxalement très content d’avoir réalisé cette cascade, je m’en retourne dans le plat pays le sourire au coin des lèvres ! J’en avais peut-être besoin, qui sait !"
+    ]
+   },
+   {
+    "t": "topo",
+    "x": "Le topo",
+    "intro": "Une traversée mixte sur touffes gelées, puis une ligne de glace jusqu’au sommet de la paroi.",
+    "acces": [
+     [
+      "Approche",
+      "Depuis Doucy, rejoindre le « Cul du Chien ». Garer la voiture juste avant le terminus de la route. Rejoindre une sapinière caractéristique, puis le ruisseau issu de la cascade. Le remonter. 1 h."
+     ],
+     [
+      "Tentative",
+      "Philippe Batoux et Yann Borgnet, le 10 février 2010."
+     ]
+    ],
+    "voies": [
+     {
+      "nom": "Paix intérieure",
+      "cle": "200 m, WI 5+/M6",
+      "date": "12 février 2012",
+      "qui": "Yann Borgnet et Raphaël Georges",
+      "image": {
+       "src": "/photos/trelod-2012/paix-interieure-topo-d-origine-g.webp",
+       "petit": {
+        "src": "/photos/trelod-2012/paix-interieure-topo-d-origine-p.webp",
+        "width": 800
+       },
+       "w": 1024,
+       "h": 768,
+       "alt": "La paroi du Trélod avec le tracé de Paix intérieure et ses relais",
+       "legende": ""
+      },
+      "passages": [
+       [
+        "M3, 50 m",
+        "Pente de neige et mixte."
+       ],
+       [
+        "M6, 60 m",
+        "Mixte avec touffes gelées."
+       ],
+       [
+        "4+, 30 m",
+        "Glace."
+       ],
+       [
+        "5+, 55 m",
+        "Glace."
+       ],
+       [
+        "3, 50 m",
+        "Neige et glace."
+       ],
+       [
+        "5, 60 m",
+        "Glace."
+       ]
+      ],
+      "descente": "En rappel, sur des arbres et arbustes."
+     }
+    ],
+    "note": ""
+   },
+   {
+    "t": "topo",
+    "x": "Au Trélod aussi",
+    "intro": "Deux ans plus tôt, pendant l’hiver 2009-2010, quatre autres lignes ouvertes dans la même paroi avec Philippe Batoux, dont celle-ci.",
+    "acces": [
+     [
+      "L’axiome du choix",
+      "210 m, 5+/M6+. Glace et dry-tooling."
+     ]
+    ],
+    "voies": [],
+    "note": ""
+   }
+  ],
+  "galerie": [],
+  "credit": "Texte de Yann Borgnet, février 2012. Photos de Yann Borgnet et Raphaël Georges.",
+  "citation": "Ça sent la cloche à pleine ouïe !",
+  "suite": {
+   "href": "voies-ouvertes/entre-deux-mondes-gramusset-aravis/",
+   "nom": "Entre deux mondes",
+   "sous": "Deux ans plus tôt, dans les Aravis"
+  }
+ },
+ "parlons-d-ethique-chombas-aravis": {
+  "traversee": null,
+  "rubrique": "voies",
+  "sur": "ARAVIS, SEPTEMBRE 2014",
+  "nom": "Parlons d’éthique !",
+  "sous": "Pointe de Chombas",
+  "cles": "5 longueurs, 6a, semi-équipée, avec Anaïs Aquioupou",
+  "titre": "Parlons d’éthique !, pointe de Chombas (Aravis) | Yann Borgnet",
+  "description": "Parlons d’éthique !, 5 longueurs en 6a à la pointe de Chombas, dans les Aravis : une voie semi-équipée pour apprendre à poser des coinceurs. Texte et topo.",
+  "hero": null,
+  "ogimage": "/photos/aravis/parlons-d-ethique-chombas-topo-d-origine-g.webp",
+  "blocs": [
+   {
+    "t": "texte",
+    "p": [
+     "À ma connaissance, c’est une première dans les Aravis. Comme toute innovation, elle peut et doit susciter un questionnement sur notre conception de l’escalade, moderne ou traditionnelle, et sur la manière d’équiper les quelques lieux vierges qui subsistent par-ci, par-là.",
+     "J’avais déjà équipé une voie moderne dans la paroi de Chombas (Pépète, avec Brieuc de Jacquelot) et j’avais été frappé par la nature de ce rocher. Il est doté de nombreuses fissures, et, chose rare dans les Aravis, ces fissures sont régulières et en excellent rocher, ce qui en fait de redoutables pièges à friends ! Alors m’est venue l’idée de récidiver afin de tracer ce qui semble être la première voie « semi-moderne » des Aravis. Si de vieilles voies ont connu une cure de rajeunissement par la pose de relais « béton » et de quelques spits dans les longueurs (je pense notamment à la voie des Averses au Parmelan), il s’agit avec cette nouvelle voie d’une ouverture destinée à apprendre ou à améliorer la pose de coinceurs, donc équipée dans cette optique. Les pas difficiles sont donc protégés et non obligatoires, et la descente en rappel sécurisée. En revanche, nous nous sommes refusés à mettre des spits de direction, et il convient de bien lire la description du topo !"
+    ]
+   },
+   {
+    "t": "titre",
+    "x": "Pourquoi un tel nom ?"
+   },
+   {
+    "t": "texte",
+    "p": [
+     "D’abord parce que cette voie aurait pu voir le jour sans aucun spit, car il y a a priori tout ce qu’il faut pour grimper et se protéger « naturellement », avec bien sûr un peu de marge. On peut donc d’ores et déjà se questionner sur la légitimité des spits dans un tel terrain. De même, est-ce très éthique de décider seul pour la communauté grimpante de l’avenir d’une parcelle vierge de rocher ?",
+     "Ce débat sur l’équipement « sauvage », et sur des bribes de concertation qui ont pu exister sur certains sites (le cas du Caroux est très révélateur) montre qu’il existe souvent des tensions fortes entre deux « clans » : les modernes et les puristes. Si les premiers sont demandeurs d’un équipement irréprochable « à la Piola », les seconds se contentent d’un équipement réversible. Le juste milieu mécontente les deux parties, et c’est justement la nature de cette nouvelle voie, que l’on peut qualifier de « semi-moderne » ou de « semi-traditionnelle ».",
+     "Ainsi, nous avons pris le risque de mécontenter l’ensemble de la communauté grimpante, et nous attendons vos retours avisés afin de pérenniser ou non ce nouveau style dans nos Préalpes (il en existe déjà quelques-unes dans les Bornes)."
+    ]
+   },
+   {
+    "t": "topo",
+    "x": "Le topo",
+    "intro": "Belle voie homogène se déroulant sur un excellent rocher sculpté et doté de nombreuses fissures propices à la pose de protections naturelles !",
+    "acces": [
+     [
+      "Approche",
+      "Depuis le col des Annes, emprunter le chemin qui mène au refuge de Gramusset (1 h). Du refuge, suivre le marquage bleu qui mène au pré aux Chèvres (30 min). De l’épaule évidente (cairn), repérer un cairn juste en face. Descendre dans L’Été indien (cordelette rouge) : 5 rappels, ou 4 avec une corde de 60 m, on arrive au sol depuis R2 (30 min)."
+     ],
+     [
+      "Départ",
+      "Entre L’Été indien (inscription blanche au pied) et Pépète. 2 spits alignés dans une belle dalle sculptée."
+     ],
+     [
+      "Matériel",
+      "Camalots 0,3 à 2 et coinceurs. Doubler les petites tailles si possible (0,3, 0,4, 0,5). Micro-friends utiles mais non indispensables."
+     ],
+     [
+      "Équipement",
+      "Voie semi-équipée : 17 spits dans les longueurs, relais équipés pour les rappels. Spits fournis par le CAF d’Annecy."
+     ]
+    ],
+    "voies": [
+     {
+      "nom": "Parlons d’éthique !",
+      "cle": "160 m, 5 longueurs, 6a",
+      "date": "7 septembre 2014",
+      "verbe": "Équipée",
+      "qui": "Anaïs Aquioupou et Yann Borgnet",
+      "image": {
+       "src": "/photos/aravis/parlons-d-ethique-chombas-topo-d-origine-g.webp",
+       "petit": {
+        "src": "/photos/aravis/parlons-d-ethique-chombas-topo-d-origine-p.webp",
+        "width": 800
+       },
+       "w": 1199,
+       "h": 2521,
+       "alt": "La paroi de Chombas avec le tracé de Parlons d’éthique !, les départs de L’Été indien et de Pépète",
+       "legende": ""
+      },
+      "passages": [
+       [
+        "5c, 25 m",
+        "Gravir la dalle puis traverser à droite pour viser une coulée noire sur un rocher très sculpté. Passer le surplomb puis gravir le dièdre qui fait suite. On s’en échappe à droite au niveau du spit (4 spits)."
+       ],
+       [
+        "6a, 35 m",
+        "Grimper droit au-dessus jusqu’à un spit, rejoindre un petit dièdre fissuré puis traverser sous un surplomb puis dans une dalle en adhérence (spit) vers la droite. Rejoindre le dièdre le plus à droite, juste à gauche de la ligne de Pépète, le gravir jusqu’au relais (4 spits)."
+       ],
+       [
+        "6a, 40 m",
+        "Partir dans un dièdre au-dessus du relais puis traverser légèrement à droite pour rejoindre une belle fissure (spit). La remonter jusqu’à une vire. Franchir le petit surplomb au-dessus (spit) puis rejoindre la grotte. Relais à droite de celle-ci (3 spits)."
+       ],
+       [
+        "6a, 30 m",
+        "Gravir le mur raide à gauche de la grotte (physique) puis continuer en ascendance à droite jusqu’à une vire. Grimper droit au-dessus (spits) jusqu’au relais (3 spits)."
+       ],
+       [
+        "6a, 30 m",
+        "Traverser à droite sur un petit aplat afin de rejoindre le beau dièdre visible depuis le relais. Le gravir et sortir à droite d’une gorge. Cordelette bleue au relais (3 spits)."
+       ]
+      ]
+     }
+    ],
+    "note": ""
+   },
+   {
+    "t": "topo",
+    "x": "Pépète",
+    "intro": "La première voie, équipée cinq ans plus tôt dans la même paroi.",
+    "acces": [
+     [
+      "Ouverture",
+      "Commencée le 7 août 2009, terminée le 31 août, par Yann Borgnet et Brieuc de Jacquelot."
+     ],
+     [
+      "Cotation",
+      "TD+, 6b+ max, 6a obligatoire. 210 m de difficultés."
+     ],
+     [
+      "Départ",
+      "Une dizaine de mètres à droite de L’Été indien, dans une dalle compacte. Même approche."
+     ]
+    ],
+    "voies": [],
+    "note": ""
+   }
+  ],
+  "galerie": [],
+  "credit": "Texte et topo de Yann Borgnet, 2014.",
+  "citation": "Le juste milieu mécontente les deux parties.",
+  "suite": {
+   "href": "voies-ouvertes/entre-deux-mondes-gramusset-aravis/",
+   "nom": "Entre deux mondes",
+   "sous": "La paroi d’à côté, à Gramusset, 2010"
+  }
+ },
+ "entre-deux-mondes-gramusset-aravis": {
+  "traversee": null,
+  "rubrique": "voies",
+  "sur": "ARAVIS, ÉTÉ 2010",
+  "nom": "Entre deux mondes",
+  "sous": "Paroi de Gramusset",
+  "cles": "170 m, 7c max, 7a obligatoire, avec Kevin Peyre",
+  "titre": "Entre deux mondes, paroi de Gramusset (Aravis) | Yann Borgnet",
+  "description": "Entre deux mondes, 170 m, 7c max et 7a obligatoire, équipée en août et septembre 2010 avec Kevin Peyre dans la paroi de Gramusset, Aravis. Topo par longueurs.",
+  "hero": null,
+  "ogimage": "/photos/aravis/entre-deux-mondes-gramusset-topo-d-origine-g.webp",
+  "blocs": [
+   {
+    "t": "texte",
+    "p": [
+     "Un sentiment partagé après l’achèvement de cette aventure. D’une part la joie d’avoir équipé une ligne classe et difficile. D’autre part, la fin… C’était devenu une drogue, un sujet de rêve et de conversation !"
+    ]
+   },
+   {
+    "t": "topo",
+    "x": "Le topo",
+    "intro": "Cinq longueurs à gauche de Zauberberg, la voie de Michel Piola. Face sud-ouest, à 2700 m, au soleil en fin de matinée.",
+    "acces": [
+     [
+      "Matériel",
+      "Corde de 50 m, 10 dégaines dont 2 ou 3 à rallonge, et un petit jeu de Camalots (0,3, 0,4, 1) pour compléter dans le 6b+."
+     ],
+     [
+      "Approche",
+      "Par le refuge de Gramusset, depuis le col des Annes."
+     ]
+    ],
+    "voies": [
+     {
+      "nom": "Entre deux mondes",
+      "cle": "170 m, 7c max, 7a obligatoire",
+      "date": "août et septembre 2010",
+      "verbe": "Ouverte du bas, en",
+      "qui": "Yann Borgnet et Kevin Peyre",
+      "image": {
+       "src": "/photos/aravis/entre-deux-mondes-gramusset-topo-d-origine-g.webp",
+       "petit": {
+        "src": "/photos/aravis/entre-deux-mondes-gramusset-topo-d-origine-p.webp",
+        "width": 800
+       },
+       "w": 1920,
+       "h": 2560,
+       "alt": "La paroi de Gramusset avec le tracé et les cotations d’Entre deux mondes",
+       "legende": ""
+      },
+      "passages": [
+       [
+        "7a+/b",
+        "Première longueur, la plus longue."
+       ],
+       [
+        "7c",
+        ""
+       ],
+       [
+        "7c",
+        "Le gros toit."
+       ],
+       [
+        "6b+",
+        "À compléter avec les Camalots."
+       ],
+       [
+        "6c+",
+        "Le relais final rejoint Zauberberg."
+       ]
+      ],
+      "descente": "En rappel dans Zauberberg."
+     }
+    ],
+    "note": ""
+   }
+  ],
+  "galerie": [],
+  "credit": "Texte et topo de Yann Borgnet, septembre 2010.",
+  "citation": "C’était devenu une drogue, un sujet de rêve et de conversation !",
+  "suite": {
+   "href": "voies-ouvertes/parlons-d-ethique-chombas-aravis/",
+   "nom": "Parlons d’éthique !",
+   "sous": "Quatre ans plus tard, à la pointe de Chombas"
+  }
  }
 }

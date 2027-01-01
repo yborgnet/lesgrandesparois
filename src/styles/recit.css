@@ -133,3 +133,7 @@
 @media (min-width:900px){.xs .paroi-tracee h2{font-size:clamp(64px,6vw,92px)}.xt-intro{font-size:24px}.xt-voies{grid-template-columns:1fr 1fr;gap:clamp(40px,5vw,72px)}.xt h3{font-size:36px}}
 .xt-acces{margin:10px 0 0;border-bottom:1px solid var(--filet);max-width:960px}.xt-acces dt{font-weight:600}.xt-acces dd{line-height:1.5}
 @media (min-width:900px){.xt-acces>div{padding:18px 0}}
+
+.xt-corps{display:grid;gap:8px;align-content:start}.xt-image img{width:100%;height:auto;display:block}
+.xt-attente{display:grid;place-content:center;gap:8px;min-height:260px;margin:0;padding:32px;border:1px dashed var(--discret);text-align:center;font-size:18px}.xt-attente span{font-size:14px;color:var(--discret)}
+@media (min-width:900px){.xt-voies.seule{grid-template-columns:1fr}.seule article{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(40px,5vw,72px)}.seule .xt-corps h3{margin-top:0}}

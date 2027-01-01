@@ -49,12 +49,13 @@ const large = '(min-width:1440px) 1360px, 100vw', demi = '(min-width:900px) 55vw
       : b.t === 'lien' ? <div class="xr-lien"><h2>{t(b.x!)}</h2>{b.p!.map((x) => <p>{t(x)}</p>)}<a class="fleche" href={b.lien!.href} target="_blank" rel="noopener">{b.lien!.texte} ↗</a></div>
       : b.t === 'ouverture' ? <Ouverture {...b.photo!} titre={t(b.x!)} legende={b.photo!.legende && t(b.photo!.legende)} cadre={b.cadre} />
       : b.t === 'paroi' ? <figure class="film paroi-tracee"><Traces {...(b.photo as any)} plein trait={12} sizes="(max-aspect-ratio:3/2) 150vh, 100vw" /><figcaption><h2>{t(b.x!)}</h2><p>{t(b.legende!)}</p></figcaption></figure>
-      : b.t === 'topo' ? <section class="xt" id="topo"><h2>{t(b.x!)}</h2><p class="xt-intro">{t(b.intro!)}</p>{b.acces && <dl class="xt-acces">{b.acces.map(([k, x]) => <div><dt>{k}</dt><dd>{t(x)}</dd></div>)}</dl>}<div class="xt-voies">{b.voies!.map((v) => <article>
-          <Traces {...v.photo} sizes={demi} trait={16} />
-          <h3>{v.nom}</h3><p class="xt-cle">{t(v.cle)}</p><p class="xt-qui">Ouverte le {v.date} par {v.qui}.</p>
+      : b.t === 'topo' ? <section class="xt" id={r.blocs.findIndex((x) => x.t === 'topo') === i ? 'topo' : undefined}><h2>{t(b.x!)}</h2><p class="xt-intro">{t(b.intro!)}</p>{b.acces && <dl class="xt-acces">{b.acces.map(([k, x]) => <div><dt>{k}</dt><dd>{t(x)}</dd></div>)}</dl>}{b.voies!.length > 0 && <div class:list={['xt-voies', { seule: b.voies!.length === 1 }]}>{b.voies!.map((v) => <article>
+          {v.photo && <Traces {...v.photo} sizes={demi} trait={16} />}{v.image && <div class="xt-image"><Photo {...v.image} sizes={demi} /></div>}
+          <div class="xt-corps"><h3>{v.nom}</h3><p class="xt-cle">{t(v.cle)}</p><p class="xt-qui">{v.verbe ? (/ en$/.test(v.verbe) ? v.verbe : `${v.verbe} le`) : 'Ouverte le'} {v.date} par {v.qui}.</p>
           <ol>{v.passages.map(([nom, x]: string[], j: number) => <li><i>{j + 1}</i><p><b>{nom}</b>{t(x)}</p></li>)}</ol>
-          {v.descente && <p class="xt-qui">Descente : {v.descente.replace(/^./, (c: string) => c.toLowerCase())}</p>}
-        </article>)}</div><p class="note">{t(b.note!)}</p></section>
+          {v.descente && <p class="xt-qui">Descente : {v.descente.replace(/^./, (c: string) => c.toLowerCase())}</p>}</div>
+        </article>)}</div>}{b.note && <p class="note">{t(b.note)}</p>}</section>
+      : b.t === 'attente' ? <p class="xt-attente">{t(b.x!)}<span>Photo à venir</span></p>
       : b.t === 'film' ? <Film {...b.film!} legende={t(b.film!.legende)} />
       : b.t === 'large' ? <figure class="xs-large"><Photo {...b.photo!} sizes={large} /><Legende texte={b.photo!.legende && t(b.photo!.legende)} src={b.photo!.src} /></figure>
       : <section class="xs-carte nuit" aria-label="La traversée, paroi par paroi"><div>
