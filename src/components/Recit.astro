@@ -48,11 +48,11 @@ const large = '(min-width:1440px) 1360px, 100vw', demi = '(min-width:900px) 55vw
       : b.t === 'paire' ? <div class="xs-paire">{b.photos!.map((f) => <figure style={`--r:${f.w / f.h}`}><Photo {...f} sizes={demi} /><Legende texte={f.legende && t(f.legende)} src={f.src} /></figure>)}</div>
       : b.t === 'lien' ? <div class="xr-lien"><h2>{t(b.x!)}</h2>{b.p!.map((x) => <p>{t(x)}</p>)}<a class="fleche" href={b.lien!.href} target="_blank" rel="noopener">{b.lien!.texte} ↗</a></div>
       : b.t === 'ouverture' ? <Ouverture {...b.photo!} titre={t(b.x!)} legende={b.photo!.legende && t(b.photo!.legende)} cadre={b.cadre} />
-      : b.t === 'paroi' ? <figure class="film paroi-tracee"><Traces {...(b.photo as any)} plein sizes="(max-aspect-ratio:3/2) 150vh, 100vw" /><figcaption><h2>{t(b.x!)}</h2><p>{t(b.legende!)}</p></figcaption></figure>
-      : b.t === 'topo' ? <section class="xt" id="topo"><h2>{t(b.x!)}</h2><p class="xt-intro">{t(b.intro!)}</p>{b.acces && <dl class="xt-acces">{b.acces.map(([k, x]) => <div><dt>{k}</dt><dd>{t(x)}</dd></div>)}</dl>}<div class="xt-voies">{b.voies!.map((v, n) => <article>
-          <Traces {...v.photo} sizes={demi} trait={9} />
+      : b.t === 'paroi' ? <figure class="film paroi-tracee"><Traces {...(b.photo as any)} plein trait={12} sizes="(max-aspect-ratio:3/2) 150vh, 100vw" /><figcaption><h2>{t(b.x!)}</h2><p>{t(b.legende!)}</p></figcaption></figure>
+      : b.t === 'topo' ? <section class="xt" id="topo"><h2>{t(b.x!)}</h2><p class="xt-intro">{t(b.intro!)}</p>{b.acces && <dl class="xt-acces">{b.acces.map(([k, x]) => <div><dt>{k}</dt><dd>{t(x)}</dd></div>)}</dl>}<div class="xt-voies">{b.voies!.map((v) => <article>
+          <Traces {...v.photo} sizes={demi} trait={16} />
           <h3>{v.nom}</h3><p class="xt-cle">{t(v.cle)}</p><p class="xt-qui">Ouverte le {v.date} par {v.qui}.</p>
-          <ol class={`ton${n + 1}`}>{v.passages.map(([nom, x]: string[], j: number) => <li><i>{j + 1}</i><p><b>{nom}</b>{t(x)}</p></li>)}</ol>
+          <ol>{v.passages.map(([nom, x]: string[], j: number) => <li><i>{j + 1}</i><p><b>{nom}</b>{t(x)}</p></li>)}</ol>
           {v.descente && <p class="xt-qui">Descente : {v.descente.replace(/^./, (c: string) => c.toLowerCase())}</p>}
         </article>)}</div><p class="note">{t(b.note!)}</p></section>
       : b.t === 'film' ? <Film {...b.film!} legende={t(b.film!.legende)} />

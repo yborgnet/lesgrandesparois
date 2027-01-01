@@ -1,8 +1,8 @@
 ---
 /** Photo avec le tracé des voies par-dessus. Les tracés sont dessinés dans le repère vb de la photo (largeur, hauteur). */
 import { lien } from '../data/site';
-export type Trace = { d: string; tirets?: boolean; ton?: number };
-export type Repere = { x: number; y: number; texte: string; sous?: string; ton?: number; rond?: boolean };
+export type Trace = { d: string; tirets?: boolean };
+export type Repere = { x: number; y: number; texte: string; sous?: string; rond?: boolean };
 interface Props { src: string; petit: { src: string; width: number }; w: number; h: number; vb: [number, number]; alt: string; traces: Trace[]; reperes: Repere[]; plein?: boolean; sizes?: string; trait?: number }
 const { src, petit, w, h, vb, alt, traces, reperes, plein, sizes = '100vw', trait = 7 } = Astro.props;
 ---
@@ -10,9 +10,9 @@ const { src, petit, w, h, vb, alt, traces, reperes, plein, sizes = '100vw', trai
   <img src={lien(src)} srcset={`${lien(petit.src)} ${petit.width}w, ${lien(src)} ${w}w`} sizes={sizes} width={w} height={h} alt={alt} loading="lazy" decoding="async" />
   <svg viewBox={`0 0 ${vb[0]} ${vb[1]}`} preserveAspectRatio="xMidYMid slice" aria-hidden="true">
     {traces.map((t) => <path class="ombre" d={t.d} />)}
-    {traces.map((t) => <path class:list={['trait', `ton${t.ton ?? 1}`, { tirets: t.tirets }]} d={t.d} />)}
+    {traces.map((t) => <path class:list={['trait', { tirets: t.tirets }]} d={t.d} />)}
     {reperes.map((r) => r.rond
-      ? <g class={`rond ton${r.ton ?? 1}`} transform={`translate(${r.x} ${r.y})`}><circle r={trait * 3.6} /><text dy=".36em" font-size={trait * 4.2}>{r.texte}</text></g>
+      ? <g class="rond" transform={`translate(${r.x} ${r.y})`}><circle r={trait * 2.1} /><text dy=".36em" font-size={trait * 2.5}>{r.texte}</text></g>
       : <g class="nom" transform={`translate(${r.x} ${r.y})`}><text font-size="46">{r.texte}</text>{r.sous && <text dy="1.45em" font-size="32" class="sous">{r.sous}</text>}</g>)}
   </svg>
 </div>

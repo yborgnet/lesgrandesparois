@@ -112,24 +112,23 @@
 @media (min-width:900px){.xr-lien{gap:18px}.xr-lien p{font-size:24px}}
 
 /* Tracés de voies sur photo, et topo à deux voies */
-.traces{position:relative;--ton1:#ffd23f;--ton2:#fff}
+.traces{position:relative}
 .traces.plein{position:absolute;inset:0;aspect-ratio:auto!important}
 .traces img,.traces svg{display:block;position:absolute;inset:0;width:100%;height:100%}.traces img{object-fit:cover}
 .traces path{fill:none;stroke-linecap:round;stroke-linejoin:round}
-.traces .ombre{stroke:rgb(0 0 0/.55);stroke-width:calc(var(--t)*1.9px)}
-.traces .trait{stroke-width:calc(var(--t)*1px)}.traces .trait.ton1{stroke:var(--ton1)}.traces .trait.ton2{stroke:var(--ton2)}
-.traces .tirets{stroke-dasharray:calc(var(--t)*.2px) calc(var(--t)*2.6px)}
+.traces .ombre{stroke:var(--encre);stroke-width:calc(var(--t)*1.76px)}
+.traces .trait{stroke:var(--orange);stroke-width:calc(var(--t)*1px)}
+.traces .tirets{stroke-dasharray:0 calc(var(--t)*1.9px)}
 .traces text{font-family:Manrope,sans-serif;font-weight:600;text-anchor:middle}
 .traces .nom text{fill:#17130f}.traces .nom .sous{font-weight:500}
-.rond circle{stroke:#17130f;stroke-width:3}.rond.ton1 circle{fill:var(--ton1)}.rond.ton2 circle{fill:var(--ton2)}
+.rond circle{stroke:var(--encre);stroke-width:calc(var(--t)*.38px)}.rond circle{fill:var(--orange)}
 .xs .paroi-tracee figcaption{right:var(--marge)}.xs .paroi-tracee h2{font-size:clamp(44px,12vw,60px)}.paroi-tracee figcaption p{max-width:46em}
 .xt{display:grid;gap:22px}.xs .xt h2{margin:0}.xt-intro{font:300 21px/1.45 Newsreader,serif;margin:0;max-width:34em}
 .xt-voies{display:grid;gap:64px;margin-top:18px}.xt article{display:grid;gap:8px;align-content:start}
 .xt h3{font-size:28px;margin-top:18px}.xt-cle{font-size:18px;font-weight:600;margin:0}.xt-qui{font-size:15px;color:var(--discret);margin:0}
 .xt ol{list-style:none;margin:14px 0 8px;padding:0;border-top:1px solid var(--texte)}
 .xt li{display:flex;gap:16px;padding:14px 0;border-bottom:1px solid var(--filet)}
-.xt li i{flex:none;width:28px;height:28px;border-radius:50%;border:1.5px solid #17130f;background:#ffd23f;color:#17130f;font:600 14px/25px Manrope,sans-serif;text-align:center}
-.xt .ton2 li i{background:#fff}
+.xt li i{flex:none;width:28px;height:28px;border-radius:50%;border:1.5px solid #17130f;background:var(--orange);color:#17130f;font:600 14px/25px Manrope,sans-serif;text-align:center}
 .xt li p{margin:0;font-size:16px;line-height:1.5}.xt li b{display:block;font-weight:600}
 @media (min-width:900px){.xs .paroi-tracee h2{font-size:clamp(64px,6vw,92px)}.xt-intro{font-size:24px}.xt-voies{grid-template-columns:1fr 1fr;gap:clamp(40px,5vw,72px)}.xt h3{font-size:36px}}
 .xt-acces{margin:10px 0 0;border-bottom:1px solid var(--filet);max-width:960px}.xt-acces dt{font-weight:600}.xt-acces dd{line-height:1.5}
