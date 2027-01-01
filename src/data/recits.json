@@ -8767,8 +8767,18 @@
   "cles": "5 longueurs, 6a, semi-équipée, avec Anaïs Aquioupou",
   "titre": "Parlons d’éthique !, pointe de Chombas (Aravis) | Yann Borgnet",
   "description": "Parlons d’éthique !, 5 longueurs en 6a à la pointe de Chombas, dans les Aravis : une voie semi-équipée pour apprendre à poser des coinceurs. Texte et topo.",
-  "hero": null,
-  "ogimage": "/photos/aravis/parlons-d-ethique-chombas-topo-d-origine-g.webp",
+  "hero": {
+   "src": "/photos/aravis/chombas-cordee-septembre-2014-g.webp",
+   "petit": {
+    "src": "/photos/aravis/chombas-cordee-septembre-2014-p.webp",
+    "width": 800
+   },
+   "w": 1920,
+   "h": 2560,
+   "alt": "Deux grimpeurs dans le calcaire gris de la pointe de Chombas, les alpages en dessous",
+   "legende": ""
+  },
+  "ogimage": "/photos/chili-2019/chili-2019-couleur-cafe-cascade-de-glace-noire-marmolejo-g.webp",
   "blocs": [
    {
     "t": "texte",
@@ -8878,7 +8888,7 @@
    }
   ],
   "galerie": [],
-  "credit": "Texte et topo de Yann Borgnet, 2014.",
+  "credit": "Texte et topo de Yann Borgnet, 2014. Photo d’une cordée croisée à Chombas le jour de l’équipement.",
   "citation": "Le juste milieu mécontente les deux parties.",
   "suite": {
    "href": "voies-ouvertes/entre-deux-mondes-gramusset-aravis/",
