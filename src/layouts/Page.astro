@@ -23,7 +23,7 @@ const canonique = new URL(Astro.url.pathname, Astro.site);
     <meta property="og:site_name" content="Les Grandes Parois" />
     <meta property="og:title" content={titre} />
     <meta property="og:description" content={description} />
-    {image && <meta property="og:image" content={new URL(lien(image), Astro.site)} />}
+    <meta property="og:image" content={new URL(lien(image ?? 'partage.jpg'), Astro.site)} />
     <meta property="og:url" content={canonique} />
   </head>
   <body><slot /></body>
