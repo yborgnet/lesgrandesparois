@@ -13,6 +13,9 @@ export const liens = {
   raids: 'https://lesgrandsraidsaski.com/',
 };
 
+/** Lien WhatsApp avec un premier message déjà écrit, que le visiteur peut modifier. */
+export const ecrire = (message: string) => `${liens.whatsapp}?text=${encodeURIComponent(message)}`;
+
 export const menu = [
   { id: 'voyages', nom: 'Voyages', href: lien('#voyages') },
   { id: 'traversees', nom: 'Traversées', href: lien('traversees/') },

@@ -6,7 +6,7 @@ import Dessin from '../../components/Dessin.astro';
 import Photo from '../../components/Photo.astro';
 import Portfolio from '../../components/Portfolio.astro';
 import Visionneuse from '../../components/Visionneuse.astro';
-import { lien, liens } from '../../data/site';
+import { ecrire, lien, liens } from '../../data/site';
 
 const D = '/photos/sardaigne/';
 const ph = (nom: string, alt: string, h = 1068) => ({ src: `${D}${nom}-1600.jpg`, petit: { src: `${D}${nom}-800.jpg`, width: 800 }, alt, w: 1600, h });
@@ -29,6 +29,7 @@ const photos = {
   gonone: ph('cala-gonone-escalade-au-dessus-de-la-mer-turquoise', 'Cala Gonone, escalade au-dessus de la mer turquoise', 900),
   ornisai: ph('ornisai-grimpeur-sous-un-toit-calcaire', 'Ornisai, grimpeur sous un grand toit'),
 };
+const whatsapp = ecrire('Bonjour Yann, le voyage d’escalade en Sardaigne de l’automne 2027 m’intéresse. Mon niveau et mes disponibilités : ');
 const infos = [
   ['Destination', 'Côte est de la Sardaigne et Supramonte'],
   ['Quand', 'Automne 2027, semaine à fixer avec les participants'],
@@ -36,6 +37,9 @@ const infos = [
   ['Format', 'Trois camps de base : Baunei, plateau du Golgo, Oliena'],
   ['Groupe', '2 participants maximum, avec le guide'],
   ['Niveau', 'À l’aise dans le 6b, expérience de la grande voie et bonne condition pour enchaîner plusieurs journées'],
+  ['Budget', 'Environ 3 400 à 4 000 € par personne à 2 participants, dont 2 400 € d’encadrement'],
+  ['Ce que cela couvre', 'Encadrement, vols et bagages, part de voiture, B&B et refuge, repas courants, partage des frais du guide'],
+  ['Réservations', 'Je facture l’encadrement. Vous réservez et réglez directement les vols, la voiture, les hébergements et les repas'],
   ['Style', 'Voies équipées, longues voies calcaires et possibilités en terrain d’aventure'],
   ['Hébergements', 'B&B simples et typiques, refuge sur le plateau'],
   ['Accès', 'Aéroport d’Olbia'],
@@ -71,15 +75,15 @@ const galerie = [photos.giradili, photos.ginnircu, photos.longa2, photos.cusidor
       <h1>Sardaigne</h1>
       <p class="chapeau">Grandes voies entre mer et Supramonte</p>
       <ul class="cles"><li><b>8 jours</b>, 7 nuits</li><li><b>3</b> camps de base</li><li>voies autour de <b>6b, 6c</b></li><li><b>2</b> participants maximum</li></ul>
-      <p class="hero-liens"><a class="bouton plein" href={liens.whatsapp}>En parler sur WhatsApp</a><a class="bouton" href="#camps">Voir le programme</a></p>
+      <p class="hero-liens"><a class="bouton plein" href={whatsapp}>En parler sur WhatsApp</a><a class="bouton" href="#camps">Voir le programme</a></p>
     </div>
   </div>
   <main>
-    <section class="trav-intro">
+    <section class="bloc deux" id="en-bref"><div><h2>En bref</h2><p class="bref-liens"><a class="fleche" href={whatsapp}>En parler sur WhatsApp →</a><a class="fleche" href="#budget">Détail du prix →</a></p></div><dl>{infos.map(([a, b]) => <div><dt>{a}</dt><dd>{b}</dd></div>)}</dl></section>
+    <section class="trav-intro apres-bref">
       <div class="intro-textes"><p>Une semaine de grandes voies sur la côte est de la Sardaigne, avec trois camps de base et un programme volontairement souple.</p><p>Le fil conducteur : grimper du calcaire maritime de Baunei aux grandes parois du Supramonte, puis terminer autour d’Oliena sur des itinéraires plus montagne et, si la cordée en a envie, en terrain d’aventure.</p></div>
       <aside><h2>Les voies se choisissent sur place</h2><p>Météo, vent, état du rocher, rythme de la cordée et envie de plus ou moins d’engagement guideront le programme.</p></aside>
     </section>
-    <section class="bloc suite deux"><h2>En bref</h2><dl>{infos.map(([a, b]) => <div><dt>{a}</dt><dd>{b}</dd></div>)}</dl></section>
     <section class="camps" id="camps">
       <div class="bloc"><h2>Trois camps de base</h2><p class="chapeau">Changer de décor sans passer la semaine en voiture.</p></div>
       {camps.map((c) => (
@@ -122,7 +126,7 @@ const galerie = [photos.giradili, photos.ginnircu, photos.longa2, photos.cusidor
   </main>
   <Portfolio photos={galerie} note="Sardaigne, 2017" />
   <footer class="trav-fin nuit">
-    <div><h2>Envie d’en parler ?</h2><p class="chapeau">On cale la semaine, les vols et le niveau de confort ensemble, avant de réserver.</p><p class="boutons"><a class="bouton plein" href={liens.whatsapp}>Écrire sur WhatsApp</a><a class="bouton" href={liens.lettre}>Recevoir la lettre</a></p></div>
+    <div><h2>Envie d’en parler ?</h2><p class="chapeau">On cale la semaine, les vols et le niveau de confort ensemble, avant de réserver.</p><p class="boutons"><a class="bouton plein" href={whatsapp}>Écrire sur WhatsApp</a><a class="bouton" href={liens.lettre}>Recevoir la lettre</a></p></div>
     <nav aria-label="Suite"><a class="suivante" href={lien('#voyages')}>Où l’on part grimper <i>→</i><span>Toutes les destinations</span></a><a href={lien('traversees/')}>Traversées</a><a href={lien('mentions-legales/')}>Mentions légales</a></nav>
     <p class="mention">Silhouettes stylisées et tracés schématiques. Ils ne remplacent pas un topo.</p>
   </footer>

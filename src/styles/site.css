@@ -593,3 +593,10 @@ a.fleche:hover,a:hover>.fleche{text-decoration:none;color:var(--accent)}
 .voies-avant i{font-style:normal;font-size:15px;line-height:1.3;grid-row:span 2;opacity:.75;padding-top:2px}.voies-avant b{font-size:18px;font-weight:600}.voies-avant span{font-size:15px;line-height:1.45;opacity:.8}
 .voies-avant a:hover b{color:var(--accent)}
 @media (min-width:900px){.voies-avant,.voies-avant-titre{grid-column:1/-1}.voies-avant a{grid-template-columns:110px minmax(220px,1fr) 2fr;align-items:baseline;padding:18px 0}.voies-avant i{grid-row:auto}.voies-avant b{font-size:21px}.voies-avant span{font-size:17px}}
+
+/* Accueil : la phrase d'offre et le bouton, sous le titre. Fiches voyage : « En bref » juste après la photo. */
+.accueil-photo .offre{max-width:520px;font-size:16px;line-height:1.45}
+.bref-liens{display:flex;flex-wrap:wrap;gap:12px 28px;margin-top:20px}
+.trav-intro.apres-bref{padding-top:0}
+#prochain-voyage{scroll-margin-top:0}
+@media (min-width:900px){.accueil-photo .offre{font-size:18px}.bref-liens{flex-direction:column;margin-top:30px;font-size:18px}}

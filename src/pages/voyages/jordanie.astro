@@ -5,7 +5,7 @@ import EnTete from '../../components/EnTete.astro';
 import Photo from '../../components/Photo.astro';
 import Portfolio from '../../components/Portfolio.astro';
 import Visionneuse from '../../components/Visionneuse.astro';
-import { lien, liens } from '../../data/site';
+import { ecrire, lien, liens } from '../../data/site';
 
 const D = '/photos/jordanie-2016/jordanie-2016-';
 const ph = (nom: string, alt: string, h = 1365, w = 2048) => ({ src: `${D}${nom}-g.webp`, petit: { src: `${D}${nom}-p.webp`, width: w > h ? 800 : 533 }, alt, w, h });
@@ -29,11 +29,16 @@ const galerie = [
   ph('desert-et-massifs-du-wadi-rum', 'Massifs de grès et désert du Wadi Rum dans la lumière du soir'),
   ph('marche-pieds-nus-sur-les-domes', 'Marche pieds nus sur les dômes, corde autour du cou', 1366),
 ];
+const whatsapp = ecrire('Bonjour Yann, le voyage d’escalade en Jordanie de l’automne 2027 m’intéresse. Mon niveau et mes disponibilités : ');
 const infos = [
   ['Destination', 'Wadi Rum, sud de la Jordanie'],
   ['Quand', 'Automne 2027, hors vacances de la Toussaint, dates à fixer avec les participants'],
   ['Durée', '9 jours, 7 de grimpe dont 2 demi-journées'],
   ['Groupe', '2 grimpeurs maximum, avec le guide'],
+  ['Niveau', 'Découverte : 6a minimum en second. Expert : 6c en second, à l’aise en fissure'],
+  ['Prix', '4 750 € (découverte) ou 4 950 € (expert) par personne, à 2 participants'],
+  ['Compris', 'Vols depuis Genève, encadrement, transferts et 4x4, pension complète à Rum, nuits et repas à Amman'],
+  ['Inscription', 'Par l’agence Les Matins du Monde. Départ confirmé en juin 2027, selon la situation régionale'],
   ['Style', 'Terrain d’aventure sur grès, fissures, coinceurs et lunules'],
   ['Hébergement', 'Chez l’habitant au village de Rum, une nuit dans le désert, une nuit à Amman à l’aller et au retour'],
   ['Accès', 'Vol Genève-Amman, puis environ 4 h de route, de jour'],
@@ -62,15 +67,15 @@ const formules = [
       <h1>Jordanie</h1>
       <p class="chapeau">Grandes voies au Wadi Rum</p>
       <ul class="cles"><li><b>9 jours</b>, 7 de grimpe dont 2 demi-journées</li><li><b>2</b> programmes, découverte ou expert</li><li><b>2</b> grimpeurs maximum</li><li>vol compris</li></ul>
-      <p class="hero-liens"><a class="bouton plein" href={liens.whatsapp}>En parler sur WhatsApp</a><a class="bouton" href="#formules">Voir les programmes</a></p>
+      <p class="hero-liens"><a class="bouton plein" href={whatsapp}>En parler sur WhatsApp</a><a class="bouton" href="#formules">Voir les programmes</a></p>
     </div>
   </div>
   <main>
-    <section class="trav-intro">
+    <section class="bloc deux" id="en-bref"><div><h2>En bref</h2><p class="bref-liens"><a class="fleche" href={whatsapp}>En parler sur WhatsApp →</a><a class="fleche" href="#budget">Détail du prix →</a></p></div><dl>{infos.map(([a, b]) => <div><dt>{a}</dt><dd>{b}</dd></div>)}</dl></section>
+    <section class="trav-intro apres-bref">
       <div class="intro-textes"><p>Le dépaysement du désert, l’accueil du peuple bédouin et un potentiel extraordinaire pour l’escalade.</p><p>Neuf jours au village de Rum et dans le désert, avec deux façons d’y grimper : les fissures classiques, ou les grandes faces d’Albert Precht.</p></div>
       <aside><h2>Les voies se choisissent sur place</h2><p>Les programmes sont indicatifs. Chaleur, vent, état du rocher et rythme de la cordée décident. Le grès mouillé devient fragile : après une pluie, on attend qu’il sèche.</p></aside>
     </section>
-    <section class="bloc suite deux"><h2>En bref</h2><dl>{infos.map(([a, b]) => <div><dt>{a}</dt><dd>{b}</dd></div>)}</dl></section>
     <section class="camps" id="formules">
       <div class="bloc"><h2>Deux programmes</h2><p class="chapeau">Les dates se fixent ensemble, et la première cordée inscrite choisit son programme.</p></div>
       {formules.map((f) => (
@@ -103,7 +108,7 @@ const formules = [
   </main>
   <Portfolio photos={galerie} note="Jordanie, 2016" />
   <footer class="trav-fin nuit">
-    <div><h2>Envie d’en parler ?</h2><p class="chapeau">Votre niveau, vos envies, et on choisit ensemble le bon programme.</p><p class="boutons"><a class="bouton plein" href={liens.whatsapp}>Écrire sur WhatsApp</a><a class="bouton" href={liens.lettre}>Recevoir la lettre</a></p></div>
+    <div><h2>Envie d’en parler ?</h2><p class="chapeau">Votre niveau, vos envies, et on choisit ensemble le bon programme.</p><p class="boutons"><a class="bouton plein" href={whatsapp}>Écrire sur WhatsApp</a><a class="bouton" href={liens.lettre}>Recevoir la lettre</a></p></div>
     <nav aria-label="Suite"><a class="suivante" href={lien('voyages/sardaigne/')}>Sardaigne <i>→</i><span>L’autre voyage de l’automne 2027</span></a><a href={lien('#voyages')}>Tous les voyages</a><a href={lien('mentions-legales/')}>Mentions légales</a></nav>
     <p class="mention">Longueurs et cotations indicatives. Elles ne remplacent pas un topo.</p>
   </footer>

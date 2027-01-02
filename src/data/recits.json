@@ -3417,7 +3417,8 @@
   ],
   "credit": "Texte : Yann Borgnet, 2016. Photos : © Yann Borgnet.",
   "citation": "Bien plus qu’un simple trip de grimpe, nous avons vécu un vrai voyage.",
-  "suite": {
+  "voyage": {"href": "voyages/jordanie/", "nom": "Repartir au Wadi Rum", "sous": "Voyage d’escalade, automne 2027"},
+    "suite": {
    "href": "voyages/tchad-ennedi-2017/",
    "nom": "Tchad",
    "sous": "Le récit de l’Ennedi, 2017"
