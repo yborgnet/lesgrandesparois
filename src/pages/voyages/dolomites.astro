@@ -1,6 +1,6 @@
 ---
 // Dolomites, sur mesure : deux projets au choix, la traversée Detassis (Brenta) ou les trois grandes parois.
-// Trois parois : programme et tarifs donnés par Yann le 2 janv. 2027. Traversée Detassis : durée et prix pas encore fixés, ne pas en inventer. Répertoire Detassis : src/data/detassis.json.
+// Trois parois : programme et tarifs donnés par Yann le 2 janv. 2027. Traversée Detassis : 5 jours dont 4 de grimpe (Yann, 2 janv. 2027), prix pas encore fixé, ne pas en inventer. Répertoire Detassis : src/data/detassis.json.
 import Page from '../../layouts/Page.astro';
 import EnTete from '../../components/EnTete.astro';
 import Photo from '../../components/Photo.astro';
@@ -17,20 +17,23 @@ const infos = [
   ['Quand', 'Trois parois : de juillet à mi-septembre, quand le refuge Torrani est ouvert. Traversée Detassis : en général de fin juin à mi-septembre'],
   ['Groupe', '2 grimpeurs maximum, avec le guide'],
   ['Niveau', 'Traversée Detassis : 6a minimum en second et une vraie habitude des grandes voies. Trois parois : à l’aise dans le 6c/7a'],
-  ['Durée', 'Trois parois : 7 jours. Traversée Detassis : à fixer ensemble'],
+  ['Durée', 'Traversée Detassis : 5 jours, dont 4 de grimpe. Trois parois : 7 jours'],
   ['Prix', 'Trois parois, encadrement : 600 € par jour pour un client, 800 € par jour pour deux. Traversée Detassis : sur mesure'],
   ['Dates', 'À fixer ensemble'],
 ];
 const projets = [
-  { id: 'detassis', sur: 'De refuge en refuge', nom: 'La traversée Detassis', photo: ph('P1330635'),
+  { id: 'detassis', sur: '5 jours, de refuge en refuge', nom: 'La traversée Detassis', photo: ph('P1330635'),
     texte: ['Traverser la Brenta à pied, par les voies de Bruno Detassis, longtemps gardien du refuge Brentei. On monte d’un refuge, on redescend vers un autre, et la suite reste ouverte.', 'Les 33 voies du répertoire vont du III au VI+ UIAA, de 120 à 800 m. De quoi composer une traversée à la mesure de la cordée.'],
     voies: [['Crozzon di Brenta', 'Via delle Guide', '800 m', 'V+'], ['Brenta Alta', 'Via Detassis', '650 m', 'VI-'], ['Croz dell’Altissimo', 'Face sud-sud-ouest', '800 m', 'VI-'], ['Torre di Brenta', 'Face sud-ouest', '400 m', 'V']],
+    jours: ['Voyage et montée au refuge', 'Première voie dans la Brenta', 'Une voie, puis un autre refuge', 'Une voie, puis un autre refuge', 'Dernière voie et descente'],
+    note: 'Les voies et les refuges se choisissent ensemble, puis au jour le jour, selon la météo et la cordée.',
     lien: { href: 'traversees/bruno-detassis-brenta/', texte: 'Composer la traversée' },
     wa: ecrire('Bonjour Yann, la traversée Detassis dans la Brenta m’intéresse. Mon niveau et mes disponibilités : ') },
   { id: 'trois-parois', sur: '7 jours, à pied et à vélo', nom: 'Les trois grandes parois', photo: sassMaor,
     texte: ['Pour moi, les trois plus belles parois des Dolomites, en un seul voyage. On les relie à pied et à vélo.', 'J’ai grimpé la Philipp-Flamm en 2015, pendant ma traversée des Alpes, et ouvert deux voies au Sass Maor, Oltre l’invisibile en 2023 et Sogno d’eternità en 2024. Ce sont de grandes faces et de longues journées : il faut grimper dans le 6c/7a et avoir l’habitude des grandes voies.'],
     voies: [['Civetta', 'Philipp-Flamm'], ['Marmolada', 'Tempi Moderni'], ['Sass Maor', 'En bas, Sogno d’eternità ou Oltre l’invisibile. En haut, Sogno d’eternità, Solleder, Just a perfect day ou Scherzi d’estate']],
     jours: ['Route, puis montée au refuge Tissi', 'Civetta, Philipp-Flamm, nuit au refuge Torrani', 'Descente, vélo et montée au refuge Falier', 'Marmolada, Tempi Moderni', 'Vélo jusqu’à la Ritonda, au pied du Sass Maor', 'Sass Maor, le bas de la face, par Sogno d’eternità ou Oltre l’invisibile, nuit au refuge Velo della Madonna', 'Sass Maor, le haut de la face, par la voie qui convient à la cordée, puis descente'],
+    note: 'La météo, l’état du rocher et la cordée décident de l’ordre et des voies. Une paroi peut être remplacée ou reportée.',
     prix: [['Un client', '600 € par jour', '4 200 € pour 7 jours'], ['Deux clients', '800 € par jour pour la cordée', '5 600 € pour 7 jours, soit 2 800 € par personne']],
     lien: { href: 'voies-ouvertes/sogno-d-eternita/', texte: 'Sogno d’eternità, récit et topo' },
     lien2: { href: 'voies-ouvertes/oltre-l-invisibile/', texte: 'Oltre l’invisibile, topo' },
@@ -61,7 +64,7 @@ const projets = [
             <ul class="lignes">{p.voies.map(([a, b, m, g]) => <li><p><b>{a}</b><span>{b}</span></p>{g && <p><b>{g}</b><span>{m}</span></p>}</li>)}</ul>
             <p class="bref-liens"><a class="fleche" href={p.wa}>Parler de ce projet →</a><a class="fleche" href={lien(p.lien.href)}>{p.lien.texte} →</a>{p.lien2 && <a class="fleche" href={lien(p.lien2.href)}>{p.lien2.texte} →</a>}</p>
           </div>
-          {p.jours && <div class="programme"><h4>Programme indicatif</h4><ol>{p.jours.map((j) => <li>{j}</li>)}</ol><p class="note">La météo, l’état du rocher et la cordée décident de l’ordre et des voies. Une paroi peut être remplacée ou reportée.</p></div>}
+          {p.jours && <div class="programme"><h4>Programme indicatif</h4><ol>{p.jours.map((j) => <li>{j}</li>)}</ol><p class="note">{p.note}</p></div>}
           {p.prix && <div class="programme" id="prix"><h4>Prix de l’encadrement</h4><ul class="lignes">{p.prix.map(([a, b, c]) => <li><p><b>{a}</b><span>{b}</span></p><p class="total">{c}</p></li>)}</ul><p class="note">Refuges, repas, transport et vélos ne sont pas compris.</p></div>}
         </article>
       ))}

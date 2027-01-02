@@ -26,7 +26,7 @@ Le site est servi sur https://lesgrandesparois.com/ (Settings > Pages, DNS chez 
 - `src/data/voies/` : données des voies, copiées telles quelles de `lgrs-site/src/data/topos` (mêmes types), affichées par `src/components/Voie.astro`.
 - `src/pages/voyages/sardaigne.astro` : voyage repris de l'ancien site, programmé à l'automne 2027.
 - `src/pages/voyages/jordanie.astro` : voyage de l’automne 2027, un départ et deux programmes (découverte, expert). Le récit de 2016 reste à part.
-- `src/pages/voyages/dolomites.astro` : voyage sur mesure, deux projets au choix (traversée Detassis, trois grandes parois). Trois parois : programme de 7 jours et tarifs de Yann. Dates, et durée et prix de la traversée Detassis, à compléter.
+- `src/pages/voyages/dolomites.astro` : voyage sur mesure, deux projets au choix (traversée Detassis, trois grandes parois). Trois parois : programme de 7 jours et tarifs de Yann. Traversée Detassis : 5 jours dont 4 de grimpe. Dates, et prix de la traversée Detassis, à compléter.
 - `outils/dessins.py` : régénère les dessins de Sogno d’eternità, d’Ultimo Valzer, de Last chance tourism et des camps sardes.
 - Photos dans `public/photos/`, en deux tailles.
 
