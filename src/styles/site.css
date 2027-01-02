@@ -600,3 +600,5 @@ a.fleche:hover,a:hover>.fleche{text-decoration:none;color:var(--accent)}
 .trav-intro.apres-bref{padding-top:0}
 #prochain-voyage{scroll-margin-top:0}
 @media (min-width:900px){.accueil-photo .offre{font-size:18px}.bref-liens{flex-direction:column;margin-top:30px;font-size:18px}}
+/* Voies sans cotation : une seule colonne, calée à gauche. */
+.lignes p:only-child{text-align:left;white-space:normal}

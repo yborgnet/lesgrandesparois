@@ -1,0 +1,73 @@
+---
+// Dolomites, sur mesure : deux projets au choix, la traversée Detassis (Brenta) ou les trois grandes parois.
+// Dates, durée et prix pas encore fixés par Yann : ne pas en inventer. Répertoire Detassis : src/data/detassis.json.
+import Page from '../../layouts/Page.astro';
+import EnTete from '../../components/EnTete.astro';
+import Photo from '../../components/Photo.astro';
+import Visionneuse from '../../components/Visionneuse.astro';
+import { ecrire, lien } from '../../data/site';
+import fichiers from '../../data/x-aste.photos.json';
+type F = { src: string; petit: { src: string; width: number }; w: number; h: number; alt: string };
+const ph = (n: string) => (fichiers as Record<string, F>)[n];
+const S = '/photos/sogno-d-eternita/sass-maor-face-est-premier-soleil-';
+const sassMaor = { src: `${S}1600.jpg`, petit: { src: `${S}800.jpg`, width: 800 }, w: 1600, h: 1069, alt: "Grande face calcaire du Sass Maor, le haut éclairé par le soleil, le bas encore à l'ombre, lune dans le ciel bleu" };
+const whatsapp = ecrire('Bonjour Yann, un voyage d’escalade dans les Dolomites m’intéresse. Mon niveau, mes disponibilités et mon expérience en grande voie : ');
+const infos = [
+  ['Au choix', 'La traversée Detassis, dans la Brenta, ou les trois grandes parois : Civetta, Marmolada et Sass Maor'],
+  ['Quand', 'L’été. Dans la Brenta, les refuges sont ouverts en général de fin juin à mi-septembre'],
+  ['Groupe', '2 grimpeurs maximum, avec le guide'],
+  ['Niveau', '6a minimum en second et une vraie habitude des grandes voies. Les trois parois demandent plus, on en parle avant'],
+  ['Dates, durée, prix', 'Sur mesure : ils se fixent ensemble, selon le projet et la cordée'],
+];
+const projets = [
+  { id: 'detassis', sur: 'De refuge en refuge', nom: 'La traversée Detassis', photo: ph('P1330635'),
+    texte: ['Traverser la Brenta à pied, par les voies de Bruno Detassis, longtemps gardien du refuge Brentei. On monte d’un refuge, on redescend vers un autre, et la suite reste ouverte.', 'Les 33 voies du répertoire vont du III au VI+ UIAA, de 120 à 800 m. De quoi composer une traversée à la mesure de la cordée.'],
+    voies: [['Crozzon di Brenta', 'Via delle Guide', '800 m', 'V+'], ['Brenta Alta', 'Via Detassis', '650 m', 'VI-'], ['Croz dell’Altissimo', 'Face sud-sud-ouest', '800 m', 'VI-'], ['Torre di Brenta', 'Face sud-ouest', '400 m', 'V']],
+    lien: { href: 'traversees/bruno-detassis-brenta/', texte: 'Composer la traversée' },
+    wa: ecrire('Bonjour Yann, la traversée Detassis dans la Brenta m’intéresse. Mon niveau et mes disponibilités : ') },
+  { id: 'trois-parois', sur: 'Civetta, Marmolada, Sass Maor', nom: 'Les trois grandes parois', photo: sassMaor,
+    texte: ['Pour moi, les trois plus belles parois des Dolomites, en un seul voyage.', 'J’ai grimpé la Philipp-Flamm en 2015, pendant ma traversée des Alpes, et ouvert deux voies au Sass Maor, en 2023 et 2024. Ce sont de grandes faces et de longues journées : ce projet s’adresse à des cordées expérimentées.'],
+    voies: [['Civetta', 'Philipp-Flamm'], ['Marmolada', 'Tempi Moderni'], ['Sass Maor', 'Change is Life, puis Scherzi d’estate']],
+    lien: { href: 'voies-ouvertes/sogno-d-eternita/', texte: 'Mon histoire avec le Sass Maor' },
+    wa: ecrire('Bonjour Yann, le voyage des trois grandes parois (Civetta, Marmolada, Sass Maor) m’intéresse. Mon niveau et mes disponibilités : ') },
+];
+---
+<Page titre="Dolomites, grandes voies avec un guide, Brenta, Civetta, Marmolada, Sass Maor, Les Grandes Parois" description="Voyage d’escalade sur mesure dans les Dolomites : la traversée Detassis de refuge en refuge dans la Brenta, ou les grandes parois de la Civetta, de la Marmolada et du Sass Maor. 2 grimpeurs maximum, avec Yann Borgnet, guide UIAGM." image={ph('P1340094').src}>
+  <div class="hero nuit">
+    <Photo {...ph('P1340094')} zoom={false} class="hero-photo" />
+    <EnTete actif="voyages" />
+    <div class="hero-texte">
+      <p class="sur">VOYAGE SUR MESURE, L’ÉTÉ</p>
+      <h1>Dolomites</h1>
+      <p class="chapeau">Une traversée de refuge en refuge, ou trois grandes parois</p>
+      <ul class="cles"><li><b>2</b> projets au choix</li><li><b>2</b> grimpeurs maximum</li><li>dates à fixer ensemble</li></ul>
+      <p class="hero-liens"><a class="bouton plein" href={whatsapp}>En parler sur WhatsApp</a><a class="bouton" href="#projets">Voir les deux projets</a></p>
+    </div>
+  </div>
+  <main>
+    <section class="bloc deux" id="en-bref"><div><h2>En bref</h2><p class="bref-liens"><a class="fleche" href={whatsapp}>En parler sur WhatsApp →</a></p></div><dl>{infos.map(([a, b]) => <div><dt>{a}</dt><dd>{b}</dd></div>)}</dl></section>
+    <section class="camps" id="projets">
+      <div class="bloc"><h2>Deux projets</h2><p class="chapeau">Les voies se choisissent sur place, selon la météo, le rocher et la cordée.</p></div>
+      {projets.map((p) => (
+        <article class="camp" id={p.id}>
+          <div class="camp-images"><Photo {...p.photo} sizes="(min-width:900px) 45vw, 100vw" /></div>
+          <div class="camp-texte">
+            <p class="jour">{p.sur}</p><h3>{p.nom}</h3>{p.texte.map((x) => <p>{x}</p>)}
+            <ul class="lignes">{p.voies.map(([a, b, m, g]) => <li><p><b>{a}</b><span>{b}</span></p>{g && <p><b>{g}</b><span>{m}</span></p>}</li>)}</ul>
+            <p class="bref-liens"><a class="fleche" href={p.wa}>Parler de ce projet →</a><a class="fleche" href={lien(p.lien.href)}>{p.lien.texte} →</a></p>
+          </div>
+        </article>
+      ))}
+    </section>
+    <section class="bloc suite prochain">
+      <a class="photo" href={lien('traversees/x-aste-dolomites-2017/')} aria-label="Lire le récit de 2017"><Photo {...ph('P1340254')} zoom={false} sizes="(min-width:900px) 55vw, 100vw" /></a>
+      <div><h2>Quinze jours en 2017</h2><p class="chapeau">De la Brenta à l’Agner, à pied et à vélo, sur les traces d’Armando Aste.</p><a class="fleche" href={lien('traversees/x-aste-dolomites-2017/')}>Lire le récit →</a></div>
+    </section>
+  </main>
+  <footer class="trav-fin nuit">
+    <div><h2>Envie d’en parler ?</h2><p class="chapeau">Votre niveau, vos envies, et on choisit ensemble le bon projet.</p><p class="boutons"><a class="bouton plein" href={whatsapp}>Écrire sur WhatsApp</a></p></div>
+    <nav aria-label="Suite"><a class="suivante" href={lien('voyages/sardaigne/')}>Sardaigne <i>→</i><span>Voyage de l’automne 2027</span></a><a href={lien('#voyages')}>Tous les voyages</a><a href={lien('mentions-legales/')}>Mentions légales</a></nav>
+    <p class="mention">Longueurs et cotations indicatives. Elles ne remplacent pas un topo.</p>
+  </footer>
+  <Visionneuse />
+</Page>

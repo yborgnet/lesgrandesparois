@@ -29,10 +29,10 @@ const galerie = [
   ph('desert-et-massifs-du-wadi-rum', 'Massifs de grès et désert du Wadi Rum dans la lumière du soir'),
   ph('marche-pieds-nus-sur-les-domes', 'Marche pieds nus sur les dômes, corde autour du cou', 1366),
 ];
-const whatsapp = ecrire('Bonjour Yann, le voyage d’escalade en Jordanie de l’automne 2027 m’intéresse. Mon niveau et mes disponibilités : ');
+const whatsapp = ecrire('Bonjour Yann, le voyage d’escalade en Jordanie de novembre 2027 m’intéresse. Mon niveau et mes disponibilités : ');
 const infos = [
   ['Destination', 'Wadi Rum, sud de la Jordanie'],
-  ['Quand', 'Automne 2027, hors vacances de la Toussaint, dates à fixer avec les participants'],
+  ['Quand', 'Du vendredi 5 novembre 2027, départ le soir, au samedi 13 novembre. C’est le dernier week-end des vacances de la Toussaint'],
   ['Durée', '9 jours, 7 de grimpe dont 2 demi-journées'],
   ['Groupe', '2 grimpeurs maximum, avec le guide'],
   ['Niveau', 'Découverte : 6a minimum en second. Expert : 6c en second, à l’aise en fissure'],
@@ -48,22 +48,22 @@ const formules = [
     niveau: '6a minimum en second, et une première expérience de la grande voie',
     texte: 'De magnifiques lignes de fissures, qui se descendent en rappel sur des relais solides. De quoi passer de belles journées de grimpe sans se mettre la pression, pour la beauté du geste.',
     voies: [['Goldfinger', 'Jebel Rum', '100 m', '6a'], ['The Beauty', 'Jebel Um Ejil', '150 m', '6a'], ['Merlin’s Wand', 'Barrah', '150 m', '6a+'], ['Les Rumeurs de la pluie', 'Barrah', '150 m', '5c'], ['Inferno', 'Jebel Rum', '150 m', '6b'], ['Lionheart', 'Abu Aina', '350 m', '6b']],
-    jours: ['Vol Genève-Amman', 'Route vers Rum, Goldfinger dans l’après-midi', 'The Beauty, par les canyons du massif Ishrin', 'Merlin’s Wand, nuit dans le canyon de Barrah', 'Les Rumeurs de la pluie, retour à Rum', 'Inferno, à deux pas du village', 'Lionheart, la grande ligne de fissures d’Abu Aina', 'Dernière voie courte le matin, puis route vers Amman', 'Vol Amman-Genève'],
+    jours: ['Vol Genève-Amman, le vendredi soir', 'Route vers Rum, Goldfinger dans l’après-midi', 'The Beauty, par les canyons du massif Ishrin', 'Merlin’s Wand, nuit dans le canyon de Barrah', 'Les Rumeurs de la pluie, retour à Rum', 'Inferno, à deux pas du village', 'Lionheart, la grande ligne de fissures d’Abu Aina', 'Dernière voie courte le matin, puis route vers Amman', 'Vol Amman-Genève'],
   },
   { id: 'expert', nom: 'Expert', prix: '4 950 €', sous: 'Sur les traces d’Albert Precht', photo: photos.expert,
     niveau: '6c en second, à l’aise en fissure, endurance pour des journées qui commencent avant l’aube',
     texte: 'Des voies longues, dépourvues d’équipement, dans d’impressionnantes faces, avec des descentes interminables et complexes. L’Autrichien Albert Precht les a ouvertes à la journée et sans un spit, avec Wolfgang Haupolter.',
     voies: [['Hiker’s Road', 'Nassrani Nord', '500 m', 'V UIAA'], ['No way for Ibex', 'Abu Judaidah', '500 m', '6b'], ['Muezzin', 'Nassrani Nord', '15 longueurs', '6c'], ['Rock Fascination', 'Jebel Kharazeh, en alternative', '500 m', '6b'], ['Jolly Joker', 'Nassrani Nord, si tout roule parfaitement', '450 m', '6c']],
-    jours: ['Vol Genève-Amman', 'Route vers Rum, Goldfinger ou Inferno dans l’après-midi', 'Hiker’s Road, première grande face et première descente', 'Merlin’s Wand, nuit dans le canyon de Barrah', 'No way for Ibex', 'Voie courte et préparation du matériel', 'Muezzin ou Rock Fascination', 'Dernière voie courte le matin, puis route vers Amman', 'Vol Amman-Genève'],
+    jours: ['Vol Genève-Amman, le vendredi soir', 'Route vers Rum, Goldfinger ou Inferno dans l’après-midi', 'Hiker’s Road, première grande face et première descente', 'Merlin’s Wand, nuit dans le canyon de Barrah', 'No way for Ibex', 'Voie courte et préparation du matériel', 'Muezzin ou Rock Fascination', 'Dernière voie courte le matin, puis route vers Amman', 'Vol Amman-Genève'],
   },
 ];
 ---
-<Page titre="Jordanie, grandes voies au Wadi Rum, automne 2027, Les Grandes Parois" description="Voyage d’escalade au Wadi Rum à l’automne 2027 : 9 jours, vol compris, deux programmes, découverte ou expert sur les voies d’Albert Precht. 2 grimpeurs maximum, avec Yann Borgnet, guide UIAGM." image={photos.hero.src}>
+<Page titre="Jordanie, grandes voies au Wadi Rum, novembre 2027, Les Grandes Parois" description="Voyage d’escalade au Wadi Rum du 5 au 13 novembre 2027 : 9 jours, vol compris, deux programmes, découverte ou expert sur les voies d’Albert Precht. 2 grimpeurs maximum, avec Yann Borgnet, guide UIAGM." image={photos.hero.src}>
   <div class="hero nuit">
     <Photo {...photos.hero} zoom={false} class="hero-photo" />
     <EnTete actif="voyages" />
     <div class="hero-texte">
-      <p class="sur">VOYAGE, AUTOMNE 2027</p>
+      <p class="sur">VOYAGE, 5 AU 13 NOVEMBRE 2027</p>
       <h1>Jordanie</h1>
       <p class="chapeau">Grandes voies au Wadi Rum</p>
       <ul class="cles"><li><b>9 jours</b>, 7 de grimpe dont 2 demi-journées</li><li><b>2</b> programmes, découverte ou expert</li><li><b>2</b> grimpeurs maximum</li><li>vol compris</li></ul>
@@ -77,7 +77,7 @@ const formules = [
       <aside><h2>Les voies se choisissent sur place</h2><p>Les programmes sont indicatifs. Chaleur, vent, état du rocher et rythme de la cordée décident. Le grès mouillé devient fragile : après une pluie, on attend qu’il sèche.</p></aside>
     </section>
     <section class="camps" id="formules">
-      <div class="bloc"><h2>Deux programmes</h2><p class="chapeau">Les dates se fixent ensemble, et la première cordée inscrite choisit son programme.</p></div>
+      <div class="bloc"><h2>Deux programmes</h2><p class="chapeau">Un seul départ, et la première cordée inscrite choisit son programme.</p></div>
       {formules.map((f) => (
         <article class="camp" id={f.id}>
           <div class="camp-images"><Photo {...f.photo} sizes="(min-width:900px) 45vw, 100vw" /></div>
