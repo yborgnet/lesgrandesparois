@@ -28,11 +28,12 @@ const projets = [
     lien: { href: 'traversees/bruno-detassis-brenta/', texte: 'Composer la traversée' },
     wa: ecrire('Bonjour Yann, la traversée Detassis dans la Brenta m’intéresse. Mon niveau et mes disponibilités : ') },
   { id: 'trois-parois', sur: '7 jours, à pied et à vélo', nom: 'Les trois grandes parois', photo: sassMaor,
-    texte: ['Pour moi, les trois plus belles parois des Dolomites, en un seul voyage. On les relie à pied et à vélo.', 'J’ai grimpé la Philipp-Flamm en 2015, pendant ma traversée des Alpes, et ouvert deux voies au Sass Maor, en 2023 et 2024, dont Sogno d’eternità. Ce sont de grandes faces et de longues journées : il faut grimper dans le 6c/7a et avoir l’habitude des grandes voies.'],
-    voies: [['Civetta', 'Philipp-Flamm'], ['Marmolada', 'Tempi Moderni'], ['Sass Maor', 'Sogno d’eternità en entier, ou sortie par Just a perfect day']],
-    jours: ['Route, puis montée au refuge Tissi', 'Civetta, Philipp-Flamm, nuit au refuge Torrani', 'Descente, vélo et montée au refuge Falier', 'Marmolada, Tempi Moderni', 'Vélo jusqu’à la Ritonda, au pied du Sass Maor', 'Sass Maor, le bas de Sogno d’eternità, nuit au refuge Velo della Madonna', 'Sass Maor, le haut de Sogno d’eternità ou, moins difficile, Just a perfect day de Philippe Mussatto, puis descente'],
+    texte: ['Pour moi, les trois plus belles parois des Dolomites, en un seul voyage. On les relie à pied et à vélo.', 'J’ai grimpé la Philipp-Flamm en 2015, pendant ma traversée des Alpes, et ouvert deux voies au Sass Maor, Oltre l’invisibile en 2023 et Sogno d’eternità en 2024. Ce sont de grandes faces et de longues journées : il faut grimper dans le 6c/7a et avoir l’habitude des grandes voies.'],
+    voies: [['Civetta', 'Philipp-Flamm'], ['Marmolada', 'Tempi Moderni'], ['Sass Maor', 'En bas, Sogno d’eternità ou Oltre l’invisibile. En haut, Sogno d’eternità, Solleder, Just a perfect day ou Scherzi d’estate']],
+    jours: ['Route, puis montée au refuge Tissi', 'Civetta, Philipp-Flamm, nuit au refuge Torrani', 'Descente, vélo et montée au refuge Falier', 'Marmolada, Tempi Moderni', 'Vélo jusqu’à la Ritonda, au pied du Sass Maor', 'Sass Maor, le bas de la face, par Sogno d’eternità ou Oltre l’invisibile, nuit au refuge Velo della Madonna', 'Sass Maor, le haut de la face, par la voie qui convient à la cordée, puis descente'],
     prix: [['Un client', '600 € par jour', '4 200 € pour 7 jours'], ['Deux clients', '800 € par jour pour la cordée', '5 600 € pour 7 jours, soit 2 800 € par personne']],
     lien: { href: 'voies-ouvertes/sogno-d-eternita/', texte: 'Sogno d’eternità, récit et topo' },
+    lien2: { href: 'voies-ouvertes/oltre-l-invisibile/', texte: 'Oltre l’invisibile, topo' },
     wa: ecrire('Bonjour Yann, le voyage des trois grandes parois (Civetta, Marmolada, Sass Maor) m’intéresse. Mon niveau et mes disponibilités : ') },
 ];
 ---
@@ -58,7 +59,7 @@ const projets = [
           <div class="camp-texte">
             <p class="jour">{p.sur}</p><h3>{p.nom}</h3>{p.texte.map((x) => <p>{x}</p>)}
             <ul class="lignes">{p.voies.map(([a, b, m, g]) => <li><p><b>{a}</b><span>{b}</span></p>{g && <p><b>{g}</b><span>{m}</span></p>}</li>)}</ul>
-            <p class="bref-liens"><a class="fleche" href={p.wa}>Parler de ce projet →</a><a class="fleche" href={lien(p.lien.href)}>{p.lien.texte} →</a></p>
+            <p class="bref-liens"><a class="fleche" href={p.wa}>Parler de ce projet →</a><a class="fleche" href={lien(p.lien.href)}>{p.lien.texte} →</a>{p.lien2 && <a class="fleche" href={lien(p.lien2.href)}>{p.lien2.texte} →</a>}</p>
           </div>
           {p.jours && <div class="programme"><h4>Programme indicatif</h4><ol>{p.jours.map((j) => <li>{j}</li>)}</ol><p class="note">La météo, l’état du rocher et la cordée décident de l’ordre et des voies. Une paroi peut être remplacée ou reportée.</p></div>}
           {p.prix && <div class="programme" id="prix"><h4>Prix de l’encadrement</h4><ul class="lignes">{p.prix.map(([a, b, c]) => <li><p><b>{a}</b><span>{b}</span></p><p class="total">{c}</p></li>)}</ul><p class="note">Refuges, repas, transport et vélos ne sont pas compris.</p></div>}
