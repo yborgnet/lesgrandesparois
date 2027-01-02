@@ -23,3 +23,7 @@ export const menu = [
   { id: 'guide', nom: 'Le guide', href: lien('#guide') },
   { id: 'contact', nom: 'Contact', href: lien('#contact') },
 ];
+
+/** Traversée Detassis, encadrement seul (Yann, 2 janv. 2027). `grimpe` : par jour, pour 1 puis 2 clients ;
+ *  `autre` : jour de voyage ou de marche ; `master` : supplément par voie engagée (`master` dans detassis.json), pour la cordée. */
+export const tarifDetassis = { grimpe: [600, 800], autre: 500, master: 300 };

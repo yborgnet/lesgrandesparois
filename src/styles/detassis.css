@@ -58,3 +58,12 @@
 }
 @media (max-width:899px){.refuge text{font-size:17px}.det-carte{margin-inline:-8px}}
 @media (min-width:900px){.hero.det-hero::after{background:linear-gradient(90deg,rgba(11,11,10,.6) 0,rgba(11,11,10,.3) 45%,rgba(11,11,10,0) 72%),linear-gradient(180deg,rgba(11,11,10,.5) 0,rgba(11,11,10,0) 24%,rgba(11,11,10,.05) 50%,rgba(11,11,10,.88) 100%)}}
+
+/* Tarif de la traversée composée */
+.det-prix{display:grid;grid-template-columns:1fr 1fr;gap:0 24px;border-top:1px solid var(--filet);padding-top:18px}
+.det-prix p{display:grid;gap:3px;align-content:start}
+.det-prix span{font-size:14px;color:var(--discret)}
+.det-prix b{font-size:30px;font-weight:600;letter-spacing:-.04em;line-height:1.1}
+.det-prix small{font-size:14px;color:var(--discret)}
+.det-prix-note.fine{margin:12px 0 22px;line-height:1.5}
+.chiffres{flex-wrap:wrap}.chiffres .master{color:var(--accent);font-weight:600;font-size:14px}

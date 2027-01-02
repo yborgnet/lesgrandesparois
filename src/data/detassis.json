@@ -345,7 +345,7 @@
   "voie": "Spigolo del Barbacan",
   "cot": "V",
   "long": 600,
-  "beau": 3,
+  "beau": 3, "master": true,
   "acces": [
    "Brentei"
   ],
@@ -546,7 +546,7 @@
   "voie": "Via delle Guide, face est-nord-est",
   "cot": "V+",
   "long": 800,
-  "beau": 4,
+  "beau": 4, "master": true,
   "acces": [
    "Brentei"
   ],
@@ -630,7 +630,7 @@
   "voie": "Detassis-Stenico, face est",
   "cot": "VI",
   "long": 600,
-  "beau": 4,
+  "beau": 4, "master": true,
   "acces": [
    "Pedrotti",
    "Alimonta"
@@ -677,7 +677,7 @@
   "voie": "Via Detassis, face nord-est",
   "cot": "VI-",
   "long": 650,
-  "beau": 4,
+  "beau": 4, "master": true,
   "acces": [
    "Pedrotti"
   ],
@@ -710,7 +710,7 @@
   "voie": "Face sud-sud-ouest",
   "cot": "VI-",
   "long": 800,
-  "beau": 4,
+  "beau": 4, "master": true,
   "acces": [
    "Croz dell’Altissimo"
   ],

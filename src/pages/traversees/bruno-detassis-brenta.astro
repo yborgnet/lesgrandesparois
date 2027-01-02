@@ -77,7 +77,7 @@ const etoiles = (n: number) => (n ? '★'.repeat(n) : '');
     <section class="det-outil nuit" id="composer" aria-label="Composer sa traversée">
       <div class="det-large">
         <h2>Composez</h2>
-        <p class="chapeau">Choisissez un refuge, une voie, puis le refuge du soir. Recommencez le lendemain.</p>
+        <p class="chapeau">Choisissez un refuge, une voie, puis le refuge du soir. Recommencez le lendemain, le tarif se calcule au fur et à mesure.</p>
         <div class="det-grille">
           <figure class="det-carte">
             <svg viewBox="-22 20 520 540" role="img" aria-label="Schéma des refuges de la Brenta et de la traversée composée">
@@ -110,11 +110,11 @@ const etoiles = (n: number) => (n ? '★'.repeat(n) : '');
       {departs.map((r) => {
         const l = voies.filter((v) => v.acces[0] === r);
         return l.length > 0 && <div class="det-groupe"><h3>{r}</h3><ul>{l.map((v) => (
-          <li><p class="quoi"><b>{v.sommet}</b> <i>{v.voie}</i></p><p class="chiffres"><span>{v.cot}</span><span>{v.long}{'\u00a0'}m</span><span class="beau" aria-label={v.beau ? `Intérêt ${v.beau} sur 4` : undefined}>{etoiles(v.beau)}</span></p>
+          <li><p class="quoi"><b>{v.sommet}</b> <i>{v.voie}</i></p><p class="chiffres"><span>{v.cot}</span><span>{v.long}{'\u00a0'}m</span><span class="beau" aria-label={v.beau ? `Intérêt ${v.beau} sur 4` : undefined}>{etoiles(v.beau)}</span>{v.master && <span class="master">Masterclass</span>}</p>
             <p class="vers">{v.acces.length > 1 && <>Aussi depuis {v.acces.slice(1).join(', ')}. </>}{v.vers.length ? <>Descente vers {v.vers.map(([n, d]) => (d ? `${n} (${DIST[d as number]})` : n)).join(', ')}</> : 'Descente à choisir ensemble'}</p></li>
         ))}</ul></div>;
       })}
-      <p class="note">Cotations UIAA. Les étoiles disent l’intérêt de la voie. Ce répertoire sert à composer, il ne remplace pas un topo{'\u00a0'}: le guide vérifie chaque jour les voies, les descentes et l’ouverture des refuges, en général de fin juin à mi-septembre.</p>
+      <p class="note">Cotations UIAA. Les étoiles disent l’intérêt de la voie. « Masterclass » signale une voie engagée, avec un supplément de 300{'\u00a0'}€ pour la cordée. Ce répertoire sert à composer, il ne remplace pas un topo{'\u00a0'}: le guide vérifie chaque jour les voies, les descentes et l’ouverture des refuges, en général de fin juin à mi-septembre.</p>
       <p class="note">Image d’ouverture : illustration, portrait de Bruno Detassis dessiné d’après une photographie et fondu dans une photo du Crozzon di Brenta (© Yann Borgnet).</p>
     </section>
   </main>
@@ -126,8 +126,8 @@ const etoiles = (n: number) => (n ? '★'.repeat(n) : '');
   <Visionneuse />
   <script type="application/json" id="det-data" set:html={JSON.stringify({ voies, pts, aPied, departs, gammes })} />
   <script>
-    import { liens } from '../../data/site';
-    type V = { id: number; sommet: string; voie: string; cot: string; long: number; beau: number; acces: string[]; vers: [string, number][] };
+    import { liens, tarifDetassis as T } from '../../data/site';
+    type V = { id: number; sommet: string; voie: string; cot: string; long: number; beau: number; master?: boolean; acces: string[]; vers: [string, number][] };
     type Pas = { v?: V; de: string; a: string };
     const D = JSON.parse(document.getElementById('det-data')!.textContent!) as { voies: V[]; pts: Record<string, [number, number, string]>; aPied: Record<string, string[]>; departs: string[]; gammes: { nom: string; sous: string; pas: [number, string][] }[] };
     const $ = (id: string) => document.getElementById(id)!;
@@ -140,7 +140,10 @@ const etoiles = (n: number) => (n ? '★'.repeat(n) : '');
     const aller = (a: string, v?: V) => { pas.push({ v, de: ici!, a }); ici = a; rendre(true); };
     const debut = (r: string) => { ici = r; pas = []; rendre(true); };
     const charger = (g: typeof D.gammes[0]) => { pas = []; for (const [id, a] of g.pas) { const v = D.voies.find((x) => x.id === id)!; pas.push({ v, de: pas.length ? pas[pas.length - 1].a : v.acces[0], a }); } ici = pas[pas.length - 1].a; rendre(true); };
-    const phrase = (p: Pas) => p.v ? `${p.v.sommet}, ${p.v.voie} (${p.v.cot}, ${p.v.long} m)` : 'Journée de marche';
+    const eur = (n: number) => `${n.toLocaleString('fr-FR')}\u00a0€`;
+    // Le premier jour (voyage et montée au refuge) est toujours compté.
+    const prix = (clients: 1 | 2) => T.autre + pas.reduce((s, p) => s + (p.v ? T.grimpe[clients - 1] + (p.v.master ? T.master : 0) : T.autre), 0);
+    const phrase = (p: Pas) => p.v ? `${p.v.sommet}, ${p.v.voie} (${p.v.cot}, ${p.v.long} m${p.v.master ? ', masterclass' : ''})` : 'Journée de marche';
 
     function carte() {
       const g = $('det-trace'); g.innerHTML = '';
@@ -156,7 +159,8 @@ const etoiles = (n: number) => (n ? '★'.repeat(n) : '');
     }
     function jours() {
       const o = $('det-jours'); o.innerHTML = '';
-      pas.forEach((p, i) => { const li = el('li'); li.append(el('b', '', `Jour ${i + 1}`)); const d = el('div'); d.append(el('p', '', p.v ? p.v.sommet : 'Journée de marche')); if (p.v) d.append(el('p', 'fine', `${p.v.voie}, ${p.v.cot}, ${p.v.long} m`)); d.append(el('p', 'ref', p.de === p.a ? `Retour à ${p.a}` : `${p.de} → ${p.a}`)); li.append(d); o.append(li); });
+      if (ici) { const li = el('li'), d = el('div'); li.append(el('b', '', 'Jour 1')); d.append(el('p', '', 'Voyage et montée'), el('p', 'ref', pas.length ? pas[0].de : ici)); li.append(d); o.append(li); }
+      pas.forEach((p, i) => { const li = el('li'); li.append(el('b', '', `Jour ${i + 2}`)); const d = el('div'); d.append(el('p', '', p.v ? p.v.sommet : 'Journée de marche')); if (p.v) d.append(el('p', 'fine', `${p.v.voie}, ${p.v.cot}, ${p.v.long} m${p.v.master ? ', masterclass' : ''}`)); d.append(el('p', 'ref', p.de === p.a ? `Retour à ${p.a}` : `${p.de} → ${p.a}`)); li.append(d); o.append(li); });
       $('det-actions').hidden = !ici;
     }
     function choix() {
@@ -169,19 +173,22 @@ const etoiles = (n: number) => (n ? '★'.repeat(n) : '');
         return;
       }
       if (pas.length) {
-        const total = pas.reduce((s, p) => s + (p.v?.long ?? 0), 0), n = pas.filter((p) => p.v).length;
-        const texte = `Bonjour Yann, voici la traversée que j’ai composée dans la Brenta, sur les traces de Bruno Detassis :\n\n${pas.map((p, i) => `Jour ${i + 1} : ${phrase(p)}, ${p.de} → ${p.a}`).join('\n')}\n\nOn en parle ?`;
+        const total = pas.reduce((s, p) => s + (p.v?.long ?? 0), 0), n = pas.filter((p) => p.v).length, m = pas.filter((p) => p.v?.master).length;
+        const texte = `Bonjour Yann, voici la traversée que j’ai composée dans la Brenta, sur les traces de Bruno Detassis :\n\nJour 1 : voyage et montée, ${pas[0].de}\n${pas.map((p, i) => `Jour ${i + 2} : ${phrase(p)}, ${p.de} → ${p.a}`).join('\n')}\n\nEncadrement estimé : ${eur(prix(1))} pour 1 client, ${eur(prix(2))} pour 2.\n\nOn en parle ?`;
+        const k = el('div', 'det-prix'); k.setAttribute('role', 'group'); k.setAttribute('aria-label', 'Tarif estimé');
+        ([['Un client', prix(1), ''], ['Deux clients', prix(2), `soit ${eur(prix(2) / 2)} par personne`]] as [string, number, string][]).forEach(([a, x, y]) => { const q = el('p'); q.append(el('span', '', a), el('b', '', eur(x))); if (y) q.append(el('small', '', y)); k.append(q); });
+        c.append(k, el('p', 'fine det-prix-note', `Encadrement pour ${pas.length + 1} jours${m ? `, dont ${m} voie${m > 1 ? 's' : ''} masterclass à + ${eur(T.master)}` : ''}. Refuges, repas et transport en plus. Estimation à confirmer ensemble.`));
         const b = el('div', 'det-envoi'); b.append(el('p', 'fine', `${n} voie${n > 1 ? 's' : ''}, ${total.toLocaleString('fr-FR')} m d’escalade`));
         const a = el('a', 'bouton plein', 'Envoyer à Yann') as HTMLAnchorElement; a.href = `${liens.whatsapp}?text=${encodeURIComponent(texte)}`; a.target = '_blank'; a.rel = 'noopener'; b.append(a); c.append(b);
       }
-      c.append(el('h3', '', `Jour ${pas.length + 1}, au départ ${/^[AEIOU]/.test(ici) ? 'd’' : ici.startsWith('Croz') || ici.startsWith('Bivouac') ? 'du ' : 'de '}${ici}`));
+      c.append(el('h3', '', `Jour ${pas.length + 2}, au départ ${/^[AEIOU]/.test(ici) ? 'd’' : ici.startsWith('Croz') || ici.startsWith('Bivouac') ? 'du ' : 'de '}${ici}`));
       const faites = new Set(pas.map((p) => p.v?.id)), ouvertes = D.voies.filter((v) => v.acces.includes(ici!) && !faites.has(v.id));
       if (ouvertes.length) {
         const f = el('div', 'puces fines'); niveaux.forEach(([n, m]) => { const b = bouton(n, () => { niveau = m; rendre(); }); b.setAttribute('aria-pressed', String(niveau === m)); f.append(b); }); c.append(f);
         const l = el('ul', 'det-voies'), vues = ouvertes.filter((v) => valeur(v.cot) <= niveau);
         vues.forEach((v) => {
           const li = el('li'), h = el('p', 'quoi'); h.append(el('b', '', v.sommet), ' ', el('i', '', v.voie)); li.append(h);
-          const k = el('p', 'chiffres'); k.append(el('span', '', v.cot), el('span', '', `${v.long} m`)); if (v.beau) k.append(el('span', 'beau', '★'.repeat(v.beau))); li.append(k);
+          const k = el('p', 'chiffres'); k.append(el('span', '', v.cot), el('span', '', `${v.long} m`)); if (v.beau) k.append(el('span', 'beau', '★'.repeat(v.beau))); if (v.master) k.append(el('span', 'master', `Masterclass, + ${eur(T.master)}`)); li.append(k);
           const p = el('div', 'puces fines'); (v.vers.length ? v.vers : [[ici!, 0] as [string, number]]).forEach(([a, d]) => p.append(bouton(a === ici ? `Retour à ${a}` : a, () => aller(a, v), 'puce', DIST[d]))); li.append(el('p', 'fine', 'Dormir à'), p); l.append(li);
         });
         c.append(vues.length ? l : el('p', 'fine', 'Aucune voie à ce niveau depuis ce refuge.'));
